@@ -12,8 +12,8 @@
 }
 *{ box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
 html{ font-size:16px; }
-body{ font-family:Calibri,"Segoe UI",Arial,sans-serif; background:var(--cream); color:var(--navy-deep); -webkit-font-smoothing:antialiased; padding-bottom:84px; }
-h1,h2,h3,.serif{ font-family:Georgia,"Times New Roman",serif; font-weight:normal; }
+body{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; background:var(--cream); color:var(--navy-deep); -webkit-font-smoothing:antialiased; padding-bottom:84px; }
+h1,h2,h3,.serif{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; letter-spacing:-.01em; }
 button{ font-family:inherit; cursor:pointer; color:inherit; }
 svg{ display:block; }
 
@@ -22,8 +22,8 @@ svg{ display:block; }
 .brand{ display:flex; align-items:center; gap:10px; }
 .crest{ width:36px; height:36px; border-radius:9px; background:#000; overflow:hidden; border:1.5px solid rgba(255,255,255,0.3); flex-shrink:0; }
 .crest img{ width:100%; height:100%; object-fit:cover; }
-.brand .nm{ font-family:Georgia,serif; font-size:1.02rem; line-height:1.1; }
-.brand .nm small{ display:block; font-family:Calibri,sans-serif; font-size:0.58rem; letter-spacing:1.4px; text-transform:uppercase; color:var(--teal-light); font-weight:bold; }
+.brand .nm{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1.02rem; line-height:1.1; }
+.brand .nm small{ display:block; font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-size:0.58rem; letter-spacing:1.4px; text-transform:uppercase; color:var(--teal-light); font-weight:bold; }
 .pills{ display:flex; gap:6px; }
 .pill{ background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.18); border-radius:999px; padding:5px 10px; font-size:0.74rem; white-space:nowrap; }
 .pill b{ color:var(--gold); }
@@ -74,17 +74,17 @@ main{ max-width:680px; margin:0 auto; padding:16px 14px 26px; }
 .ring{ width:84px; height:84px; flex-shrink:0; position:relative; }
 .ring svg{ width:100%; height:100%; transform:rotate(-90deg); }
 .ring .lbl{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; }
-.ring .lbl b{ font-family:Georgia,serif; font-size:1.25rem; line-height:1; }
+.ring .lbl b{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1.25rem; line-height:1; }
 .ring .lbl span{ font-size:0.6rem; color:var(--muted); margin-top:2px; }
 .minis{ flex:1; display:grid; grid-template-columns:1fr 1fr; gap:8px; }
 .mini{ background:#F7F5F0; border-radius:10px; padding:8px 10px; }
-.mini b{ font-family:Georgia,serif; font-size:1.05rem; display:block; }
+.mini b{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1.05rem; display:block; }
 .mini span{ font-size:0.62rem; text-transform:uppercase; letter-spacing:0.5px; color:var(--muted); font-weight:bold; }
 .tiles{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:14px; }
 .tile{ border:none; border-radius:16px; overflow:hidden; text-align:left; background:#fff; box-shadow:var(--shadow); border:1px solid var(--line); padding:0; }
 .tile .art{ aspect-ratio:16/10; }
 .tile .tt{ padding:10px 12px 12px; }
-.tile .tt b{ font-family:Georgia,serif; font-size:0.98rem; font-weight:normal; display:block; }
+.tile .tt b{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:0.98rem; font-weight:normal; display:block; }
 .tile .tt span{ font-size:0.7rem; color:var(--muted); }
 .improve{ display:flex; flex-direction:column; gap:8px; }
 .improve div{ display:flex; justify-content:space-between; font-size:0.82rem; border-bottom:1px dashed var(--line); padding-bottom:6px; }
@@ -96,7 +96,7 @@ main{ max-width:680px; margin:0 auto; padding:16px 14px 26px; }
 .pcard{ border:none; padding:0; text-align:left; background:#fff; border-radius:16px; overflow:hidden; box-shadow:var(--shadow); border:1px solid var(--line); position:relative; }
 .pcard .art{ aspect-ratio:16/10; }
 .pcard .pc{ padding:10px 12px 12px; }
-.pcard .pc b{ font-family:Georgia,serif; font-weight:normal; font-size:0.96rem; display:block; line-height:1.2; }
+.pcard .pc b{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:0.96rem; display:block; line-height:1.2; }
 .pcard .pc span{ font-size:0.68rem; color:var(--muted); display:block; margin-top:2px; }
 .pcard .bar{ height:4px; background:#EFEAE0; border-radius:999px; overflow:hidden; margin-top:8px; }
 .pcard .bar div{ height:100%; background:var(--teal); }
@@ -108,7 +108,7 @@ main{ max-width:680px; margin:0 auto; padding:16px 14px 26px; }
 .pagehead h2{ font-size:1.45rem; line-height:1.15; }
 .pagehead p{ font-size:0.78rem; color:rgba(255,255,255,0.85); margin-top:4px; }
 .weekhead{ display:flex; justify-content:space-between; align-items:baseline; margin:18px 0 8px; }
-.weekhead b{ font-family:Georgia,serif; font-weight:normal; font-size:0.95rem; }
+.weekhead b{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:0.95rem; }
 .weekhead span{ font-size:0.68rem; color:var(--muted); }
 .days{ display:grid; grid-template-columns:repeat(7,1fr); gap:6px; }
 .day{ aspect-ratio:1/1.08; border:1.5px solid #DDE3E8; background:#fff; border-radius:10px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; padding:0; }
@@ -128,7 +128,7 @@ main{ max-width:680px; margin:0 auto; padding:16px 14px 26px; }
 .scard{ border:none; padding:0; background:#fff; border-radius:16px; overflow:hidden; text-align:left; box-shadow:var(--shadow); border:1px solid var(--line); }
 .scard .art{ aspect-ratio:16/9; }
 .scard .sc{ padding:9px 11px 11px; }
-.scard .sc b{ font-family:Georgia,serif; font-weight:normal; font-size:0.95rem; display:block; }
+.scard .sc b{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:0.95rem; display:block; }
 .scard .sc span{ font-size:0.68rem; color:var(--muted); }
 .exlist{ display:flex; flex-direction:column; gap:9px; }
 .ex{ display:flex; gap:11px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:14px; padding:9px; text-align:left; width:100%; }
@@ -151,12 +151,12 @@ main{ max-width:680px; margin:0 auto; padding:16px 14px 26px; }
 
 /* ---------- progress ---------- */
 .levelrow{ display:flex; align-items:center; gap:12px; }
-.lvbadge{ width:52px; height:52px; border-radius:14px; background:linear-gradient(135deg,var(--teal),var(--navy)); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; font-family:Georgia,serif; font-size:1.3rem; line-height:1; flex-shrink:0; }
-.lvbadge small{ font-family:Calibri,sans-serif; font-size:0.5rem; letter-spacing:1px; text-transform:uppercase; opacity:.8; margin-bottom:2px; }
+.lvbadge{ width:52px; height:52px; border-radius:14px; background:linear-gradient(135deg,var(--teal),var(--navy)); color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1.3rem; line-height:1; flex-shrink:0; }
+.lvbadge small{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-size:0.5rem; letter-spacing:1px; text-transform:uppercase; opacity:.8; margin-bottom:2px; }
 .xpbar{ height:7px; background:#E4DFD3; border-radius:999px; overflow:hidden; margin-top:6px; }
 .xpbar div{ height:100%; background:var(--orange); }
 .stat{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px 6px; text-align:center; }
-.stat .v{ font-family:Georgia,serif; font-size:1.15rem; }
+.stat .v{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1.15rem; }
 .stat .k{ font-size:0.58rem; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); font-weight:bold; margin-top:2px; }
 .seg{ display:inline-flex; background:#EFEAE0; border-radius:999px; padding:3px; }
 .seg button{ border:none; background:none; padding:4px 11px; border-radius:999px; font-size:0.7rem; font-weight:bold; color:var(--muted); }
@@ -170,7 +170,7 @@ main{ max-width:680px; margin:0 auto; padding:16px 14px 26px; }
 .chartx{ display:flex; gap:3px; margin-top:4px; } .chartx span{ flex:1; text-align:center; font-size:0.55rem; color:#8A97A3; }
 .radar svg{ width:100%; max-width:400px; margin:0 auto; }
 .balscore{ display:flex; align-items:center; justify-content:space-between; background:#EEF6F8; border-radius:10px; padding:10px 12px; margin:10px 0; }
-.balscore b{ font-family:Georgia,serif; font-size:1.3rem; color:var(--teal); }
+.balscore b{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1.3rem; color:var(--teal); }
 .catbar{ display:grid; grid-template-columns:100px 1fr 46px; align-items:center; gap:8px; font-size:0.74rem; margin-top:7px; }
 .catbar .tr{ height:8px; background:#EFEAE0; border-radius:999px; overflow:hidden; } .catbar .tr div{ height:100%; border-radius:999px; }
 .catbar .n{ text-align:right; color:var(--muted); font-size:0.7rem; }
@@ -178,7 +178,7 @@ main{ max-width:680px; margin:0 auto; padding:16px 14px 26px; }
 .hrow{ background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
 .hrow .top{ display:flex; align-items:center; gap:10px; padding:10px 12px; width:100%; background:none; border:none; text-align:left; }
 .hrow .dt{ width:42px; flex-shrink:0; text-align:center; background:#EEF6F8; border-radius:8px; padding:4px 0; line-height:1.1; }
-.hrow .dt b{ display:block; font-family:Georgia,serif; font-size:1rem; color:var(--teal); }
+.hrow .dt b{ display:block; font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1rem; color:var(--teal); }
 .hrow .dt span{ font-size:0.55rem; text-transform:uppercase; color:var(--muted); font-weight:bold; }
 .hrow .mid{ flex:1; min-width:0; } .hrow .a{ font-weight:bold; font-size:0.82rem; } .hrow .b2{ font-size:0.7rem; color:var(--muted); margin-top:2px; }
 .hrow .xp{ font-size:0.74rem; font-weight:bold; color:var(--orange); }
@@ -244,7 +244,7 @@ nav.tabs button.active{ color:var(--teal); }
 .clock{ text-align:center; margin:14px 0 6px; }
 .clock .ph{ font-size:0.74rem; font-weight:bold; letter-spacing:2px; text-transform:uppercase; }
 .clock .ph.work{ color:var(--teal-light); } .clock .ph.rest{ color:var(--gold); } .clock .ph.next{ color:#fff; } .clock .ph.complete{ color:#7EE0A1; }
-.clock .big{ font-family:Georgia,serif; font-size:3.6rem; line-height:1.05; font-variant-numeric:tabular-nums; }
+.clock .big{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:3.6rem; line-height:1.05; font-variant-numeric:tabular-nums; }
 .clock .sets{ display:flex; gap:6px; justify-content:center; margin-top:6px; }
 .clock .sets i{ width:22px; height:6px; border-radius:3px; background:rgba(255,255,255,0.2); }
 .clock .sets i.d{ background:var(--teal-light); } .clock .sets i.a{ background:#fff; }
@@ -261,8 +261,8 @@ nav.tabs button.active{ color:var(--teal); }
 .nextbox b{ color:#fff; }
 .testbox{ background:rgba(255,255,255,0.08); border-radius:14px; padding:14px; margin-top:12px; }
 .testbox h3{ font-size:1rem; } .testbox p{ font-size:0.78rem; color:rgba(255,255,255,0.75); margin:4px 0 10px; }
-.testbox input{ width:100%; border:none; border-radius:10px; padding:12px; font-size:1.3rem; text-align:center; font-family:Georgia,serif; color:var(--navy-deep); }
-.sw{ font-family:Georgia,serif; font-size:2.8rem; text-align:center; font-variant-numeric:tabular-nums; margin:4px 0 10px; }
+.testbox input{ width:100%; border:none; border-radius:10px; padding:12px; font-size:1.3rem; text-align:center; font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; color:var(--navy-deep); }
+.sw{ font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:2.8rem; text-align:center; font-variant-numeric:tabular-nums; margin:4px 0 10px; }
 .qopt{ display:block; width:100%; text-align:left; background:rgba(255,255,255,0.1); border:1.5px solid rgba(255,255,255,0.2); color:#fff; border-radius:10px; padding:10px 12px; margin-top:7px; font-size:0.84rem; }
 .qopt.right{ border-color:#7EE0A1; background:rgba(46,174,107,0.25); } .qopt.wrong{ border-color:#F08A7E; background:rgba(192,57,43,0.25); }
 .summary{ text-align:center; padding:20px 4px; }
@@ -270,7 +270,7 @@ nav.tabs button.active{ color:var(--teal); }
 .summary h2{ font-size:1.5rem; margin:6px 0 4px; }
 .sumstats{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin:16px 0; }
 .sumstats div{ background:rgba(255,255,255,0.08); border-radius:12px; padding:10px 4px; }
-.sumstats b{ display:block; font-family:Georgia,serif; font-size:1.3rem; } .sumstats span{ font-size:0.62rem; text-transform:uppercase; letter-spacing:.6px; color:rgba(255,255,255,0.65); }
+.sumstats b{ display:block; font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1.3rem; } .sumstats span{ font-size:0.62rem; text-transform:uppercase; letter-spacing:.6px; color:rgba(255,255,255,0.65); }
 .rpe{ display:flex; gap:6px; justify-content:center; margin:10px 0 16px; }
 .rpe button{ flex:1; max-width:62px; border:1.5px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.06); color:#fff; border-radius:12px; padding:8px 2px; font-size:1.3rem; }
 .rpe button span{ display:block; font-size:0.56rem; margin-top:2px; } .rpe button.on{ border-color:var(--gold); background:rgba(232,162,61,0.2); }
@@ -301,7 +301,7 @@ nav.tabs button.active{ color:var(--teal); }
 .phslot .art{ aspect-ratio:4/3; }
 .phslot span{ display:block; font-size:0.64rem; color:var(--navy-deep); padding:5px 6px 6px; line-height:1.2; }
 .phslot i{ position:absolute; top:5px; right:5px; background:var(--teal); color:#fff; font-style:normal; font-size:0.62rem; font-weight:bold; width:18px; height:18px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
-.summary textarea.txt{ display:block; width:100%; margin-top:12px; border:1.5px solid #DDE3E8; border-radius:12px; padding:10px 12px; font-family:Calibri,"Segoe UI",Arial,sans-serif; font-size:0.86rem; color:var(--navy-deep); resize:vertical; }
+.summary textarea.txt{ display:block; width:100%; margin-top:12px; border:1.5px solid #DDE3E8; border-radius:12px; padding:10px 12px; font-family:inherit; font-size:0.86rem; color:var(--navy-deep); resize:vertical; }
 
 /* ---------- language + weekly challenge ---------- */
 .langpill{ border:none; color:#fff; cursor:pointer; font:inherit; }
@@ -314,7 +314,7 @@ nav.tabs button.active{ color:var(--teal); }
 .chalbody h3{ font-size:1rem; line-height:1.2; margin-bottom:3px; }
 .chalstats{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:12px; }
 .chalstats div{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:8px 4px; text-align:center; }
-.chalstats b{ display:block; font-family:Georgia,serif; font-size:1rem; color:var(--navy-deep); }
+.chalstats b{ display:block; font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif; font-weight:700; font-size:1rem; color:var(--navy-deep); }
 .chalstats span{ font-size:0.58rem; text-transform:uppercase; letter-spacing:.4px; color:var(--muted); font-weight:bold; }
 .chalnote{ font-size:0.72rem; color:var(--muted); margin-top:10px; line-height:1.45; }
 #langSeg button{ font-size:0.68rem; padding:4px 8px; }
@@ -6006,6 +6006,372 @@ maybeOnboard();
 loadPhotos().then(()=>{ if(Object.keys(PHOTOS).length) refreshAll(); });
 
 </script>
+<style>
+.mp{padding:16px}
+.mp .mphead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mp .mphead h3{margin:0;font-size:1.05rem}
+.mp .lnk{border:1.5px solid #DDE3E8;background:#fff;border-radius:999px;padding:6px 12px;font-size:.76rem;font-weight:700;color:var(--navy-deep)}
+.mpweek{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:14px 0 12px}
+.mpd{border-radius:12px;padding:7px 2px 8px;text-align:center;background:#F6F4EF;border:1.5px solid transparent;cursor:pointer;min-width:0}
+.mpd .w{display:block;font-size:.62rem;color:#6B7A87;text-transform:uppercase;letter-spacing:.04em}
+.mpd .n{display:block;font-size:1rem;font-weight:700;margin:1px 0 4px}
+.mpd .t{display:block;font-size:.5rem;letter-spacing:-.02em;font-weight:700;border-radius:8px;padding:2px 0;margin:0 1px;color:#fff;line-height:1.15;word-break:break-word;hyphens:auto}
+.mpd.sel{border-color:var(--teal);background:#EEF6F8}
+.mpd.today .n{color:var(--teal)}
+.mpd .tm{display:block;width:5px;height:5px;border-radius:50%;background:var(--teal);margin:3px auto 0;opacity:0}
+.mpd.team .tm{opacity:1}
+.mpbox{border-radius:14px;background:#F6F4EF;padding:14px}
+.mpbox .k{display:inline-block;font-size:.64rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fff;border-radius:999px;padding:3px 9px}
+.mpbox h4{margin:8px 0 4px;font-size:1.08rem}
+.mpbox p{margin:0;font-size:.86rem;line-height:1.45;color:#3E4F5E}
+.mpbox .team{margin-top:8px;font-size:.8rem;color:var(--teal);font-weight:700}
+.mpbox .btns{display:flex;gap:8px;margin-top:12px}
+.mpnext{font-size:.8rem;color:#55636F;margin-top:10px}
+.mpask{margin-top:12px;padding:12px;border-radius:12px;border:1.5px dashed #D9711F;background:#FFF7EF}
+.mpask b{font-size:.86rem}
+.mpcal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px}
+.mpcal .h{font-size:.62rem;text-align:center;color:#6B7A87;text-transform:uppercase;padding:4px 0}
+.mpcal button{aspect-ratio:1/1;border-radius:10px;border:1.5px solid #E6E1D6;background:#fff;font-size:.86rem;font-weight:700;color:var(--navy-deep);position:relative;padding:0}
+.mpcal button.out{visibility:hidden}
+.mpcal button.past{opacity:.35}
+.mpcal button.m{background:var(--orange);border-color:var(--orange);color:#fff}
+.mpcal button.tr::after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--teal)}
+.mpcal button.m.tr::after{background:#fff}
+.mpcal button.td{box-shadow:inset 0 0 0 2px var(--teal)}
+.mpmon{display:flex;align-items:center;justify-content:space-between;margin-top:6px}
+.mpmon b{font-size:.98rem}
+.mpmon button{border:1.5px solid #DDE3E8;background:#fff;border-radius:10px;width:38px;height:34px;font-size:1rem}
+.mpleg{display:flex;gap:14px;flex-wrap:wrap;font-size:.72rem;color:#55636F;margin-top:8px}
+.mpleg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.mprow{display:flex;gap:10px}.mprow>*{flex:1}
+.mpup{margin:8px 0 0;padding:0;list-style:none;font-size:.82rem}
+.mpup li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #EFEAE0}
+.mpsci{font-size:.76rem;color:#55636F;line-height:1.45;margin-top:10px}
+</style>
+<script>
+/* ============================================================
+   MATCH-WEEK PLANNER
+   Players set their game days (weekly pattern and/or exact dates)
+   and team-training days. Every day gets a training type based on
+   how far it is from the last and the next game (MD-4 … MD+2):
+   strength 4 days before, running/skills 3 days before, short speed
+   2 days before, light coordination the day before, recovery after.
+   Two games a week shrink the week automatically.
+   ============================================================ */
+(function(){
+const TR = [
+["Your match week","O'yin haftangiz","Ваша игровая неделя"],
+["Edit","O'zgartirish","Изменить"],
+["Tell us your game days and the app plans every day around them: light the day before a game, recovery after, hard work when there is time.","O'yin kunlaringizni kiriting — ilova har kunni shunga moslaydi: o'yindan oldingi kun yengil, keyin tiklanish, vaqt bo'lsa — og'ir ish.","Укажите дни игр — приложение спланирует каждый день: накануне легко, после — восстановление, тяжёлая работа — когда есть время."],
+["Add my game days","O'yin kunlarimni qo'shish","Добавить дни игр"],
+["Match","O'yin","Матч"],["Light","Yengil","Легко"],["Recovery","Tiklanish","Восст."],["Rest","Dam","Отдых"],["Speed","Tezlik","Скорость"],["Skills","Mahorat","Техника"],["Strength","Kuch","Сила"],["Build","Rivoj","Развитие"],["Top-up","Qo'shimcha","Добор"],
+["Match day","O'yin kuni","День матча"],
+["Warm up well, play, then cool down, drink and eat within an hour.","Yaxshi qizining, o'ynang, so'ng soviting, bir soat ichida suv iching va ovqatlaning.","Хорошо разомнитесь, сыграйте, затем заминка, вода и еда в течение часа."],
+["Light coordination","Yengil koordinatsiya","Лёгкая координация"],
+["Game tomorrow: short, sharp and fresh. Footwork, quick touches and a few fast starts. No heavy legs, no long runs.","Ertaga o'yin: qisqa, tez va tetik. Oyoq harakati, tez tegishlar va bir necha tez start. Og'ir yuk va uzoq yugurish yo'q.","Завтра игра: коротко, резко и свежо. Работа ног, быстрые касания и несколько стартов. Без тяжёлых ног и долгого бега."],
+["Recovery day","Tiklanish kuni","День восстановления"],
+["The day after a game: easy movement, stretching, plenty of sleep and good food help your body bounce back.","O'yindan keyingi kun: yengil harakat, cho'zilish, yaxshi uyqu va ovqat tanangizni tiklaydi.","День после игры: лёгкое движение, растяжка, сон и хорошая еда помогают восстановиться."],
+["Top-up session","Qo'shimcha mashg'ulot","Добирающая тренировка"],
+["You played little or not at all, so today you make up the running and speed you missed.","Kam o'ynadingiz yoki o'ynamadingiz — bugun o'tkazib yuborgan yugurish va tezlikni to'ldirasiz.","Вы мало играли или не играли — сегодня добираете бег и скорость."],
+["Rest or mobility","Dam yoki harakatchanlik","Отдых или мобильность"],
+["Two days after a game: take the day off, or do 15 minutes of easy mobility.","O'yindan ikki kun o'tib: dam oling yoki 15 daqiqa yengil harakatchanlik mashqi qiling.","Два дня после игры: отдохните или сделайте 15 минут лёгкой мобильности."],
+["Speed & sharpness","Tezlik va o'tkirlik","Скорость и острота"],
+["Two days before the game: short, fast sprints with full rest in between. Quality, not quantity.","O'yindan ikki kun oldin: qisqa, tez sprintlar va orasida to'liq dam. Miqdor emas, sifat.","За два дня до игры: короткие быстрые спринты с полным отдыхом. Качество, а не объём."],
+["Skills & running","Mahorat va yugurish","Техника и бег"],
+["Three days out: your main ball-work day. Passing, dribbling, control and repeated runs.","O'yindan uch kun oldin: asosiy to'p bilan ish kuni. Uzatma, dribling, nazorat va takroriy yugurishlar.","За три дня: главный день работы с мячом. Пасы, дриблинг, контроль и повторные рывки."],
+["Strength & power","Kuch va portlovchanlik","Сила и мощность"],
+["Four days before the game: the best day for your hardest strength work. There is time to recover before you play.","O'yindan to'rt kun oldin: eng og'ir kuch mashqi uchun eng yaxshi kun. O'yingacha tiklanishga vaqt bor.","За четыре дня до игры: лучший день для самой тяжёлой силовой работы. До игры успеете восстановиться."],
+["Build day","Rivojlanish kuni","День развития"],
+["No game close by. Follow your program, or build strength and skills.","Yaqin orada o'yin yo'q. Dasturingizni bajaring yoki kuch va mahoratni oshiring.","Игры рядом нет. Следуйте программе или развивайте силу и технику."],
+["Recover & activate","Tiklanish va faollashish","Восстановление и активация"],
+["Games on back-to-back days: keep it very light. Mobility and a few touches only.","Ketma-ket kunlarda o'yin: juda yengil bo'lsin. Faqat harakatchanlik va bir necha tegish.","Игры два дня подряд: очень легко. Только мобильность и немного касаний."],
+["Team training today. Do the team session and use our 10-minute injury-prevention warm-up before it.","Bugun jamoa mashg'uloti. Jamoa mashg'ulotiga boring, undan oldin 10 daqiqalik jarohatdan saqlovchi qizishni bajaring.","Сегодня тренировка команды. Сходите на неё, а перед ней сделайте нашу 10-минутную разминку против травм."],
+["Team training today: keep your own extra work light.","Bugun jamoa mashg'uloti: o'zingizning qo'shimcha ishingizni yengil tuting.","Сегодня тренировка команды: свою доп. работу держите лёгкой."],
+["▶ Start · ~{0} min","▶ Boshlash · ~{0} daq","▶ Начать · ~{0} мин"],
+["Optional mobility","Ixtiyoriy harakatchanlik","Мобильность по желанию"],
+["Warm-up for team training","Jamoa mashg'uloti uchun qizish","Разминка перед тренировкой команды"],
+["Match warm-up","O'yin oldi qizish","Разминка перед матчем"],
+["Next game: {0} · in {1} days","Keyingi o'yin: {0} · {1} kundan keyin","Следующая игра: {0} · через {1} дн."],
+["Next game: tomorrow","Keyingi o'yin: ertaga","Следующая игра: завтра"],
+["Next game: today","Keyingi o'yin: bugun","Игра сегодня"],
+["No games planned in the next two weeks.","Keyingi ikki haftada o'yin rejalashtirilmagan.","В ближайшие две недели игр нет."],
+["How long did you play on {0}?","{0} kuni qancha o'ynadingiz?","Сколько вы играли {0}?"],
+["Didn't play","O'ynamadim","Не играл"],["Under 60 min","60 daqiqadan kam","Меньше 60 мин"],["60+ min","60+ daqiqa","60+ мин"],
+["Profile & game days","Profil va o'yin kunlari","Профиль и дни игр"],
+["Your profile","Profilingiz","Ваш профиль"],
+["Name","Ism","Имя"],["Age","Yosh","Возраст"],["Club or team (optional)","Klub yoki jamoa (ixtiyoriy)","Клуб или команда (по желанию)"],
+["Position","Pozitsiya","Позиция"],["Level","Daraja","Уровень"],["Stronger foot","Kuchliroq oyoq","Ведущая нога"],["Both","Ikkalasi","Обе"],
+["Games every week on","Har hafta o'yin kunlari","Игры каждую неделю в"],
+["Team training on","Jamoa mashg'uloti kunlari","Тренировки команды в"],
+["Pick one day for one game a week, or two days if you play twice a week.","Haftada bir o'yin bo'lsa bir kun, ikki o'yin bo'lsa ikki kun tanlang.","Выберите один день, если играете раз в неделю, или два — если дважды."],
+["Calendar: tap a date to add or remove a game","Kalendar: o'yin qo'shish yoki olib tashlash uchun sanani bosing","Календарь: нажмите на дату, чтобы добавить или убрать игру"],
+["Game","O'yin","Игра"],["Team training","Jamoa mashg'uloti","Тренировка команды"],["Today","Bugun","Сегодня"],
+["Coming games","Yaqin o'yinlar","Ближайшие игры"],
+["No games yet: choose a weekday above or tap dates in the calendar.","Hali o'yin yo'q: yuqoridan hafta kunini tanlang yoki kalendardan sanani bosing.","Игр пока нет: выберите день недели выше или нажмите даты в календаре."],
+["Save","Saqlash","Сохранить"],
+["Saved — your week is planned","Saqlandi — haftangiz rejalashtirildi","Сохранено — неделя спланирована"],
+["Clear all games","Barcha o'yinlarni o'chirish","Удалить все игры"],
+["How the plan works: hardest work 4 days before a game, ball work and running 3 days before, short speed 2 days before, light coordination the day before, recovery after. With two games a week, the hard days are dropped first.","Reja qanday ishlaydi: eng og'ir ish o'yindan 4 kun oldin, to'p bilan ish va yugurish 3 kun oldin, qisqa tezlik 2 kun oldin, yengil koordinatsiya bir kun oldin, keyin tiklanish. Haftada ikki o'yin bo'lsa, avval og'ir kunlar olib tashlanadi.","Как работает план: самая тяжёлая работа за 4 дня до игры, мяч и бег — за 3, короткая скорость — за 2, лёгкая координация — накануне, после — восстановление. При двух играх в неделю тяжёлые дни убираются первыми."],
+["Continue","Davom etish","Продолжить"],
+["Your game days","O'yin kunlaringiz","Ваши дни игр"],
+["Do you play matches? Add your game days so every session fits your week. You can change this any time.","O'yinlarda qatnashasizmi? Har bir mashg'ulot haftangizga mos bo'lishi uchun o'yin kunlarini qo'shing. Istalgan vaqt o'zgartirish mumkin.","Играете матчи? Добавьте дни игр, чтобы каждая тренировка подходила к вашей неделе. Можно изменить в любое время."],
+["Skip — show my program","O'tkazib yuborish — dasturimni ko'rsatish","Пропустить — показать программу"],
+["Under 14: strength days use bodyweight only.","14 yoshgacha: kuch kunlari faqat o'z vazni bilan.","До 14 лет: силовые дни только с собственным весом."],
+["Welcome to Ikjon Football Training","Ikjon Football Training'ga xush kelibsiz","Добро пожаловать в Ikjon Football Training"],
+["Tell us about you and your games. It takes one minute.","O'zingiz va o'yinlaringiz haqida aytib bering. Bir daqiqa oladi.","Расскажите о себе и своих играх. Это займёт минуту."],
+["Language","Til","Язык"],["Your name","Ismingiz","Ваше имя"],["Not sure","Bilmayman","Не знаю"],
+["Striker","Hujumchi","Нападающий"],["Winger","Qanot hujumchisi","Вингер"],["Midfielder","Yarim himoyachi","Полузащитник"],["Defender","Himoyachi","Защитник"],["Goalkeeper","Darvozabon","Вратарь"],
+["Beginner","Boshlang'ich","Начальный"],["Intermediate","O'rta","Средний"],["Advanced","Yuqori","Продвинутый"],
+["Left","Chap","Левая"],["Right","O'ng","Правая"],
+["Please enter your name","Iltimos, ismingizni kiriting","Пожалуйста, введите имя"]
+];
+TR.forEach(([en, uz, ru])=>{ I18N.uz[en] = uz; I18N.ru[en] = ru; });
+
+/* ---------- data ---------- */
+function sch(){
+  if(!state.schedule || typeof state.schedule !== "object") state.schedule = {};
+  const s = state.schedule;
+  ["matchWd","teamWd"].forEach(k=>{ if(!Array.isArray(s[k])) s[k] = []; });
+  ["add","rem","played"].forEach(k=>{ if(!s[k] || typeof s[k] !== "object") s[k] = {}; });
+  return s;
+}
+const pad = n => String(n).padStart(2, "0");
+const keyOf = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+const day0 = d => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
+function isMatch(d){ const s = sch(), k = keyOf(d); if(s.rem[k]) return false; return !!s.add[k] || s.matchWd.includes(d.getDay()); }
+function isTeam(d){ return sch().teamWd.includes(d.getDay()) && !isMatch(d); }
+function hasSchedule(){ const s = sch(); return s.matchWd.length > 0 || Object.keys(s.add).length > 0; }
+function nearMatch(d, dir, max){ for(let i = 1; i <= max; i++){ const x = addDays(d, dir * i); if(isMatch(x)) return { gap:i, date:x }; } return null; }
+
+/* day type from distance to the last and the next game */
+function dayType(d){
+  if(isMatch(d)) return "match";
+  const prev = nearMatch(d, -1, 10), next = nearMatch(d, 1, 14);
+  const gB = prev ? prev.gap : 99, gA = next ? next.gap : 99;
+  if(gA === 1 && gB === 1) return "between";
+  if(gA === 1) return "md-1";
+  if(gB === 1){ const p = sch().played[keyOf(prev.date)]; return (p === "none" || p === "lt60") ? "topup" : "md+1"; }
+  if(gA === 2) return "md-2";
+  if(gB === 2) return "md+2";
+  if(gA === 3) return "md-3";
+  if(gA === 4) return "md-4";
+  return "build";
+}
+const COLOR = { match:"#D9711F", "md-1":"#2E9B6F", "md+1":"#5B8DB8", topup:"#7A5CC2", "md+2":"#9AA7B2", "md-2":"#C9463D", "md-3":"#0097B2", "md-4":"#1A4264", build:"#3B6E8F", between:"#5B8DB8" };
+const SHORT = { match:"Match", "md-1":"Light", "md+1":"Recovery", topup:"Top-up", "md+2":"Rest", "md-2":"Speed", "md-3":"Skills", "md-4":"Strength", build:"Build", between:"Light" };
+const TITLE = { match:"Match day", "md-1":"Light coordination", "md+1":"Recovery day", topup:"Top-up session", "md+2":"Rest or mobility", "md-2":"Speed & sharpness", "md-3":"Skills & running", "md-4":"Strength & power", build:"Build day", between:"Recover & activate" };
+const WHY = {
+  match:"Warm up well, play, then cool down, drink and eat within an hour.",
+  "md-1":"Game tomorrow: short, sharp and fresh. Footwork, quick touches and a few fast starts. No heavy legs, no long runs.",
+  "md+1":"The day after a game: easy movement, stretching, plenty of sleep and good food help your body bounce back.",
+  topup:"You played little or not at all, so today you make up the running and speed you missed.",
+  "md+2":"Two days after a game: take the day off, or do 15 minutes of easy mobility.",
+  "md-2":"Two days before the game: short, fast sprints with full rest in between. Quality, not quantity.",
+  "md-3":"Three days out: your main ball-work day. Passing, dribbling, control and repeated runs.",
+  "md-4":"Four days before the game: the best day for your hardest strength work. There is time to recover before you play.",
+  build:"No game close by. Follow your program, or build strength and skills.",
+  between:"Games on back-to-back days: keep it very light. Mobility and a few touches only."
+};
+function lighten(sess){ sess.items.forEach(it=>{ if(it.kind === "main") it.sets = Math.max(1, (it.sets || 2) - 1); }); return sess; }
+function named(names, d){ return names.map(n=> exByName(n)).filter(Boolean).map(ex=> mainItem(ex, d || dose(ex, {}))); }
+function sessionFor(type){
+  const lab = TITLE[type];
+  try{
+    if(type === "match") return { label:"Match warm-up", items: warmItems(4).concat(named(["Inside-Inside Touches","First-Step Acceleration"], { sets:1, work:20, rest:20 })) };
+    if(type === "md-1"){ const s = PRESETS.find(p=> p.id === "prematch").build(); s.label = lab; return s; }
+    if(type === "md+1" || type === "between"){ const s = PRESETS.find(p=> p.id === "recover").build(); s.label = lab; return s; }
+    if(type === "md+2"){ const s = buildFitPreset("fitmob"); s.label = "Optional mobility"; return s; }
+    if(type === "topup"){ const s = buildFitPreset("fitspeed"); s.label = lab; return s; }
+    if(type === "md-2"){ const s = lighten(buildFitPreset("fitspeed")); s.label = lab; return s; }
+    if(type === "md-3"){ const s = quickSession(["passing","dribbling","control","agility","speed"], 0, 3); s.label = lab; return s; }
+    if(type === "md-4"){ const s = buildFitPreset("fit20"); s.label = lab; return s; }
+    const s = quickSession(["passing","dribbling","control","quickfeet"], 0, 2); s.label = lab; return s;
+  }catch(e){ return null; }
+}
+function teamWarm(){ try{ const s = buildFitPreset("fitknee"); s.label = "Warm-up for team training"; return s; }catch(e){ return null; } }
+function niceDate(d){ return wd(d.getDay()) + " " + d.getDate() + " " + mon(d.getMonth()); }
+
+/* ---------- home card ---------- */
+let selDay = 0;
+function ensureHost(){
+  let h = document.getElementById("homeWeek");
+  if(!h){ h = document.createElement("div"); h.id = "homeWeek"; h.className = "card mp"; const hero = document.getElementById("homeHero"); hero.parentNode.insertBefore(h, hero.nextSibling); }
+  return h;
+}
+function renderMP(){
+  const host = ensureHost(), today = day0(new Date());
+  if(!hasSchedule()){
+    host.innerHTML = `<div class="mphead"><h3>📅 ${L("Your match week")}</h3></div><p class="hint" style="margin:8px 0 12px;line-height:1.45">${L("Tell us your game days and the app plans every day around them: light the day before a game, recovery after, hard work when there is time.")}</p><button class="btn accent block" id="mpSetup">${L("Add my game days")}</button>`;
+    host.querySelector("#mpSetup").onclick = ()=> openEditor();
+    return;
+  }
+  const days = []; for(let i = 0; i < 7; i++) days.push(addDays(today, i));
+  const d = days[selDay], type = dayType(d), team = isTeam(d);
+  const cells = days.map((x, i)=>{ const t = dayType(x); return `<button class="mpd ${i === selDay ? "sel" : ""} ${i === 0 ? "today" : ""} ${isTeam(x) ? "team" : ""}" data-i="${i}"><span class="w">${i === 0 ? L("Today") : wd(x.getDay())}</span><span class="n">${x.getDate()}</span><span class="t" style="background:${COLOR[t]}">${L(SHORT[t])}</span><span class="tm"></span></button>`; }).join("");
+  const sess = sessionFor(type), mins_ = sess ? mins(sessionTime(sess.items)) : 0;
+  const age = +state.profile.age || 0;
+  const light = ["md-1","md+1","between","md+2","match"].includes(type);
+  let teamLine = "";
+  if(team) teamLine = `<div class="team">👥 ${L(light ? "Team training today: keep your own extra work light." : "Team training today. Do the team session and use our 10-minute injury-prevention warm-up before it.")}</div>`;
+  const youth = (type === "md-4" && age && age < 14) ? `<div class="team">${L("Under 14: strength days use bodyweight only.")}</div>` : "";
+  let btns = "";
+  if(sess) btns += `<button class="btn accent" id="mpGo">${type === "md+2" ? L("Optional mobility") : L("▶ Start · ~{0} min", mins_)}</button>`;
+  if(team && !light) btns += `<button class="btn ghost" id="mpTeam">${L("Warm-up for team training")}</button>`;
+  const next = isMatch(today) ? null : nearMatch(today, 1, 60);
+  const nextLine = isMatch(today) ? L("Next game: today") : next ? (next.gap === 1 ? L("Next game: tomorrow") : L("Next game: {0} · in {1} days", niceDate(next.date), next.gap)) : L("No games planned in the next two weeks.");
+  // ask minutes played for the most recent game (yesterday or today evening)
+  let ask = "";
+  const last = isMatch(today) && new Date().getHours() >= 18 ? { date: today } : nearMatch(today, -1, 2);
+  if(last && !sch().played[keyOf(last.date)]){
+    ask = `<div class="mpask"><b>${L("How long did you play on {0}?", niceDate(last.date))}</b><div class="chips mt8">${[["none","Didn't play"],["lt60","Under 60 min"],["60","60+ min"]].map(([v, t])=>`<button class="chip" data-pl="${v}">${L(t)}</button>`).join("")}</div></div>`;
+  }
+  host.innerHTML = `<div class="mphead"><h3>📅 ${L("Your match week")}</h3><button class="lnk" id="mpEdit">${L("Edit")}</button></div>
+    <div class="mpweek">${cells}</div>
+    <div class="mpbox"><span class="k" style="background:${COLOR[type]}">${L(SHORT[type])}</span><h4>${esc(L(TITLE[type]))}</h4><p>${esc(L(WHY[type]))}</p>${teamLine}${youth}${btns ? `<div class="btns">${btns}</div>` : ""}</div>
+    ${ask}<div class="mpnext">⚽ ${nextLine}</div>`;
+  host.querySelectorAll(".mpd").forEach(b=> b.onclick = ()=>{ selDay = +b.dataset.i; renderMP(); });
+  host.querySelector("#mpEdit").onclick = ()=> openEditor();
+  const go = host.querySelector("#mpGo"); if(go) go.onclick = ()=>{ if(type === "build" && state.active){ startProgramDay(state.active, progNext(state.active)); } else previewSession(sessionFor(type)); };
+  const tm = host.querySelector("#mpTeam"); if(tm) tm.onclick = ()=> previewSession(teamWarm());
+  host.querySelectorAll("[data-pl]").forEach(b=> b.onclick = ()=>{ sch().played[keyOf(last.date)] = b.dataset.pl; saveState(); renderMP(); });
+}
+
+/* ---------- editor: profile + weekly pattern + calendar ---------- */
+let calOff = 0, draft = null;
+const WD_ORDER = [1,2,3,4,5,6,0];
+function openEditor(opts){
+  opts = opts || {};
+  const s = sch();
+  draft = JSON.parse(JSON.stringify({ s, p: state.profile }));
+  if(!draft.p.foot) draft.p.foot = "";
+  calOff = 0;
+  drawEditor(opts);
+}
+function drawEditor(opts){
+  const s = draft.s, p = draft.p, today = day0(new Date());
+  const pos = [["striker","Striker"],["winger","Winger"],["midfielder","Midfielder"],["defender","Defender"],["goalkeeper","Goalkeeper"],["","Not sure"]];
+  const lvl = [["beg","Beginner"],["int","Intermediate"],["adv","Advanced"]];
+  const foot = [["left","Left"],["right","Right"],["both","Both"]];
+  const chips = (arr, cur, attr)=> arr.map(([v, t])=>`<button class="chip ${cur === v ? "on" : ""}" ${attr}="${v}">${L(t)}</button>`).join("");
+  const wchips = (sel, attr)=> WD_ORDER.map(i=>`<button class="chip ${sel.includes(i) ? "on" : ""}" ${attr}="${i}">${wd(i)}</button>`).join("");
+  // calendar
+  const m0 = new Date(today.getFullYear(), today.getMonth() + calOff, 1), dim = new Date(m0.getFullYear(), m0.getMonth() + 1, 0).getDate();
+  const lead = (m0.getDay() + 6) % 7;
+  const isM = d => { const k = keyOf(d); if(s.rem[k]) return false; return !!s.add[k] || s.matchWd.includes(d.getDay()); };
+  let cal = WD_ORDER.map(i=>`<div class="h">${wd(i)}</div>`).join("");
+  for(let i = 0; i < lead; i++) cal += `<button class="out" tabindex="-1"></button>`;
+  for(let dd = 1; dd <= dim; dd++){
+    const d = new Date(m0.getFullYear(), m0.getMonth(), dd), m = isM(d), tr = !m && s.teamWd.includes(d.getDay());
+    cal += `<button class="${m ? "m" : ""} ${tr ? "tr" : ""} ${+d === +today ? "td" : ""} ${d < today ? "past" : ""}" data-d="${keyOf(d)}" ${d < today ? "disabled" : ""}>${dd}</button>`;
+  }
+  const monthName = (MON_L[LANG] || MON_L.en)[m0.getMonth()] + " " + m0.getFullYear();
+  const up = []; for(let i = 0; i < 120 && up.length < 6; i++){ const d = addDays(today, i); if(isM(d)) up.push(d); }
+  const upHTML = up.length ? `<ul class="mpup">${up.map(d=>`<li><span>${niceDate(d)}</span><span class="hint">${(()=>{ const n = Math.round((d - today) / 864e5); return n === 0 ? L("Today") : "+" + n; })()}</span></li>`).join("")}</ul>` : `<p class="hint mt8">${L("No games yet: choose a weekday above or tap dates in the calendar.")}</p>`;
+  const head = opts.onboard
+    ? `<div class="sheethead"><div><h2>${L("Your game days")}</h2><div class="hint">${L("Do you play matches? Add your game days so every session fits your week. You can change this any time.")}</div></div></div>`
+    : `<div class="sheethead"><div><h2>${L("Profile & game days")}</h2></div><button class="x" aria-label="Close">✕</button></div>`;
+  const profile = opts.onboard ? "" : `<div class="card"><h3>${L("Your profile")}</h3>
+      <div class="mprow mt8"><label><span class="hint">${L("Name")}</span><input class="txt" id="edName" value="${esc(p.name || "")}" maxlength="30"></label><label style="max-width:90px"><span class="hint">${L("Age")}</span><input class="txt" id="edAge" type="number" inputmode="numeric" min="6" max="60" value="${esc(p.age || "")}"></label></div>
+      <label class="mt8" style="display:block"><span class="hint">${L("Club or team (optional)")}</span><input class="txt" id="edClub" value="${esc(p.club || "")}" maxlength="40"></label>
+      <div class="hint mt12">${L("Position")}</div><div class="chips mt8">${chips(pos, p.position || "", "data-ep")}</div>
+      <div class="hint mt12">${L("Level")}</div><div class="chips mt8">${chips(lvl, p.level || "int", "data-el")}</div>
+      <div class="hint mt12">${L("Stronger foot")}</div><div class="chips mt8">${chips(foot, p.foot || "", "data-ef")}</div></div>`;
+  openSheet(`${head}${profile}
+    <div class="card"><h3>${L("Games every week on")}</h3><p class="hint mt8">${L("Pick one day for one game a week, or two days if you play twice a week.")}</p><div class="chips mt8">${wchips(s.matchWd, "data-mw")}</div>
+      <h3 class="mt12">${L("Team training on")}</h3><div class="chips mt8">${wchips(s.teamWd, "data-tw")}</div></div>
+    <div class="card"><h3>${L("Calendar: tap a date to add or remove a game")}</h3>
+      <div class="mpmon"><button id="cPrev" ${calOff <= 0 ? "disabled" : ""}>‹</button><b>${monthName}</b><button id="cNext" ${calOff >= 5 ? "disabled" : ""}>›</button></div>
+      <div class="mpcal">${cal}</div>
+      <div class="mpleg"><span><i style="background:var(--orange)"></i>${L("Game")}</span><span><i style="background:var(--teal);border-radius:50%"></i>${L("Team training")}</span><span><i style="box-shadow:inset 0 0 0 2px var(--teal)"></i>${L("Today")}</span></div>
+      <h3 class="mt12">${L("Coming games")}</h3>${upHTML}
+      <p class="mpsci">${L("How the plan works: hardest work 4 days before a game, ball work and running 3 days before, short speed 2 days before, light coordination the day before, recovery after. With two games a week, the hard days are dropped first.")}</p></div>
+    <button class="btn accent block" id="edSave">${L(opts.onboard ? "Continue" : "Save")}</button>
+    ${opts.onboard ? `<button class="btn ghost block mt8" id="edSkip">${L("Skip — show my program")}</button>` : `<button class="btn ghost block mt8" id="edClear">${L("Clear all games")}</button>`}`, { items:[] });
+  const sheet = document.getElementById("sheet");
+  const keepP = ()=>{ const n = sheet.querySelector("#edName"); if(n){ p.name = n.value.trim().slice(0, 30); p.age = sheet.querySelector("#edAge").value.trim().slice(0, 2); p.club = sheet.querySelector("#edClub").value.trim().slice(0, 40); } };
+  const redraw = ()=>{ keepP(); const sc = sheet.scrollTop; drawEditor(opts); document.getElementById("sheet").scrollTop = sc; };
+  const tog = (arr, v)=>{ const i = arr.indexOf(v); if(i >= 0) arr.splice(i, 1); else arr.push(v); };
+  sheet.querySelectorAll("[data-ep]").forEach(b=> b.onclick = ()=>{ p.position = b.dataset.ep; redraw(); });
+  sheet.querySelectorAll("[data-el]").forEach(b=> b.onclick = ()=>{ p.level = b.dataset.el; redraw(); });
+  sheet.querySelectorAll("[data-ef]").forEach(b=> b.onclick = ()=>{ p.foot = b.dataset.ef; redraw(); });
+  sheet.querySelectorAll("[data-mw]").forEach(b=> b.onclick = ()=>{ tog(s.matchWd, +b.dataset.mw); redraw(); });
+  sheet.querySelectorAll("[data-tw]").forEach(b=> b.onclick = ()=>{ tog(s.teamWd, +b.dataset.tw); redraw(); });
+  sheet.querySelectorAll("[data-d]").forEach(b=> b.onclick = ()=>{
+    const k = b.dataset.d, [y, mo, dd] = k.split("-").map(Number), d = new Date(y, mo - 1, dd), byWd = s.matchWd.includes(d.getDay());
+    if(isM(d)){ if(s.add[k]) delete s.add[k]; if(byWd) s.rem[k] = 1; } else { if(s.rem[k]) delete s.rem[k]; if(!byWd) s.add[k] = 1; }
+    redraw(); });
+  const pv = sheet.querySelector("#cPrev"), nx = sheet.querySelector("#cNext");
+  if(pv) pv.onclick = ()=>{ calOff = Math.max(0, calOff - 1); redraw(); };
+  if(nx) nx.onclick = ()=>{ calOff = Math.min(5, calOff + 1); redraw(); };
+  const commit = ()=>{
+    keepP();
+    // drop stale exceptions in the past
+    const t = keyOf(day0(new Date()));
+    Object.keys(s.add).forEach(k=>{ if(k < t && !s.played[k]) delete s.add[k]; });
+    Object.keys(s.rem).forEach(k=>{ if(k < t) delete s.rem[k]; });
+    state.schedule = s; state.profile = Object.assign(state.profile, p); saveState();
+  };
+  sheet.querySelector("#edSave").onclick = ()=>{
+    if(!opts.onboard && !(sheet.querySelector("#edName").value.trim())){ toast(L("Please enter your name")); return; }
+    commit(); closeSheet(); selDay = 0; refreshAll();
+    if(opts.onboard && opts.after) opts.after(); else toast("✅ " + L("Saved — your week is planned"));
+  };
+  const sk = sheet.querySelector("#edSkip"); if(sk) sk.onclick = ()=>{ closeSheet(); if(opts.after) opts.after(); };
+  const cl = sheet.querySelector("#edClear"); if(cl) cl.onclick = ()=>{ s.matchWd = []; s.add = {}; s.rem = {}; redraw(); };
+  const x = sheet.querySelector(".x"); if(x) x.onclick = closeSheet;
+}
+
+/* ---------- onboarding: profile first, then game days ---------- */
+function onboard(){
+  if(state.onboarded) return;
+  const p = { name: state.profile.name || "", age: state.profile.age || "", position: state.profile.position || "", level: state.profile.level || "int", foot: state.profile.foot || "", club: state.profile.club || "" };
+  const draw = ()=>{
+    const pos = [["striker","⚽ Striker"],["winger","Winger"],["midfielder","Midfielder"],["defender","Defender"],["goalkeeper","Goalkeeper"],["","Not sure"]];
+    const lvl = [["beg","Beginner"],["int","Intermediate"],["adv","Advanced"]], foot = [["left","Left"],["right","Right"],["both","Both"]];
+    const tr = s => s.replace("⚽ ", "");
+    const chips = (arr, cur, attr)=> arr.map(([v, t])=>`<button class="chip ${cur === v ? "on" : ""}" ${attr}="${v}">${L(tr(t))}</button>`).join("");
+    openSheet(`<div class="pagehead art" style="min-height:150px">${pic("home")}<div class="ov" style="min-height:150px;justify-content:flex-end"><h2>${L("Welcome to Ikjon Football Training")}</h2><p>${L("Tell us about you and your games. It takes one minute.")}</p></div></div>
+      <div class="card"><h3>${L("Language")}</h3><div class="chips mt8">${LANGS.map(x=>`<button class="chip ${LANG === x.id ? "on" : ""}" data-lg="${x.id}">${x.name}</button>`).join("")}</div></div>
+      <div class="card"><div class="mprow"><label><span class="hint">${L("Name")}</span><input class="txt" id="obName" placeholder="${L("Your name")}" value="${esc(p.name)}" maxlength="30"></label><label style="max-width:90px"><span class="hint">${L("Age")}</span><input class="txt" id="obAge" type="number" inputmode="numeric" min="6" max="60" value="${esc(p.age)}"></label></div>
+        <label class="mt8" style="display:block"><span class="hint">${L("Club or team (optional)")}</span><input class="txt" id="obClub" value="${esc(p.club)}" maxlength="40"></label></div>
+      <div class="card"><h3>${L("Position")}</h3><div class="chips mt8">${chips(pos, p.position, "data-p")}</div>
+        <h3 class="mt12">${L("Level")}</h3><div class="chips mt8">${chips(lvl, p.level, "data-l")}</div>
+        <h3 class="mt12">${L("Stronger foot")}</h3><div class="chips mt8">${chips(foot, p.foot, "data-f")}</div></div>
+      <button class="btn accent block" id="obGo">${L("Continue")}</button>`, { items:[] });
+    const sh = document.getElementById("sheet");
+    const keep = ()=>{ p.name = sh.querySelector("#obName").value.trim().slice(0, 30); p.age = sh.querySelector("#obAge").value.trim().slice(0, 2); p.club = sh.querySelector("#obClub").value.trim().slice(0, 40); };
+    sh.querySelectorAll("[data-lg]").forEach(b=> b.onclick = ()=>{ keep(); setLang(b.dataset.lg, true); draw(); });
+    sh.querySelectorAll("[data-p]").forEach(b=> b.onclick = ()=>{ keep(); p.position = b.dataset.p; draw(); });
+    sh.querySelectorAll("[data-l]").forEach(b=> b.onclick = ()=>{ keep(); p.level = b.dataset.l; draw(); });
+    sh.querySelectorAll("[data-f]").forEach(b=> b.onclick = ()=>{ keep(); p.foot = b.dataset.f; draw(); });
+    sh.querySelector("#obGo").onclick = ()=>{
+      keep(); if(!p.name){ toast(L("Please enter your name")); sh.querySelector("#obName").focus(); return; }
+      state.profile = Object.assign(state.profile, p); state.onboarded = true; saveState(); closeSheet(); refreshAll();
+      const pid = p.position && p.position !== "goalkeeper" ? "pos-" + p.position : "full-" + p.level;
+      openEditor({ onboard:true, after: ()=>{ returnTab = "home"; try{ openProgram(pid); }catch(e){ openProgram("full-" + p.level); } } });
+    };
+  };
+  draw();
+}
+maybeOnboard = onboard;
+
+/* ---------- wire into the app ---------- */
+const _renderHome = renderHome;
+renderHome = function(){ _renderHome(); try{ renderMP(); }catch(e){ console.warn(e); } };
+(function addSettingsRow(){
+  const n = document.getElementById("setName"); if(!n) return;
+  const row = document.createElement("div"); row.className = "setrow";
+  row.innerHTML = `<span>${L("Profile & game days")}</span><button class="btn ghost sm" id="mpSet">📅 ${L("Edit")}</button>`;
+  n.closest(".setrow").insertAdjacentElement("afterend", row);
+  row.querySelector("#mpSet").onclick = ()=> openEditor();
+})();
+window.IKMP = { dayType, isMatch, sch, keyOf, addDays, openEditor };
+renderMP();
+if(!state.onboarded) onboard();
+})();
+</script>
+
 <script>if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}</script>
 </body>
 </html>
