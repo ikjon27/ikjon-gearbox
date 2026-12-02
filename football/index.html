@@ -419,6 +419,7 @@ nav.tabs button.active{ color:var(--teal); }
   <section id="view-programs" class="view">
     <div class="label" data-t>Complete player · all 9 skills</div><div class="plist" id="plFull"></div>
     <div class="label" data-t>Athletic body · strength, speed & mobility</div><div class="plist" id="plFit"></div>
+    <div class="label" data-t>Footballer gym · by position</div><div class="plist" id="plGym"></div>
     <div class="label" data-t>At home · ball only</div><div class="plist" id="plHome"></div>
     <div class="label" data-t>Skill programs · one focus</div><div class="plist" id="plSkill"></div>
     <div class="label" data-t>Position programs</div><div class="plist" id="plPos"></div>
@@ -3116,6 +3117,7 @@ function programDay(pid, day){
   const P = programById(pid);
   if(P.group === "home") return homeDay(pid, day);
   if(P.group === "fit") return fitDay(pid, day);
+  if(P.group === "gym") return gymDay(pid, day);
   const type = dayType(day), wk = weekIndex(day), level = P.level;
   const primarySet = new Set(P.group === "full" ? [] : (P.group === "skill" ? [P.primary] : P.focus.slice(0,1)));
   let main = [];
@@ -3502,12 +3504,41 @@ function drawProp(ctx, pr, t, cur){
 }
 function drawHeld(ctx, pr, S, t){   // props held/attached to the body, drawn on top
   ctx.save(); ctx.lineCap = "round";
-  if(pr.k === "db"){ [S.lh, S.rh].forEach((h, i)=>{ ctx.globalAlpha = i ? 1 : 0.8; ctx.fillStyle = "#3A4650"; ctx.fillRect(h[0] - 7, h[1] - 2, 14, 4); ctx.fillRect(h[0] - 8, h[1] - 4.5, 4, 9); ctx.fillRect(h[0] + 4, h[1] - 4.5, 4, 9); }); }
+  if(pr.k === "db"){ (pr.one ? [S.rh] : [S.lh, S.rh]).forEach((h, i)=>{ if(pr.one) i = 1; ctx.globalAlpha = i ? 1 : 0.8; ctx.fillStyle = "#3A4650"; ctx.fillRect(h[0] - 7, h[1] - 2, 14, 4); ctx.fillRect(h[0] - 8, h[1] - 4.5, 4, 9); ctx.fillRect(h[0] + 4, h[1] - 4.5, 4, 9); }); }
   else if(pr.k === "ball"){ const h = [(S.lh[0]+S.rh[0])/2, (S.lh[1]+S.rh[1])/2 - 2]; drawBall(ctx, h[0], h[1], 7, t*4); }
   else if(pr.k === "rope"){ const a = t*2*PI*(pr.n || 2); const hx = (S.lh[0]+S.rh[0])/2, hy = (S.lh[1]+S.rh[1])/2;
     const top = S.head[1] - 12, bot = Math.max(S.lf[1], S.rf[1]) + 2; const y = (top + bot)/2 - Math.cos(a)*(bot - top)/2;
     ctx.strokeStyle = "#D9711F"; ctx.lineWidth = 1.8; ctx.beginPath(); ctx.moveTo(S.lh[0], S.lh[1]); ctx.quadraticCurveTo(hx + Math.sin(a)*24, y, S.rh[0], S.rh[1]); ctx.stroke(); }
-  else if(pr.k === "band"){ const a = pr.from === "rfoot" ? S.rf : pr.from === "hands" ? [(S.lh[0]+S.rh[0])/2, (S.lh[1]+S.rh[1])/2] : S.rh;
+  else if(pr.k === "bb"){   // barbell seen end-on (a plate), across the shoulders in front view
+    const hm = [(S.lh[0]+S.rh[0])/2, (S.lh[1]+S.rh[1])/2];
+    if(pr.front){ const y = S.sh[1] - 2, x = S.sh[0]; ctx.strokeStyle = "#5B6770"; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(x - 46, y); ctx.lineTo(x + 46, y); ctx.stroke();
+      ctx.fillStyle = "#26323C"; [-1, 1].forEach(sg=>{ roundRect(ctx, x + sg*38 - 3, y - 13, 6, 26, 2); ctx.fill(); }); }
+    else {
+      let c = pr.at === "back" ? [S.sh[0] - 6, S.sh[1] + 1] : pr.at === "front" ? [S.sh[0] + 9, S.sh[1] + 2] : pr.at === "hip" ? [S.hip[0] + 2, S.hip[1] - 9]
+        : pr.at === "knees" ? [(S.lk[0]+S.rk[0])/2 - 2, Math.min(S.lk[1], S.rk[1]) - 8] : hm;
+      const r = pr.r || (pr.at === "knees" ? 7 : pr.at === "back" || pr.at === "front" ? 9 : 11);
+      if(!pr.at || pr.trap) c = [c[0], Math.min(c[1], FIT_GROUND - r)];
+      if(pr.trap){ ctx.strokeStyle = "#5B6770"; ctx.lineWidth = 2.2; ctx.beginPath(); ctx.moveTo(hm[0] - 16, hm[1]); ctx.lineTo(hm[0] + 16, hm[1]); ctx.stroke(); }
+      ctx.fillStyle = "#26323C"; ctx.beginPath(); ctx.arc(c[0], c[1], r, 0, 2*PI); ctx.fill();
+      ctx.strokeStyle = "#4A5866"; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.arc(c[0], c[1], r*0.68, 0, 2*PI); ctx.stroke();
+      ctx.fillStyle = "#C9D3DA"; ctx.beginPath(); ctx.arc(c[0], c[1], 2.4, 0, 2*PI); ctx.fill();
+      ctx.fillStyle = "#E8771F"; ctx.fillRect(c[0] - 1.2, c[1] - r + 1, 2.4, 3);
+    } }
+  else if(pr.k === "kb"){ const h = [(S.lh[0]+S.rh[0])/2, (S.lh[1]+S.rh[1])/2];
+    ctx.strokeStyle = "#26323C"; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(h[0], h[1] + 3, 3.6, PI, 2*PI); ctx.stroke();
+    ctx.fillStyle = "#26323C"; ctx.beginPath(); ctx.arc(h[0], h[1] + 8, 6, 0, 2*PI); ctx.fill(); ctx.fillStyle = "#E8771F"; ctx.fillRect(h[0] - 3, h[1] + 9, 6, 1.6); }
+  else if(pr.k === "mb"){ const h = [(S.lh[0]+S.rh[0])/2, (S.lh[1]+S.rh[1])/2 - 2];
+    ctx.fillStyle = "#7A3E2B"; ctx.beginPath(); ctx.arc(h[0], h[1], 8, 0, 2*PI); ctx.fill(); ctx.strokeStyle = "#3D1F15"; ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.arc(h[0], h[1], 8, -0.6, 0.6); ctx.stroke(); ctx.beginPath(); ctx.arc(h[0], h[1], 8, PI - 0.6, PI + 0.6); ctx.stroke(); }
+  else if(pr.k === "cable"){ const h = [(S.lh[0]+S.rh[0])/2, (S.lh[1]+S.rh[1])/2];
+    ctx.strokeStyle = "#8696A2"; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(h[0], h[1]); ctx.lineTo(h[0], -40); ctx.stroke();
+    ctx.fillStyle = "#26323C"; ctx.beginPath(); ctx.arc(h[0], h[1], 3.2, 0, 2*PI); ctx.fill(); }
+  else if(pr.k === "band2"){ ctx.strokeStyle = "#2E8B57"; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(S.lh[0], S.lh[1]); ctx.lineTo(S.rh[0], S.rh[1]); ctx.stroke(); }
+  else if(pr.k === "lm"){ const h = [(S.lh[0]+S.rh[0])/2, (S.lh[1]+S.rh[1])/2], f = [(S.lf[0]+S.rf[0])/2, FIT_GROUND - 1];
+    const e = [f[0] + (h[0] - f[0])*1.0, h[1]], a = [f[0] - (h[0] - f[0])*0.15, FIT_GROUND - 1];
+    ctx.strokeStyle = "#5B6770"; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(e[0], e[1]); ctx.stroke();
+    ctx.fillStyle = "#26323C"; ctx.beginPath(); ctx.arc(e[0], e[1] - 6, 7, 0, 2*PI); ctx.fill(); }
+  else if(pr.k === "band"){ const a = pr.from === "lfoot" ? S.lf : pr.from === "rfoot" ? S.rf : pr.from === "hands" ? [(S.lh[0]+S.rh[0])/2, (S.lh[1]+S.rh[1])/2] : S.rh;
     ctx.strokeStyle = "#2E8B57"; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(pr.to[0], pr.to[1]); ctx.stroke();
     ctx.fillStyle = "#5B6770"; ctx.fillRect(pr.to[0] - 3, pr.to[1] - 3, 6, 6); }
   else if(pr.k === "roller"){ const j = fjoint(S, pr.j || "rknee"); ctx.fillStyle = "#3A4650"; ctx.beginPath(); ctx.arc(j[0] + (pr.dx || 0), FIT_GROUND - 6, 6, 0, 2*PI); ctx.fill();
@@ -3717,6 +3748,7 @@ const FIT_CATS = [
   { id:"f-bal",  name:"Balance & Coordination",icon:"🤸", color:"#0097B2", focus:"Single-leg control, stability and body awareness" },
   { id:"f-jnt",  name:"Joints & Feet",         icon:"🦵", color:"#2E8B57", focus:"Knees, ankles, feet and calves — injury prevention" },
   { id:"f-mob",  name:"Mobility & Posture",    icon:"🧘", color:"#8A6D3B", focus:"Hips, spine and shoulders — move freely, stand tall" },
+  { id:"f-gym",  name:"Gym",                   icon:"🏋️", color:"#B03A2E", focus:"Barbell, dumbbell and kettlebell lifts used by professional teams" },
   { id:"f-rec",  name:"Recovery",              icon:"💆", color:"#34495E", focus:"Foam rolling and gentle release on rest days" },
 ];
 const MUSCLE_NAMES = { quads:"Quads", hamstrings:"Hamstrings", glutes:"Glutes", adductors:"Adductors", abductors:"Hip abductors", hipflexors:"Hip flexors",
@@ -4165,6 +4197,150 @@ FX("Foam Roll: Upper Back","f-rec","roll",["back","spine"],["roller"],"1x60/0","
   ["Roller under the upper back, knees bent","Lift the hips, hands behind the head","Roll from mid-back to shoulders"],
   rep({ tr:168, lt:-30, ls:80, rt:-28, rs:82, ...HH, dx:-8 }, { tr:168, lt:-30, ls:80, rt:-28, rs:82, ...HH, dx:8 }, { cyc:3, ax:"feet", props:[{ k:"rollerS", x:128 }], tags:[[0,1,"SLOW ROLLS"]] }), "Child's Pose"),
 ];
+/* ============================================================
+   FOOTBALLER GYM — barbell, dumbbell, kettlebell and machine work
+   used by the position gym programs. Every exercise names a
+   bodyweight substitute so the plan still works without a gym.
+   ============================================================ */
+const GA = {   // arm sets for loaded lifts (side view)
+  back:  { la:140, lw:-70, ra:136, rw:-74 },     // bar on the upper back
+  rack:  { la:-6, lw:-168, ra:-10, rw:-170 },    // front rack, elbows high
+  hang:  { la:92, lw:92, ra:90, rw:90 },         // arms straight down
+  over:  { la:-88, lw:-88, ra:-86, rw:-86 },     // locked out overhead
+};
+const GPO = {
+  dlLow:  { tr:-28, lt:14, ls:108, rt:18, rs:106, ...GA.hang },      // deadlift start
+  dlTop:  { tr:-90, lt:93, ls:93, rt:87, rs:87, ...GA.hang },
+  rdl:    { tr:-18, lt:100, ls:93, rt:98, rs:91, ...GA.hang },
+  hingeQ: { tr:-48, lt:48, ls:112, rt:50, rs:110, la:110, lw:118, ra:108, rw:116 }, // quarter hinge, arms back
+  fsq:    { tr:-66, lt:6, ls:118, rt:10, rs:116, ...GA.rack },
+  thrD:   { tr:204, lt:-35, ls:85, rt:-32, rs:86, la:22, lw:22, ra:20, rw:20 },
+  thrU:   { tr:180, lt:0, ls:90, rt:2, rs:92, la:2, lw:2, ra:0, rw:0 },
+  benchT: { tr:180, lt:8, ls:98, rt:12, rs:100, la:-90, lw:-90, ra:-88, rw:-88 },
+  benchB: { tr:180, lt:8, ls:98, rt:12, rs:100, la:118, lw:-72, ra:114, rw:-74 },
+};
+const GT = { heavy:"HEAVY · 2 REPS IN RESERVE", fast:"MOVE THE BAR FAST", stick:"STICK THE LANDING", hips:"HIPS BACK", lock:"LOCK OUT TALL", push:"PUSH, DON'T MOVE", throw:"THROW HARD", step:"STEP OFF · LAND · JUMP" };
+const animOf = (n, extra)=>{ const s = FIT.find(x=> x.n === n); const a = Object.assign({}, s.anim, extra || {}); delete a.hl; return a; };
+FIT.push(
+/* ===== knee-dominant ===== */
+FX("Back Squat","f-gym","gk",["quads","glutes","adductors","core"],["gym"],"4x40/120","4–6 reps · heavy, 2 reps in reserve",
+  ["Bar on the upper back, feet shoulder-width","Brace, sit down between the hips to thighs parallel","Drive up hard — knees track over the toes"],
+  rep(fp(PO.stand, GA.back), fp(PO.squat, GA.back), { cyc:2.8, held:[{ k:"bb", at:"back" }], tags:[[0,0.45,T.down2],[0.55,1,T.up]] }), "Goblet Squats"),
+FX("Front Squat","f-gym","gk",["quads","glutes","core"],["gym"],"4x40/120","4–6 reps, elbows high",
+  ["Bar on the front of the shoulders, elbows up","Sit straight down, chest tall","Stand up without letting the elbows drop"],
+  rep(fp(PO.stand, GA.rack), GPO.fsq, { cyc:2.8, held:[{ k:"bb", at:"front" }], tags:[[0,1,T.chest]] }), "Goblet Squats"),
+FX("Rear-Foot-Elevated Split Squat","f-gym","gk",["quads","glutes","adductors"],["db","chair"],"3x40/75","6–8 each leg with dumbbells",
+  ["Back foot on a bench, dumbbells at your sides","Lower the back knee toward the floor","Drive up through the front heel"],
+  rep({ tr:-90, rt:60, rs:95, lt:135, ls:200, ...AR.side }, { tr:-84, rt:14, rs:98, lt:150, ls:232, ...AR.side },
+    { cyc:2.8, ax:"rfoot", held:[{ k:"db" }], props:[{ k:"box", at:{ key:0, j:"lfoot", dx:-4, dy:2 }, w:30 }], tags:[[0,1,T.switch]] }), "Bulgarian Split Squats"),
+FX("Dumbbell Step-Ups","f-gym","gk",["quads","glutes"],["db","chair"],"3x40/75","6–8 each leg, knee-height box",
+  ["Dumbbells at your sides, whole foot on the box","Drive up through the top leg only","Step down slowly and switch"],
+  seq([[0,{ tr:-84, rt:-5, rs:95, lt:95, ls:95, ...AR.side }],[0.45,{ tr:-90, rt:88, rs:88, lt:20, ls:110, ...AR.side },{ py:{ j:"rfoot", y:FIT_GROUND-27 } }],
+    [0.55,{ tr:-90, rt:88, rs:88, lt:20, ls:110, ...AR.side },{ py:{ j:"rfoot", y:FIT_GROUND-27 } }],[1,{ tr:-84, rt:-5, rs:95, lt:95, ls:95, ...AR.side }]],
+    { cyc:2.6, ax:"rfoot", held:[{ k:"db" }], props:[{ k:"box", at:{ key:0, j:"rfoot", dx:2 }, w:38 }], tags:[[0,1,T.up]] }), "Step-Ups"),
+FX("Barbell Walking Lunge","f-gym","gk",["quads","glutes","adductors"],["gym"],"3x40/90","6 each leg, long steps",
+  ["Bar on the upper back, stand tall","Step long, back knee just above the floor","Push through the front heel into the next step"],
+  rep(fp(PO.splitT, GA.back), fp(PO.lungeR, GA.back), { cyc:2.6, ax:"rfoot", held:[{ k:"bb", at:"back" }], tags:[[0,1,T.chest]] }), "Forward Lunges"),
+FX("Barbell Lateral Lunge","f-gym","gk",["adductors","quads","glutes"],["gym"],"3x40/90","5 each side, sit into the hip",
+  ["Bar on the back, very wide stance","Sit into one hip, other leg straight","Push back to the middle and switch"],
+  seq([[0,{ tr:-86, lt:150, ls:96, rt:30, rs:30, la:170, lw:-100, ra:10, rw:-80 }],[0.5,mirF({ tr:-86, lt:150, ls:96, rt:30, rs:30, la:170, lw:-100, ra:10, rw:-80 })],
+    [1,{ tr:-86, lt:150, ls:96, rt:30, rs:30, la:170, lw:-100, ra:10, rw:-80 }]], { v:"front", cyc:3, ax:"feet", held:[{ k:"bb", at:"back", front:true }], tags:[[0,1,T.slow]] }), "Cossack Squats"),
+/* ===== hip-dominant & hamstrings ===== */
+FX("Trap-Bar Deadlift","f-gym","gh",["glutes","hamstrings","quads","back"],["gym"],"4x40/120","3–5 reps · heavy",
+  ["Stand in the middle of the bar, grip the handles","Hips down, chest up, brace","Push the floor away and stand tall"],
+  rep(GPO.dlLow, GPO.dlTop, { cyc:2.8, ax:"feet", held:[{ k:"bb", trap:true }], tags:[[0,0.45,GT.heavy],[0.55,1,GT.lock]] }), "Dumbbell Romanian Deadlift"),
+FX("Barbell Romanian Deadlift","f-gym","gh",["hamstrings","glutes","lowerback"],["gym"],"3x40/90","6–8 reps, slow down",
+  ["Bar against the thighs, soft knees","Push the hips back, bar slides down the legs","Stop when the hamstrings are tight, then stand"],
+  rep(GPO.dlTop, GPO.rdl, { cyc:3, ax:"feet", held:[{ k:"bb" }], tags:[[0,1,GT.hips]] }), "Dumbbell Romanian Deadlift"),
+FX("Barbell Hip Thrust","f-gym","gh",["glutes","hamstrings"],["gym"],"3x40/90","8 reps, 1 s squeeze at the top",
+  ["Upper back on a bench, bar over the hips","Drive the hips up until the body is flat","Chin tucked, squeeze — lower with control"],
+  rep(GPO.thrD, GPO.thrU, { cyc:2.6, ax:"feet", held:[{ k:"bb", at:"hip" }], props:[{ k:"box", at:{ key:1, j:"shoulder", dx:-8, dy:6 }, w:26 }], tags:[[0.4,0.6,T.squeeze]] }), "Single-Leg Glute Bridges"),
+FX("Kettlebell Single-Leg RDL","f-gym","gh",["hamstrings","glutes","core"],["kb"],"3x40/60","6–8 each leg",
+  ["Kettlebell in the opposite hand to the standing leg","Hinge forward, back leg long, hips square","Stand up by squeezing the standing glute"],
+  rep({ tr:-90, lt:93, ls:93, rt:100, rs:100, ...AR.down }, BS, { cyc:3, ax:"lfoot", held:[{ k:"kb" }], tags:[[0,1,T.back]] }), "Single-Leg Deadlift"),
+FX("Glute-Ham Raise","f-gym","gh",["hamstrings","glutes"],["gym"],"3x30/90","5–6 slow reps",
+  ["Knees on the pad, feet locked in","Lower the body forward slowly","Pull yourself back up with the hamstrings"],
+  animOf("Nordic Hamstring Curls"), "Nordic Hamstring Curls"),
+FX("Lying Leg Curl","f-gym","gh",["hamstrings"],["gym"],"3x40/60","8–10, 3 s lowering",
+  ["Lie face down, pad just above the heels","Curl the heels toward the glutes","Lower slowly over 3 seconds"],
+  seq([[0,fp(PO.prone, { la:20, lw:20, ra:18, rw:18 }),{ py:{ j:"hip", y:FIT_GROUND-30 } }],[0.45,fp(PO.prone, { lt:186, ls:262, rt:184, rs:258, la:20, lw:20, ra:18, rw:18 }),{ py:{ j:"hip", y:FIT_GROUND-30 } }],
+    [0.55,fp(PO.prone, { lt:186, ls:262, rt:184, rs:258, la:20, lw:20, ra:18, rw:18 }),{ py:{ j:"hip", y:FIT_GROUND-30 } }],[1,fp(PO.prone, { la:20, lw:20, ra:18, rw:18 }),{ py:{ j:"hip", y:FIT_GROUND-30 } }]],
+    { cyc:2.6, ax:"hip", props:[{ k:"box", at:{ key:0, j:"hip", dx:8, dy:6 }, w:80 }], tags:[[0.55,1,T.down2]] }), "Nordic Hamstring Curls"),
+/* ===== power ===== */
+FX("Box Jumps","f-gym","gp",["glutes","quads","calves"],["gym"],"4x20/90","4 jumps, step down every time",
+  ["Quarter squat, arms swing back","Explode up onto the box","Land soft in a half squat, stand, step down"],
+  seq([[0,fp(PO.stand, AR.down)],[0.2,SQB],[0.4,fp(PO.stand, { la:-100, lw:-100, ra:-82, rw:-82, air:30, dx:14 })],
+    [0.6,fp(PO.halfSq, { dx:30 }),{ py:{ j:"feet", y:FIT_GROUND-34 } }],[0.85,fp(PO.stand, { dx:30 }),{ py:{ j:"feet", y:FIT_GROUND-34 } }],[1,fp(PO.stand, { dx:30 }),{ py:{ j:"feet", y:FIT_GROUND-34 } }]],
+    { cyc:2.6, ax:"feet", loop:false, fade:true, props:[{ k:"box", at:{ key:4, j:"feet", dy:0 }, w:42 }], tags:[[0.15,0.45,T.explode],[0.55,1,T.land]] }), "Jump Squats"),
+FX("Trap-Bar Jumps","f-gym","gp",["glutes","quads","calves"],["gym"],"4x20/90","4 jumps, light bar",
+  ["Light trap bar, quarter-squat start","Jump as high as you can","Land soft, reset, jump again"],
+  rep(fp(GPO.hingeQ, GA.hang), fp(PO.stand, { ...GA.hang, air:16, toe:40 }), { cyc:1.6, ax:"feet", held:[{ k:"bb", trap:true }], tags:[[0,0.5,T.explode],[0.5,1,T.land]] }), "Jump Squats"),
+FX("Kettlebell Swings","f-gym","gp",["glutes","hamstrings","core"],["kb"],"3x30/60","12–15 snappy swings",
+  ["Hike the bell back between the legs","Snap the hips forward, arms are just ropes","Bell floats to chest height, then hinge again"],
+  rep({ tr:-36, lt:60, ls:100, rt:62, rs:98, la:108, lw:120, ra:106, rw:118 }, { tr:-90, lt:93, ls:93, rt:87, rs:87, la:-6, lw:-6, ra:-8, rw:-8 },
+    { cyc:1.4, ax:"feet", held:[{ k:"kb" }], tags:[[0,1,"SNAP THE HIPS"]] }), "Glute Bridges"),
+FX("Med-Ball Scoop Throw","f-gym","gp",["glutes","hamstrings","core","shoulders"],["mb"],"4x20/60","5 throws, maximum height",
+  ["Hold the ball low between the knees","Drive the hips and throw up and back","Let it land, pick it up, reset"],
+  rep({ tr:-40, lt:40, ls:112, rt:42, rs:110, la:100, lw:100, ra:98, rw:98 }, fp(PO.stand, { la:-80, lw:-80, ra:-78, rw:-78, toe:40, air:4 }),
+    { cyc:1.6, ax:"feet", held:[{ k:"mb" }], tags:[[0,1,GT.throw]] }), "Standing Long Jump"),
+FX("Med-Ball Chest Pass","f-gym","gp",["chest","triceps","shoulders","core"],["mb"],"4x20/60","6 passes against a wall",
+  ["Athletic stance, ball at the chest","Step and push the ball hard to the wall","Catch, reset, repeat"],
+  rep(fp(PO.splitT, { tr:-86, ...AR.chest }), fp(PO.splitT, { tr:-80, la:-2, lw:-2, ra:-4, rw:-4 }), { cyc:1.4, ax:"feet", held:[{ k:"mb" }], tags:[[0,1,GT.throw]] }), "Push-Ups"),
+FX("Depth Jumps","f-gym","gp",["quads","glutes","calves"],["gym"],"3x20/90","4 jumps from a low box",
+  ["Stand on a low box","Step off, land on both feet","Jump up the instant you land"],
+  seq([[0,fp(PO.stand, AR.down),{ py:{ j:"feet", y:FIT_GROUND-30 } }],[0.25,fp(PO.stand, { la:150, lw:150, ra:146, rw:146, dx:16 }),{ py:{ j:"feet", y:FIT_GROUND-18 } }],
+    [0.45,fp(SQB, { dx:22 })],[0.7,fp(PO.stand, { la:-100, lw:-100, ra:-82, rw:-82, air:26, dx:22 })],[1,fp(PO.stand, { dx:22 })]],
+    { cyc:2.4, ax:"feet", loop:false, fade:true, props:[{ k:"box", at:{ key:0, j:"feet", dy:0 }, w:40 }], tags:[[0,1,GT.step]] }), "Hurdle Hops"),
+FX("Push Press","f-gym","gp",["shoulders","triceps","quads","core"],["gym"],"4x20/90","4–5 reps, legs start the bar",
+  ["Bar on the front of the shoulders","Dip a little at the knees","Drive up and press the bar overhead"],
+  seq([[0,fp(PO.stand, GA.rack)],[0.25,fp(PO.halfSq, { tr:-84, ...GA.rack, lt:64, rt:66, ls:108, rs:106 })],[0.5,fp(PO.stand, { ...GA.over, toe:30 })],[0.75,fp(PO.stand, GA.over)],[1,fp(PO.stand, GA.rack)]],
+    { cyc:2.4, ax:"feet", held:[{ k:"bb" }], tags:[[0,1,GT.fast]] }), "Push-Ups"),
+FX("Hang Power Clean","f-gym","gp",["glutes","hamstrings","back","shoulders"],["gym"],"4x20/120","3 reps · technique first",
+  ["Bar at the thighs, hips back","Jump — extend the hips, knees and ankles","Pull under and catch the bar on the shoulders"],
+  seq([[0,GPO.dlTop],[0.25,{ tr:-60, lt:70, ls:100, rt:72, rs:98, ...GA.hang }],[0.45,fp(PO.stand, { ...GA.hang, toe:40, air:4 })],
+    [0.6,fp(PO.halfSq, { tr:-80, ...GA.rack, lt:60, rt:62, ls:110, rs:108 })],[0.8,fp(PO.stand, GA.rack)],[1,GPO.dlTop]],
+    { cyc:2.8, ax:"feet", held:[{ k:"bb" }], tags:[[0,1,GT.fast]] }), "Jump Squats"),
+/* ===== upper body ===== */
+FX("Barbell Bench Press","f-gym","gu",["chest","triceps","shoulders"],["gym"],"4x40/120","4–6 reps, feet planted",
+  ["Eyes under the bar, shoulder blades pinched","Lower the bar to the lower chest","Press up — use a spotter for heavy sets"],
+  rep(GPO.benchT, GPO.benchB, { cyc:2.6, ax:"feet", held:[{ k:"bb" }], props:[{ k:"box", at:{ key:0, j:"shoulder", dx:16, dy:7 }, w:52 }], tags:[[0,0.45,T.down2],[0.55,1,T.up]] }), "Push-Ups"),
+FX("Dumbbell Bench Press","f-gym","gu",["chest","triceps","shoulders"],["db","gym"],"3x40/90","8–10 reps",
+  ["Lie on the bench, dumbbells over the chest","Lower to the sides of the chest","Press up and slightly together"],
+  rep(GPO.benchT, GPO.benchB, { cyc:2.6, ax:"feet", held:[{ k:"db" }], props:[{ k:"box", at:{ key:0, j:"shoulder", dx:16, dy:7 }, w:52 }], tags:[[0,1,T.slow]] }), "Push-Ups"),
+FX("One-Arm Dumbbell Row","f-gym","gu",["back","lats","biceps"],["db","chair"],"3x40/60","8–10 each arm",
+  ["One hand and knee on a bench, back flat","Row the dumbbell to the hip","Lower all the way, no twisting"],
+  rep({ tr:-10, lt:96, ls:94, rt:88, rs:92, la:90, lw:90, ra:92, rw:92 }, { tr:-10, lt:96, ls:94, rt:88, rs:92, la:90, lw:90, ra:168, rw:92 },
+    { cyc:2.2, ax:"feet", held:[{ k:"db", one:true }], props:[{ k:"box", at:{ key:0, j:"lhand", dy:2 }, w:28 }], tags:[[0,1,T.back]] }), "Inverted Rows"),
+FX("Lat Pulldown","f-gym","gu",["lats","back","biceps"],["gym"],"3x40/75","8–10, bar to the upper chest",
+  ["Sit tall, thighs under the pad","Pull the bar to the top of the chest","Let it rise slowly to full stretch"],
+  rep(fp(SEAT, { tr:-96, la:-96, lw:-96, ra:-94, rw:-94 }), fp(SEAT, { tr:-100, la:150, lw:-70, ra:146, rw:-72 }),
+    { cyc:2.4, ax:"hip", held:[{ k:"cable" }], props:[{ k:"box", at:{ key:0, j:"hip", dy:6 }, w:30 }], tags:[[0,1,T.chest]] }), "Inverted Rows"),
+FX("Band Pull-Aparts","f-gym","gu",["back","shoulders"],["band"],"2x30/30","15–20, slow",
+  ["Arms straight in front, band at chest height","Pull the band apart to your chest","Return slowly"],
+  rep(fp(FPO.stand, { la:200, lw:330, ra:-20, rw:210 }), FPO.tArms, { v:"front", cyc:2, held:[{ k:"band2" }], tags:[[0,1,"SQUEEZE THE SHOULDER BLADES"]] }), "Prone Reverse Fly"),
+/* ===== carries, core, neck, calves, adductors ===== */
+FX("Farmer's Walk","f-gym","gc",["forearms","core","back","glutes"],["db"],"3x30/60","30 m with heavy dumbbells",
+  ["Heavy weight in each hand, stand tall","Walk with short, quick steps","Don't lean — ribs down, shoulders back"],
+  seq([[0,{ tr:-90, lt:110, ls:100, rt:68, rs:86, ...AR.side }],[0.5,{ tr:-90, lt:68, ls:86, rt:110, rs:100, ...AR.side }],[1,{ tr:-90, lt:110, ls:100, rt:68, rs:86, ...AR.side }]],
+    { cyc:1.2, ax:"hip", held:[{ k:"db" }], tags:[[0,1,"WALK TALL"]] }), "Elbow Plank"),
+FX("Landmine Rotations","f-gym","gc",["obliques","core","shoulders"],["gym"],"3x30/60","6 each side, turn from the hips",
+  ["Hold the end of the bar at arm's length","Swing it to one hip, pivot the back foot","Turn through to the other side"],
+  seq([[0,{ tr:-90, lt:112, ls:96, rt:68, rs:84, la:-60, lw:-60, ra:-50, rw:-50 }],[0.5,mirF({ tr:-90, lt:112, ls:96, rt:68, rs:84, la:-60, lw:-60, ra:-50, rw:-50 })],
+    [1,{ tr:-90, lt:112, ls:96, rt:68, rs:84, la:-60, lw:-60, ra:-50, rw:-50 }]], { v:"front", cyc:2.4, ax:"feet", held:[{ k:"lm" }], tags:[[0,1,"TURN FROM THE HIPS"]] }), "Pallof Press"),
+FX("Neck Isometrics","f-gym","gc",["neck"],["none"],"2x30/20","4 directions · 10 s each",
+  ["Stand tall, hand on the forehead","Push the head into the hand — nothing moves","Repeat back and both sides"],
+  hold(fp(PO.stand, { ra:-10, rw:-150 }), { hd:-3 }, { cyc:2.4, ax:"feet", tags:[[0,1,GT.push]] })),
+FX("Standing Calf Raise (Dumbbell)","f-gym","gc",["calves","ankles"],["db"],"3x30/45","10–12, pause at the top",
+  ["Dumbbells at your sides","Rise high onto the toes","Lower slowly over 2 s"],
+  rep(fp(PO.stand, AR.side), fp(PO.stand, { ...AR.side, toe:55, air:6 }), { cyc:2.2, ax:"feet", held:[{ k:"db" }], tags:[[0,0.5,T.toes],[0.5,1,T.down2]] }), "Single-Leg Calf Raises"),
+FX("Seated Calf Raise","f-gym","gc",["calves","ankles"],["gym"],"3x30/45","12–15, bent knees (soleus)",
+  ["Sit, pad on the thighs, balls of the feet on the step","Push the knees up as high as you can","Lower slowly into a deep stretch"],
+  rep(SEAT, fp(SEAT, { ls:84, toe:40 }), { cyc:2, ax:"hip", held:[{ k:"bb", at:"knees" }], props:[{ k:"box", at:{ key:0, j:"hip", dy:6 }, w:30 }], tags:[[0,1,T.slow]] }), "Calf Raises"),
+FX("Band Hip Adduction","f-gym","gc",["adductors"],["band"],"3x30/30","12 each leg",
+  ["Band around the ankle, anchored to the side","Pull the leg across the body","Let it back out slowly"],
+  rep(fp(FPO.stand, { lt:118, ls:118, la:150, lw:120, ra:30, rw:60 }), fp(FPO.stand, { lt:86, ls:86, la:150, lw:120, ra:30, rw:60 }),
+    { v:"front", cyc:2, ax:"rfoot", held:[{ k:"band", from:"lfoot", to:[52, FIT_GROUND-6] }], tags:[[0,1,T.slow]] }), "Copenhagen Plank"),
+);
 const FIT_WARM_NEW = [
   E("Jumping Jacks (Easy)","Light jumping jacks to raise the heart rate.",["none"],"1x45/0","Easy rhythm",
     ["Jump out, arms up","Jump in, arms down","Stay light and relaxed"], { s:"fit", v:"front", cyc:1.1, k:[[0,FPO.stand],[0.5,fp(FPO.jackO, { air:3 })],[1,FPO.stand]], hl:["calves","shoulders"] }),
@@ -4209,7 +4385,8 @@ EXPHOTO["Inside-Inside Touches"]=[FBPH.croq];EXPHOTO_CREDIT["Inside-Inside Touch
    Day 1 and Day 30: fitness tests.  Day 29: taper.
    ============================================================ */
 const FIT_EQ = [{ id:"chair", label:"Chair or step" }, { id:"wall", label:"Wall" }, { id:"ball", label:"Ball" }, { id:"bar", label:"Pull-up bar" },
-  { id:"db", label:"Dumbbells" }, { id:"band", label:"Resistance band" }, { id:"roller", label:"Foam roller" }, { id:"rope", label:"Jump rope" }];
+  { id:"db", label:"Dumbbells" }, { id:"band", label:"Resistance band" }, { id:"roller", label:"Foam roller" }, { id:"rope", label:"Jump rope" },
+  { id:"gym", label:"Gym (barbell, bench, machines)" }, { id:"kb", label:"Kettlebell" }, { id:"mb", label:"Medicine ball" }];
 function fitEqSet(){ const s = state.settings.fitEq; return new Set(Array.isArray(s) ? s : ["chair","wall","ball"]); }
 function fitHasAll(ex){ const s = fitEqSet(); return ex.eq.every(e=> e === "none" || s.has(e)); }
 const FIT_BEG_SWAP = { "Push-Ups":"Knee Push-Ups", "Decline Push-Ups":"Push-Ups", "Nordic Hamstring Curls":"Single-Leg Glute Bridges", "V-Ups":"Tuck Crunches", "Jump Knee Tucks":"Jump Squats" };
@@ -4250,7 +4427,213 @@ const FIT_TESTS = [["f:pushup","Push-Ups"],["f:squat","Air Squats"],["f:plank","
  ["int","Intermediate","The full footballer body plan: strength, speed, power, balance, mobility and joint care — every day balanced."],
  ["adv","Advanced","High-volume athlete month: more sets, explosive work and short rests for serious players."]]
  .forEach(([lv, ln, desc])=> PROGRAMS.push({ id:"fit-"+lv, group:"fit", level:lv, name:"Athlete Body", sub:ln, art:"fit-"+lv, color:"#C0392B", desc,
-   focus: FIT_CATS.map(c=> c.id).filter(id=> id !== "f-rec") }));
+   focus: FIT_CATS.map(c=> c.id).filter(id=> id !== "f-rec" && id !== "f-gym") }));
+/* ============================================================
+   FOOTBALLER GYM PROGRAMS — one per position.
+   Built on published research with professional squads: heavy
+   strength + power once or twice a week in season (Rønnestad 2011,
+   Silva 2015, Styles 2016), hamstring & groin protection every week
+   (Nordic: van Dyk 2019 · Copenhagen: Harøy 2019) and the position
+   demands measured in elite matches (wide players sprint most,
+   centre-backs win the most aerial duels).
+   ============================================================ */
+Object.assign(FIT_POOLS, {
+  gsq: ["Back Squat","Front Squat"],
+  guni: ["Rear-Foot-Elevated Split Squat","Dumbbell Step-Ups","Barbell Walking Lunge","Barbell Lateral Lunge"],
+  ghinge: ["Trap-Bar Deadlift","Barbell Romanian Deadlift","Barbell Hip Thrust"],
+  gham: ["Nordic Hamstring Curls","Glute-Ham Raise","Kettlebell Single-Leg RDL","Lying Leg Curl"],
+  gvert: ["Box Jumps","Trap-Bar Jumps","Kettlebell Swings","Depth Jumps"],
+  gol: ["Hang Power Clean","Push Press"],
+  glat: ["Side-to-Side Jumps","Hurdle Hops"],
+  gthrow: ["Med-Ball Scoop Throw","Med-Ball Chest Pass"],
+  grot: ["Landmine Rotations","Pallof Press"],
+  gpush: ["Barbell Bench Press","Dumbbell Bench Press","Push Press"],
+  gpull: ["One-Arm Dumbbell Row","Lat Pulldown","Chin-Ups","Inverted Rows"],
+  gneck: ["Neck Isometrics"],
+  gcalf: ["Standing Calf Raise (Dumbbell)","Seated Calf Raise"],
+  gadd: ["Copenhagen Plank","Band Hip Adduction"],
+  gcarry: ["Farmer's Walk"],
+  gshoul: ["Band Pull-Aparts"],
+  gnord: ["Nordic Hamstring Curls"],
+});
+/* [pool, count, role]  role: pw power · st strength · ac accessory · pr prehab/core */
+const GYM_POS = {
+  cb: { name:"Centre-Back", sub:"Max strength, aerial power, duels", art:"gym-cb", pos:"defender",
+    why:"Centre-backs win the most headers and duels and sprint less than wide players, so the plan leans on heavy squats and deadlifts, jumping power, upper-body strength and a strong neck.",
+    A:[["gvert",1,"pw"],["gsq",1,"st"],["gpush",1,"st"],["gpull",1,"st"],["gnord",1,"ac"],["gneck",1,"pr"],["ant",1,"pr"]],
+    B:[["gol",1,"pw"],["ghinge",1,"st"],["guni",1,"ac"],["gpull",1,"st"],["gadd",1,"pr"],["gneck",1,"pr"],["grot",1,"pr"]],
+    C:[["gvert",1,"pw"],["guni",1,"st"],["gpush",1,"ac"],["gham",1,"ac"],["gcarry",1,"pr"],["gcalf",1,"pr"]] },
+  fb: { name:"Full-Back", sub:"Repeat sprints, hamstrings, groin", art:"gym-fb", pos:"defender",
+    why:"Full-backs cover big high-speed distances up and down the line and defend 1v1, so the plan protects hamstrings and groin and builds acceleration and single-leg strength.",
+    A:[["gvert",1,"pw"],["ghinge",1,"st"],["guni",1,"st"],["gnord",1,"ac"],["gadd",1,"pr"],["gpull",1,"ac"],["lat",1,"pr"]],
+    B:[["glat",1,"pw"],["gsq",1,"st"],["gham",1,"ac"],["gpush",1,"ac"],["gcalf",1,"pr"],["grot",1,"pr"]],
+    C:[["gvert",1,"pw"],["guni",1,"st"],["gham",1,"ac"],["gadd",1,"pr"],["gcalf",1,"pr"],["ant",1,"pr"]] },
+  cm: { name:"Midfielder", sub:"Strength-endurance, single-leg, anti-rotation", art:"gym-cm", pos:"midfielder",
+    why:"Midfielders run the most total distance and play under pressure from every side, so the plan builds single-leg strength, a core that resists twisting, and enough upper body to shield the ball.",
+    A:[["gthrow",1,"pw"],["guni",1,"st"],["ghinge",1,"st"],["gpull",1,"ac"],["grot",1,"pr"],["gadd",1,"pr"]],
+    B:[["gvert",1,"pw"],["gsq",1,"st"],["gham",1,"ac"],["gpush",1,"ac"],["gcalf",1,"pr"],["lat",1,"pr"]],
+    C:[["glat",1,"pw"],["guni",1,"st"],["gnord",1,"ac"],["gcarry",1,"pr"],["grot",1,"pr"],["gshoul",1,"pr"]] },
+  w: { name:"Winger", sub:"Speed, power, hamstring armour", art:"gym-w", pos:"winger",
+    why:"Wingers do the most sprints and the sharpest cuts in a match, so the plan is built around acceleration power, reactive jumps, strong calves and the hamstring and groin work that keeps sprinters on the pitch.",
+    A:[["gvert",1,"pw"],["ghinge",1,"st"],["guni",1,"st"],["gnord",1,"ac"],["gcalf",1,"pr"],["ant",1,"pr"]],
+    B:[["glat",1,"pw"],["gvert",1,"pw"],["gsq",1,"st"],["gham",1,"ac"],["gadd",1,"pr"],["lat",1,"pr"]],
+    C:[["gvert",1,"pw"],["guni",1,"st"],["gpull",1,"ac"],["gcalf",1,"pr"],["gadd",1,"pr"],["grot",1,"pr"]] },
+  st: { name:"Striker", sub:"Explosive power, hold-up strength", art:"gym-st", pos:"striker",
+    why:"Strikers win games in short bursts — first-step sprints, jumps and shots — and play with their back to goal, so the plan mixes heavy lifting, Olympic-style power, rotation for shooting and upper body to hold off defenders.",
+    A:[["gol",1,"pw"],["gsq",1,"st"],["gpush",1,"st"],["gpull",1,"ac"],["gnord",1,"ac"],["grot",1,"pr"]],
+    B:[["gvert",1,"pw"],["gthrow",1,"pw"],["ghinge",1,"st"],["guni",1,"ac"],["gadd",1,"pr"],["gneck",1,"pr"]],
+    C:[["glat",1,"pw"],["guni",1,"st"],["gpull",1,"st"],["gham",1,"ac"],["gcalf",1,"pr"],["ant",1,"pr"]] },
+  gk: { name:"Goalkeeper", sub:"Lateral power, upper body, shoulders", art:"gym-gk", pos:"goalkeeper",
+    why:"Goalkeepers dive, jump and land again and again, so the plan builds sideways power, strong hips and adductors, upper body and healthy shoulders.",
+    A:[["glat",1,"pw"],["gsq",1,"st"],["gpush",1,"st"],["gpull",1,"st"],["gshoul",1,"pr"],["lat",1,"pr"]],
+    B:[["gvert",1,"pw"],["gthrow",1,"pw"],["guni",1,"st"],["ghinge",1,"ac"],["gadd",1,"pr"],["grot",1,"pr"]],
+    C:[["glat",1,"pw"],["guni",1,"st"],["gpush",1,"ac"],["gpull",1,"ac"],["gshoul",1,"pr"],["gneck",1,"pr"]] },
+};
+const GYM_LIGHT = {
+  spd:    { title:"Speed & agility (light)", main:[["spd",2],["glat",1],["ankle",1],["bal",1]], cool:[["hip",1],["leg",1]] },
+  prehab: { title:"Prehab: hamstrings, groin, ankles", main:[["gnord",1],["gadd",1],["knee",1],["ankle",1],["ant",1],["lat",1]], cool:[["hip",1],["spine",1]] },
+  mob:    { title:"Mobility & core", main:[["hip",2],["spine",1],["posture",1],["ant",1],["bal",1]], cool:[["leg",1]] },
+};
+const GYM_WEEK = { pre:["A","spd","B","prehab","C","mob","rec"], in:["A","prehab","B","mob","spd","prehab","rec"] };
+const GYM_TITLE = { A:"Gym A — Strength", B:"Gym B — Power", C:"Gym C — Position work", rec:"Recovery & mobility" };
+const GYM_ICON = { A:"🏋️", B:"⚡", C:"🎯", spd:"💨", prehab:"🦵", mob:"🧘", rec:"🧘" };
+function gymSeason(){ return state.settings && state.settings.gymSeason === "pre" ? "pre" : "in"; }
+function gymKind(day){ if(day === 1 || day === 30) return "test"; return GYM_WEEK[gymSeason()][(day - 1) % 7]; }
+function gymDose(role, level, season, wk, taper){
+  const pre = season === "pre";
+  let d = role === "pw" ? { sets: pre ? 4 : 3, work:20, rest:90 } : role === "st" ? { sets: pre ? 4 : 3, work:40, rest:120 }
+        : role === "ac" ? { sets: pre ? 3 : 2, work:40, rest:75 } : { sets:2, work:30, rest:30 };
+  if(level === "beg" && role !== "pr") d.sets -= 1;
+  if(level === "adv" && (role === "st" || role === "pw") && pre) d.sets += 1;
+  if(wk === 0 && role === "st") d.sets -= 1;          // week 1: learn the lifts
+  if(wk === 2 && pre && role === "st") d.sets += 1;   // week 3: heaviest block
+  if(taper) d.sets -= 1;
+  d.sets = clamp(d.sets, 1, 6);
+  return d;
+}
+function gymSession(posId, kind, day, opts){
+  const G = GYM_POS[posId], level = (opts && opts.level) || state.profile.level || "int", season = (opts && opts.season) || gymSeason();
+  const wk = weekIndex(day), used = new Set(), out = [];
+  G[kind].forEach(([pool, n, role], si)=>{
+    let pl = pool; if(pl === "gol" && level !== "adv") pl = "gvert";
+    fitFill([[pl, n]], day + si*3, level, used, ex=> fitItem("main", ex, gymDose(role, level, season, wk, (opts && opts.taper) || day === 29))).forEach(x=> out.push(x));
+  });
+  return out;
+}
+function gymDay(pid, day){
+  const P = programById(pid), posId = P.gpos, level = state.profile.level || P.level, kind = gymKind(day), wk = weekIndex(day), used = new Set();
+  const warm = (n)=> FIT_WARM.slice(day % 3, day % 3 + n).concat(FIT_WARM).filter((x,i,a)=> a.indexOf(x) === i).slice(0, n)
+    .map(nm=> exByName(nm)).filter(Boolean).map(ex=>{ used.add(ex.n); return fitItem("warmup", ex, { sets:1, work:45, rest:0 }); });
+  const cool = (ex)=> fitItem("cool", ex, { sets:1, work: ex.catId === "f-rec" ? 60 : 40, rest:0 });
+  if(kind === "test"){
+    const tests = FIT_TESTS.map(([id, an])=>({ kind:"test", ex: exByName(an), catId: BENCH[id].catId, test:id, sets:1, work: BENCH[id].secs || 0, rest:0 }));
+    return { pid, day, type:"test", title: day === 1 ? "Day 1 — Baseline tests" : "Day 30 — Final tests", phase: day === 1 ? "Baseline" : "Final",
+      items: warm(4).concat(tests, fitFill([["hip",2],["spine",1]], day, level, used, cool)) };
+  }
+  if(kind === "rec"){
+    const R = FIT_DAYS[6];
+    const main = fitFill(R.main, day, level, used, ex=> fitItem("main", ex, ex.catId === "f-rec" ? { sets:1, work:60, rest:0 } : { sets:2, work:40, rest:10 }));
+    return { pid, day, type:"recovery", title:GYM_TITLE.rec, phase:"Recovery", items: warm(2).concat(main, fitFill(R.cool, day, level, used, cool)) };
+  }
+  if(GYM_LIGHT[kind]){
+    const T = GYM_LIGHT[kind];
+    const main = fitFill(T.main, day, level, used, (ex, pool)=> fitItem("main", ex, ["hip","spine","posture","leg"].includes(pool) ? { sets:2, work:40, rest:10 } : { sets:2, work:30, rest:30 }));
+    return { pid, day, type:"train", title:T.title, phase: PHASES[wk], items: warm(3).concat(main, fitFill(T.cool, day, level, used, cool)) };
+  }
+  const main = gymSession(posId, kind, day, { level }).filter(it=>{ if(used.has(it.ex.n)) return false; used.add(it.ex.n); return true; });
+  return { pid, day, type:"train", title: day === 29 ? "Taper — sharp & light" : GYM_TITLE[kind], phase: PHASES[wk],
+    items: warm(4).concat(main, fitFill([["hip",1],["leg",1]], day, level, used, cool)) };
+}
+/* ---------- gym programs: translations ---------- */
+[
+["Back Squat","Shtanga bilan o'tirish","Приседания со штангой"],["4–6 reps · heavy, 2 reps in reserve","4–6 marta · og'ir, yana 2 marta qila oladigan vazn","4–6 повторов · тяжело, 2 повтора в запасе"],
+["Bar on the upper back, feet shoulder-width","Shtanga yelka ortida, oyoqlar yelka kengligida","Штанга на верху спины, стопы на ширине плеч"],["Brace, sit down between the hips to thighs parallel","Qorinni qotiring, son polga parallel bo'lguncha o'tiring","Напрягите корпус, сядьте до параллели бёдер с полом"],["Drive up hard — knees track over the toes","Kuch bilan turing — tizzalar oyoq uchlari yo'nalishida","Мощно вставайте — колени идут по линии носков"],
+["Front Squat","Old shtanga bilan o'tirish","Фронтальные приседания"],["4–6 reps, elbows high","4–6 marta, tirsaklar baland","4–6 повторов, локти высоко"],["Bar on the front of the shoulders, elbows up","Shtanga yelkalar oldida, tirsaklar yuqorida","Штанга на передней части плеч, локти вверх"],["Sit straight down, chest tall","To'g'ri pastga o'tiring, ko'krak tik","Садитесь прямо вниз, грудь высоко"],["Stand up without letting the elbows drop","Tirsaklarni tushirmasdan turing","Вставайте, не опуская локти"],
+["Rear-Foot-Elevated Split Squat","Orqa oyoq ko'tarilgan split-o'tirish","Сплит-присед с задней ногой на скамье"],["6–8 each leg with dumbbells","Gantellar bilan har oyoqqa 6–8 ta","6–8 на каждую ногу с гантелями"],["Back foot on a bench, dumbbells at your sides","Orqa oyoq skameykada, gantellar yonda","Задняя нога на скамье, гантели по бокам"],["Lower the back knee toward the floor","Orqa tizzani polga tushiring","Опустите заднее колено к полу"],["Drive up through the front heel","Oldingi tovon orqali itarib turing","Вставайте через пятку передней ноги"],
+["Dumbbell Step-Ups","Gantel bilan qutiga chiqish","Зашагивания с гантелями"],["6–8 each leg, knee-height box","Har oyoqqa 6–8 ta, tizza balandligidagi quti","6–8 на каждую ногу, тумба до колена"],["Dumbbells at your sides, whole foot on the box","Gantellar yonda, butun oyoq qutida","Гантели по бокам, вся стопа на тумбе"],["Drive up through the top leg only","Faqat yuqoridagi oyoq bilan ko'tariling","Поднимайтесь только верхней ногой"],["Step down slowly and switch","Sekin tushing va almashtiring","Медленно спуститесь и смените ногу"],
+["Barbell Walking Lunge","Shtanga bilan yurib hamla","Выпады в ходьбе со штангой"],["6 each leg, long steps","Har oyoqqa 6 ta, uzun qadamlar","По 6 на ногу, длинные шаги"],["Bar on the upper back, stand tall","Shtanga yelka ortida, tik turing","Штанга на верху спины, стойте ровно"],["Step long, back knee just above the floor","Uzun qadam, orqa tizza poldan sal yuqorida","Длинный шаг, заднее колено чуть над полом"],["Push through the front heel into the next step","Oldingi tovon bilan itarib keyingi qadamga o'ting","Толкайтесь пяткой передней ноги в следующий шаг"],
+["Barbell Lateral Lunge","Shtanga bilan yonga hamla","Боковые выпады со штангой"],["5 each side, sit into the hip","Har tomonga 5 ta, songa o'tiring","По 5 в каждую сторону, садитесь в таз"],["Bar on the back, very wide stance","Shtanga orqada, juda keng turish","Штанга на спине, очень широкая стойка"],["Sit into one hip, other leg straight","Bir songa o'tiring, ikkinchi oyoq to'g'ri","Сядьте на одну сторону, другая нога прямая"],["Push back to the middle and switch","O'rtaga qayting va almashtiring","Вернитесь в центр и смените сторону"],
+["Trap-Bar Deadlift","Trap-gril bilan o'lik tortish","Становая тяга с трэп-грифом"],["3–5 reps · heavy","3–5 marta · og'ir","3–5 повторов · тяжело"],["Stand in the middle of the bar, grip the handles","Grif o'rtasida turing, tutqichlarni ushlang","Встаньте в центр грифа, возьмитесь за ручки"],["Hips down, chest up, brace","Son pastda, ko'krak yuqorida, qorin qattiq","Таз вниз, грудь вверх, корпус напряжён"],["Push the floor away and stand tall","Polni itaring va tik turing","Оттолкните пол и выпрямитесь"],
+["Barbell Romanian Deadlift","Shtanga bilan rumincha tortish","Румынская тяга со штангой"],["6–8 reps, slow down","6–8 marta, pastga sekin","6–8 повторов, вниз медленно"],["Bar against the thighs, soft knees","Shtanga sonlarga tegib turadi, tizzalar yumshoq","Штанга у бёдер, колени чуть согнуты"],["Push the hips back, bar slides down the legs","Sonni orqaga itaring, shtanga oyoq bo'ylab tushadi","Отведите таз назад, штанга скользит по ногам"],["Stop when the hamstrings are tight, then stand","Son orqasi tortilganda to'xtang va turing","Остановитесь, когда натянется задняя поверхность бедра, и вставайте"],
+["Barbell Hip Thrust","Shtanga bilan son ko'tarish","Ягодичный мост со штангой"],["8 reps, 1 s squeeze at the top","8 marta, yuqorida 1 s siqing","8 повторов, 1 с сжатия вверху"],["Upper back on a bench, bar over the hips","Yelka skameykada, shtanga son ustida","Верх спины на скамье, штанга на тазе"],["Drive the hips up until the body is flat","Tana tekis bo'lguncha sonni ko'taring","Поднимайте таз, пока тело не станет ровным"],["Chin tucked, squeeze — lower with control","Iyak ichkarida, siqing — nazorat bilan tushiring","Подбородок прижат, сожмите — опускайте под контролем"],
+["Kettlebell Single-Leg RDL","Girya bilan bir oyoqli tortish","Тяга на одной ноге с гирей"],["6–8 each leg","Har oyoqqa 6–8 ta","6–8 на каждую ногу"],["Kettlebell in the opposite hand to the standing leg","Girya tayanch oyoqqa qarama-qarshi qo'lda","Гиря в руке, противоположной опорной ноге"],["Hinge forward, back leg long, hips square","Oldinga egiling, orqa oyoq uzun, son to'g'ri","Наклон вперёд, задняя нога длинная, таз ровно"],["Stand up by squeezing the standing glute","Tayanch dumbani siqib turing","Вставайте, сжимая ягодицу опорной ноги"],
+["Glute-Ham Raise","Dumba-son orqasi ko'tarish","Ягодично-бицепсовый подъём"],["5–6 slow reps","5–6 ta sekin","5–6 медленных повторов"],["Knees on the pad, feet locked in","Tizzalar yostiqda, oyoqlar mahkamlangan","Колени на подушке, стопы зафиксированы"],["Lower the body forward slowly","Tanani oldinga sekin tushiring","Медленно опускайте тело вперёд"],["Pull yourself back up with the hamstrings","Son orqasi bilan o'zingizni tortib qayting","Подтяните себя обратно задней поверхностью бедра"],
+["Lying Leg Curl","Yotib oyoq bukish","Сгибание ног лёжа"],["8–10, 3 s lowering","8–10 ta, 3 s tushirish","8–10, опускание 3 с"],["Lie face down, pad just above the heels","Yuzingiz bilan yoting, yostiq tovondan sal yuqorida","Лягте лицом вниз, валик чуть выше пяток"],["Curl the heels toward the glutes","Tovonlarni dumbaga torting","Подтяните пятки к ягодицам"],["Lower slowly over 3 seconds","3 soniyada sekin tushiring","Медленно опускайте 3 секунды"],
+["Box Jumps","Qutiga sakrash","Прыжки на тумбу"],["4 jumps, step down every time","4 ta sakrash, har safar tushib qo'ying","4 прыжка, каждый раз сходите вниз"],["Quarter squat, arms swing back","Chorak o'tirish, qo'llar orqaga","Четверть приседа, руки назад"],["Explode up onto the box","Qutiga portlab sakrang","Взрывно прыгните на тумбу"],["Land soft in a half squat, stand, step down","Yarim o'tirishda yumshoq tushing, turing, pastga tushing","Мягко приземлитесь в полуприсед, выпрямитесь, сойдите"],
+["Trap-Bar Jumps","Trap-gril bilan sakrash","Прыжки с трэп-грифом"],["4 jumps, light bar","4 ta sakrash, yengil grif","4 прыжка, лёгкий гриф"],["Light trap bar, quarter-squat start","Yengil trap-gril, chorak o'tirishdan boshlang","Лёгкий трэп-гриф, старт из четверти приседа"],["Jump as high as you can","Iloji boricha baland sakrang","Прыгайте как можно выше"],["Land soft, reset, jump again","Yumshoq tushing, tayyorlaning, yana sakrang","Мягко приземлитесь, соберитесь, прыгайте снова"],
+["Kettlebell Swings","Girya silkitish","Махи гирей"],["12–15 snappy swings","12–15 ta tez silkitish","12–15 резких махов"],["Hike the bell back between the legs","Giryani oyoqlar orasidan orqaga olib boring","Заведите гирю назад между ног"],["Snap the hips forward, arms are just ropes","Sonni keskin oldinga itaring, qo'llar faqat arqon","Резко толкните таз вперёд, руки — просто верёвки"],["Bell floats to chest height, then hinge again","Girya ko'krak balandligiga chiqadi, keyin yana egiling","Гиря взлетает до груди, затем снова наклон"],
+["Med-Ball Scoop Throw","Medbolni yuqoriga otish","Бросок медбола вверх"],["5 throws, maximum height","5 ta otish, maksimal balandlik","5 бросков, максимальная высота"],["Hold the ball low between the knees","To'pni tizzalar orasida pastda ushlang","Держите мяч низко между коленей"],["Drive the hips and throw up and back","Son bilan itaring, yuqoriga va orqaga oting","Толкните тазом и бросьте вверх-назад"],["Let it land, pick it up, reset","Tushsin, oling, qayta tayyorlaning","Дайте упасть, поднимите, начните заново"],
+["Med-Ball Chest Pass","Medbolni ko'krakdan uzatish","Передача медбола от груди"],["6 passes against a wall","Devorga 6 ta uzatish","6 передач в стену"],["Athletic stance, ball at the chest","Sport turishi, to'p ko'krakda","Атлетическая стойка, мяч у груди"],["Step and push the ball hard to the wall","Qadam tashlab to'pni devorga kuchli itaring","Шагните и мощно толкните мяч в стену"],["Catch, reset, repeat","Ushlang, tayyorlaning, takrorlang","Поймайте, соберитесь, повторите"],
+["Depth Jumps","Balanddan tushib sakrash","Прыжки в глубину"],["4 jumps from a low box","Past qutidan 4 ta sakrash","4 прыжка с низкой тумбы"],["Stand on a low box","Past qutida turing","Встаньте на низкую тумбу"],["Step off, land on both feet","Tushing, ikki oyoqqa qo'ning","Шагните вниз, приземлитесь на обе ноги"],["Jump up the instant you land","Qo'nishingiz bilan darhol sakrang","Прыгайте вверх сразу после приземления"],
+["Push Press","Shvung bilan bosish","Швунг жимовой"],["4–5 reps, legs start the bar","4–5 marta, shtangani oyoqlar boshlaydi","4–5 повторов, штангу начинают ноги"],["Bar on the front of the shoulders","Shtanga yelkalar oldida","Штанга на передней части плеч"],["Dip a little at the knees","Tizzalarda sal cho'king","Слегка подсядьте в коленях"],["Drive up and press the bar overhead","Itarib shtangani bosh ustiga ko'taring","Толкните и выжмите штангу над головой"],
+["Hang Power Clean","Osilgan holatdan shtanga ko'tarish","Взятие на грудь с виса"],["3 reps · technique first","3 marta · avval texnika","3 повтора · сначала техника"],["Bar at the thighs, hips back","Shtanga sonda, son orqaga","Штанга у бёдер, таз назад"],["Jump — extend the hips, knees and ankles","Sakrang — son, tizza va to'piqni to'g'rilang","Прыжок — разогните таз, колени и голеностопы"],["Pull under and catch the bar on the shoulders","Ostiga kiring va shtangani yelkada ushlang","Подсядьте и поймайте штангу на плечи"],
+["Barbell Bench Press","Shtangani yotib bosish","Жим штанги лёжа"],["4–6 reps, feet planted","4–6 marta, oyoqlar polda","4–6 повторов, стопы на полу"],["Eyes under the bar, shoulder blades pinched","Ko'zlar shtanga ostida, kuraklar yig'ilgan","Глаза под грифом, лопатки сведены"],["Lower the bar to the lower chest","Shtangani ko'krakning pastki qismiga tushiring","Опустите штангу к низу груди"],["Press up — use a spotter for heavy sets","Yuqoriga bosing — og'ir setlarda sherik bo'lsin","Выжмите вверх — на тяжёлых подходах со страхующим"],
+["Dumbbell Bench Press","Gantelni yotib bosish","Жим гантелей лёжа"],["8–10 reps","8–10 marta","8–10 повторов"],["Lie on the bench, dumbbells over the chest","Skameykada yoting, gantellar ko'krak ustida","Лягте на скамью, гантели над грудью"],["Lower to the sides of the chest","Ko'krak yonlariga tushiring","Опустите к бокам груди"],["Press up and slightly together","Yuqoriga va sal birga bosing","Выжмите вверх, слегка сводя"],
+["One-Arm Dumbbell Row","Bir qo'lda gantel tortish","Тяга гантели одной рукой"],["8–10 each arm","Har qo'lga 8–10 ta","8–10 на каждую руку"],["One hand and knee on a bench, back flat","Bir qo'l va tizza skameykada, bel tekis","Рука и колено на скамье, спина ровная"],["Row the dumbbell to the hip","Gantelni songa torting","Тяните гантель к тазу"],["Lower all the way, no twisting","Oxirigacha tushiring, burilmang","Опускайте полностью, без скручивания"],
+["Lat Pulldown","Yuqori blokni tortish","Тяга верхнего блока"],["8–10, bar to the upper chest","8–10 ta, grif ko'krak yuqorisiga","8–10, гриф к верху груди"],["Sit tall, thighs under the pad","Tik o'tiring, sonlar yostiq ostida","Сядьте ровно, бёдра под валиком"],["Pull the bar to the top of the chest","Grifni ko'krak yuqorisiga torting","Тяните гриф к верху груди"],["Let it rise slowly to full stretch","To'liq cho'zilguncha sekin qo'yib yuboring","Медленно отпустите до полного растяжения"],
+["Band Pull-Aparts","Rezinani yonga cho'zish","Разведение резинки"],["15–20, slow","15–20 ta, sekin","15–20, медленно"],["Arms straight in front, band at chest height","Qo'llar oldinda to'g'ri, rezina ko'krak balandligida","Руки прямо перед собой, резинка на уровне груди"],["Pull the band apart to your chest","Rezinani ko'krakkacha yonga cho'zing","Разведите резинку до груди"],["Return slowly","Sekin qayting","Медленно вернитесь"],
+["Farmer's Walk","Fermer yurishi","Прогулка фермера"],["30 m with heavy dumbbells","Og'ir gantellar bilan 30 m","30 м с тяжёлыми гантелями"],["Heavy weight in each hand, stand tall","Har qo'lda og'ir yuk, tik turing","Тяжёлый вес в каждой руке, стойте ровно"],["Walk with short, quick steps","Qisqa, tez qadamlar bilan yuring","Идите короткими быстрыми шагами"],["Don't lean — ribs down, shoulders back","Egilmang — qovurg'alar pastda, yelkalar orqada","Не наклоняйтесь — рёбра вниз, плечи назад"],
+["Landmine Rotations","Landmayn burilishlari","Повороты с лендмайном"],["6 each side, turn from the hips","Har tomonga 6 ta, sondan buriling","По 6 в каждую сторону, поворот от таза"],["Hold the end of the bar at arm's length","Grif uchini cho'zilgan qo'llarda ushlang","Держите конец грифа на вытянутых руках"],["Swing it to one hip, pivot the back foot","Bir son tomonga olib boring, orqa oyoqni burang","Уведите к одному бедру, разверните заднюю стопу"],["Turn through to the other side","Boshqa tomonga buriling","Повернитесь в другую сторону"],
+["Neck Isometrics","Bo'yin izometriyasi","Изометрия для шеи"],["4 directions · 10 s each","4 yo'nalish · har biri 10 s","4 направления · по 10 с"],["Stand tall, hand on the forehead","Tik turing, qo'l peshonada","Стойте ровно, ладонь на лбу"],["Push the head into the hand — nothing moves","Boshni qo'lga itaring — hech narsa qimirlamaydi","Давите головой в руку — ничего не двигается"],["Repeat back and both sides","Orqaga va ikki yonga takrorlang","Повторите назад и в обе стороны"],
+["Standing Calf Raise (Dumbbell)","Gantel bilan boldirni ko'tarish","Подъёмы на носки с гантелями"],["10–12, pause at the top","10–12 ta, yuqorida to'xtang","10–12, пауза вверху"],["Dumbbells at your sides","Gantellar yonda","Гантели по бокам"],["Rise high onto the toes","Oyoq uchlariga baland ko'tariling","Поднимитесь высоко на носки"],["Lower slowly over 2 s","2 s da sekin tushing","Медленно опускайтесь 2 с"],
+["Seated Calf Raise","O'tirib boldirni ko'tarish","Подъёмы на носки сидя"],["12–15, bent knees (soleus)","12–15 ta, tizzalar bukilgan (kambalasimon)","12–15, колени согнуты (камбаловидная)"],["Sit, pad on the thighs, balls of the feet on the step","O'tiring, yostiq sonda, oyoq oldi pog'onada","Сядьте, валик на бёдрах, носки на платформе"],["Push the knees up as high as you can","Tizzalarni iloji boricha baland ko'taring","Поднимайте колени как можно выше"],["Lower slowly into a deep stretch","Chuqur cho'zilishgacha sekin tushiring","Медленно опуститесь в глубокое растяжение"],
+["Band Hip Adduction","Rezina bilan son ichini tortish","Приведение бедра с резинкой"],["12 each leg","Har oyoqqa 12 ta","12 на каждую ногу"],["Band around the ankle, anchored to the side","Rezina to'piqda, yon tomonga bog'langan","Резинка на лодыжке, закреплена сбоку"],["Pull the leg across the body","Oyoqni tana bo'ylab torting","Тяните ногу поперёк тела"],["Let it back out slowly","Sekin qaytaring","Медленно верните обратно"],
+["HEAVY · 2 REPS IN RESERVE","OG'IR · 2 MARTA ZAXIRADA","ТЯЖЕЛО · 2 ПОВТОРА В ЗАПАСЕ"],["MOVE THE BAR FAST","SHTANGANI TEZ HARAKATLANTIRING","ДВИГАЙТЕ ШТАНГУ БЫСТРО"],["STICK THE LANDING","QO'NISHDA QOTIB TURING","ЗАФИКСИРУЙТЕ ПРИЗЕМЛЕНИЕ"],["HIPS BACK","SON ORQAGA","ТАЗ НАЗАД"],["LOCK OUT TALL","TIK TURIB YAKUNLANG","ВЫПРЯМИТЕСЬ ДО КОНЦА"],["PUSH, DON'T MOVE","ITARING, QIMIRLAMANG","ДАВИТЕ, НЕ ДВИГАЯСЬ"],["THROW HARD","KUCHLI OTING","БРОСАЙТЕ МОЩНО"],["STEP OFF · LAND · JUMP","TUSHING · QO'NING · SAKRANG","ШАГ · ПРИЗЕМЛЕНИЕ · ПРЫЖОК"],["SNAP THE HIPS","SONNI KESKIN ITARING","РЕЗКО ТАЗОМ"],["SQUEEZE THE SHOULDER BLADES","KURAKLARNI SIQING","СВЕДИТЕ ЛОПАТКИ"],["WALK TALL","TIK YURING","ИДИТЕ РОВНО"],["TURN FROM THE HIPS","SONDAN BURILING","ПОВОРОТ ОТ ТАЗА"],
+["Gym","Sport zal","Зал"],["Barbell, dumbbell and kettlebell lifts used by professional teams","Professional jamoalar ishlatadigan shtanga, gantel va girya mashqlari","Упражнения со штангой, гантелями и гирей, которые используют профессиональные команды"],
+["Gym (barbell, bench, machines)","Sport zal (shtanga, skameyka, trenajyorlar)","Зал (штанга, скамья, тренажёры)"],["Kettlebell","Girya","Гиря"],["Medicine ball","Medbol","Медбол"],
+["Footballer gym · by position","Futbolchi uchun sport zal · pozitsiya bo'yicha","Зал для футболиста · по позициям"],
+["Centre-Back","Markaziy himoyachi","Центральный защитник"],["Full-Back","Qanot himoyachisi","Крайний защитник"],["Goalkeeper","Darvozabon","Вратарь"],
+["Max strength, aerial power, duels","Maksimal kuch, havodagi kurash, yakkama-yakka","Максимальная сила, игра в воздухе, единоборства"],["Repeat sprints, hamstrings, groin","Takroriy sprintlar, son orqasi, chov","Повторные спринты, задняя поверхность бедра, пах"],["Strength-endurance, single-leg, anti-rotation","Kuch-chidamlilik, bir oyoqli, burilishga qarshi","Силовая выносливость, одна нога, антиротация"],["Speed, power, hamstring armour","Tezlik, portlovchi kuch, son orqasi himoyasi","Скорость, мощность, защита задней поверхности бедра"],["Explosive power, hold-up strength","Portlovchi kuch, to'pni ushlab turish kuchi","Взрывная сила, сила для игры спиной"],["Lateral power, upper body, shoulders","Yon tomonga kuch, yuqori tana, yelkalar","Боковая мощность, верх тела, плечи"],
+["Centre-backs win the most headers and duels and sprint less than wide players, so the plan leans on heavy squats and deadlifts, jumping power, upper-body strength and a strong neck.","Markaziy himoyachilar eng ko'p bosh bilan o'ynash va yakkama-yakka kurashlarda qatnashadi, qanotdagilardan kamroq sprint qiladi. Shuning uchun reja og'ir o'tirish va tortish, sakrash kuchi, yuqori tana kuchi va kuchli bo'yinga tayanadi.","Центральные защитники выигрывают больше всего верховых мячей и единоборств и спринтуют меньше крайних, поэтому план опирается на тяжёлые приседания и тяги, прыжковую мощность, силу верха тела и крепкую шею."],
+["Full-backs cover big high-speed distances up and down the line and defend 1v1, so the plan protects hamstrings and groin and builds acceleration and single-leg strength.","Qanot himoyachilari chiziq bo'ylab katta tezlikda ko'p masofa bosadi va 1x1 himoyalanadi. Reja son orqasi va chovni himoya qiladi, tezlanish va bir oyoq kuchini oshiradi.","Крайние защитники пробегают большие скоростные дистанции по флангу и обороняются 1 в 1, поэтому план защищает заднюю поверхность бедра и пах и развивает ускорение и силу одной ноги."],
+["Midfielders run the most total distance and play under pressure from every side, so the plan builds single-leg strength, a core that resists twisting, and enough upper body to shield the ball.","Yarim himoyachilar eng ko'p masofa yuguradi va har tomondan bosim ostida o'ynaydi. Reja bir oyoq kuchini, burilishga chidamli korpusni va to'pni yopish uchun yuqori tana kuchini rivojlantiradi.","Полузащитники пробегают больше всех и играют под давлением со всех сторон, поэтому план развивает силу одной ноги, корпус, устойчивый к скручиванию, и верх тела для укрывания мяча."],
+["Wingers do the most sprints and the sharpest cuts in a match, so the plan is built around acceleration power, reactive jumps, strong calves and the hamstring and groin work that keeps sprinters on the pitch.","Qanot hujumchilari o'yinda eng ko'p sprint va keskin burilish qiladi. Reja tezlanish kuchi, reaktiv sakrashlar, kuchli boldir va sprinterlarni maydonda saqlaydigan son orqasi va chov mashqlariga qurilgan.","Вингеры делают больше всего спринтов и самые резкие смены направления, поэтому план построен на мощности ускорения, реактивных прыжках, сильных икрах и работе на заднюю поверхность бедра и пах, которая сохраняет спринтеров на поле."],
+["Strikers win games in short bursts — first-step sprints, jumps and shots — and play with their back to goal, so the plan mixes heavy lifting, Olympic-style power, rotation for shooting and upper body to hold off defenders.","Hujumchilar o'yinni qisqa portlashlar bilan hal qiladi — birinchi qadam, sakrash va zarbalar — va darvozaga orqa o'girib o'ynaydi. Reja og'ir mashqlar, olimpcha portlovchi kuch, zarba uchun burilish va himoyachilarni ushlab turish uchun yuqori tana kuchini birlashtiradi.","Нападающие решают матчи короткими рывками — первый шаг, прыжки и удары — и играют спиной к воротам, поэтому план сочетает тяжёлые упражнения, тяжелоатлетическую мощность, ротацию для удара и силу верха тела против защитников."],
+["Goalkeepers dive, jump and land again and again, so the plan builds sideways power, strong hips and adductors, upper body and healthy shoulders.","Darvozabonlar qayta-qayta sakraydi, yiqiladi va qo'nadi. Reja yon tomonga kuch, kuchli son va son ichi, yuqori tana va sog'lom yelkalarni rivojlantiradi.","Вратари снова и снова прыгают, падают и приземляются, поэтому план развивает боковую мощность, сильный таз и приводящие мышцы, верх тела и здоровые плечи."],
+["Speed & agility (light)","Tezlik va epchillik (yengil)","Скорость и ловкость (легко)"],["Prehab: hamstrings, groin, ankles","Profilaktika: son orqasi, chov, to'piq","Профилактика: задняя поверхность бедра, пах, голеностоп"],["Mobility & core","Harakatchanlik va korpus","Мобильность и корпус"],
+["Gym A — Strength","Zal A — Kuch","Зал A — Сила"],["Gym B — Power","Zal B — Portlovchi kuch","Зал B — Мощность"],["Gym C — Position work","Zal C — Pozitsiya mashqlari","Зал C — Работа по позиции"],
+["Gym A — Strength (MD-4)","Zal A — Kuch (O'-4)","Зал A — Сила (МД-4)"],["Gym B — Power, low volume (MD-2)","Zal B — Kuch, kam hajm (O'-2)","Зал B — Мощность, малый объём (МД-2)"],
+["How pro teams train in the gym","Professional jamoalar zalda qanday mashq qiladi","Как профессиональные команды тренируются в зале"],["The 4 pillars","4 ustun","4 основы"],["why","nega","зачем"],
+["Strength","Kuch","Сила"],["3–6 reps, heavy, 2–3 min rest","3–6 marta, og'ir, 2–3 daqiqa dam","3–6 повторов, тяжело, отдых 2–3 мин"],["Faster sprints and stronger duels","Tezroq sprint va kuchliroq kurash","Быстрее спринты, сильнее единоборства"],
+["Power","Portlovchi kuch","Мощность"],["3–5 fast reps, full rest","3–5 ta tez takror, to'liq dam","3–5 быстрых повторов, полный отдых"],["Jumps, first step, shots","Sakrash, birinchi qadam, zarbalar","Прыжки, первый шаг, удары"],
+["Hamstrings","Son orqasi","Задняя поверхность бедра"],["Nordic curls every week","Har hafta nordik bukishlar","Скандинавские сгибания каждую неделю"],["Fewer hamstring injuries","Son orqasi jarohatlari kamroq","Меньше травм задней поверхности бедра"],
+["Groin","Chov","Пах"],["Copenhagen plank every week","Har hafta Kopengagen planka","Копенгагенская планка каждую неделю"],["Fewer groin problems","Chov muammolari kamroq","Меньше проблем с пахом"],
+["Your season","Mavsumingiz","Ваш сезон"],["In-season · 2 gym days","Mavsum ichida · 2 zal kuni","В сезоне · 2 дня в зале"],["Pre-season / off-season · 3 gym days","Mavsum oldi / tashqari · 3 zal kuni","Предсезонка / межсезонье · 3 дня в зале"],
+["In season, keep the heavy day 3–4 days before a game and the light power day 2 days before. Nothing heavy the day before a match.","Mavsumda og'ir kunni o'yindan 3–4 kun oldin, yengil kuch kunini 2 kun oldin qiling. O'yindan bir kun oldin og'ir narsa yo'q.","В сезоне тяжёлый день — за 3–4 дня до игры, лёгкий скоростно-силовой — за 2 дня. Накануне матча ничего тяжёлого."],
+["Pick a weight you could lift 2 more times. Clean reps beat heavy, ugly ones.","Yana 2 marta ko'tara oladigan vaznni tanlang. Toza takrorlar og'ir, xunuk takrorlardan yaxshi.","Берите вес, который могли бы поднять ещё 2 раза. Чистые повторы лучше тяжёлых и некрасивых."],
+["Strength gains stay with one or two short sessions a week in season — you don't need more.","Mavsumda haftasiga bir-ikki qisqa mashg'ulot kuchni saqlab qoladi — ko'pi kerak emas.","В сезоне одна-две короткие тренировки в неделю сохраняют силу — больше не нужно."],
+["Elite clubs don't publish their exact gym plans. This one follows the research done with professional squads and the methods their coaches describe in public.","Top klublar aniq zal rejalarini e'lon qilmaydi. Bu reja professional jamoalar bilan o'tkazilgan tadqiqotlar va murabbiylar ochiq aytgan usullarga asoslangan.","Топ-клубы не публикуют точные планы для зала. Этот план основан на исследованиях с профессиональными командами и методах, которые их тренеры описывают публично."],
+["Under 16: learn every lift with light weights and a qualified coach before adding load.","16 yoshgacha: vazn qo'shishdan oldin har bir mashqni yengil vazn va malakali murabbiy bilan o'rganing.","До 16 лет: освойте каждое упражнение с лёгким весом и квалифицированным тренером, прежде чем добавлять нагрузку."],
+["Research","Tadqiqotlar","Исследования"]
+].forEach(([en, uz, ru])=>{ I18N.uz[en] = uz; I18N.ru[en] = ru; });
+Object.entries(GYM_POS).forEach(([k, G])=> PROGRAMS.push({ id:"gym-" + k, group:"gym", gpos:k, level:"int", name:G.name, sub:G.sub, art:G.art, color:"#B03A2E",
+  desc:G.why, focus:["f-gym","f-pwr","f-core","f-jnt"] }));
+function gymForProfile(){ const p = state.profile.position; return p === "winger" ? "gym-w" : p === "midfielder" ? "gym-cm" : p === "striker" ? "gym-st" : p === "goalkeeper" ? "gym-gk" : p === "defender" ? "gym-cb" : null; }
+function gymEnsureEq(){
+  if(state.settings.gymEqInit) return;
+  const s = fitEqSet(); ["gym","db","kb","mb","band","chair","bar"].forEach(e=> s.add(e));
+  state.settings.fitEq = Array.from(s); state.settings.gymEqInit = true; saveState();
+}
+function gymScienceHTML(P){
+  const G = GYM_POS[P.gpos], sea = gymSeason(), age = +state.profile.age || 0;
+  const rows = [["Strength","3–6 reps, heavy, 2–3 min rest","Faster sprints and stronger duels"],["Power","3–5 fast reps, full rest","Jumps, first step, shots"],
+    ["Hamstrings","Nordic curls every week","Fewer hamstring injuries"],["Groin","Copenhagen plank every week","Fewer groin problems"]];
+  return `<div class="card fitsci"><h3>🏟️ ${L("How pro teams train in the gym")}</h3>
+    <p class="hint" style="line-height:1.5">${L(G.why)}</p>
+    <div class="blockhead"><span>${L("The 4 pillars")}</span><span>${L("why")}</span></div>
+    <table class="bench mt8">${rows.map(r=>`<tr><td><b>${L(r[0])}</b></td><td>${L(r[1])}</td><td>${L(r[2])}</td></tr>`).join("")}</table>
+    <div class="blockhead"><span>${L("Your season")}</span></div>
+    <div class="chips" id="gymSea"><button class="chip ${sea === "in" ? "on" : ""}" data-s="in">${L("In-season · 2 gym days")}</button><button class="chip ${sea === "pre" ? "on" : ""}" data-s="pre">${L("Pre-season / off-season · 3 gym days")}</button></div>
+    <ul class="fitmyth mt12">
+      <li>${L("In season, keep the heavy day 3–4 days before a game and the light power day 2 days before. Nothing heavy the day before a match.")}</li>
+      <li>${L("Pick a weight you could lift 2 more times. Clean reps beat heavy, ugly ones.")}</li>
+      <li>${L("Strength gains stay with one or two short sessions a week in season — you don't need more.")}</li>
+      <li>${L("Elite clubs don't publish their exact gym plans. This one follows the research done with professional squads and the methods their coaches describe in public.")}</li>
+      ${age && age < 16 ? `<li><b>${L("Under 16: learn every lift with light weights and a qualified coach before adding load.")}</b></li>` : ""}
+    </ul>
+    <p class="hint mt8" style="font-size:.78rem;line-height:1.45">${L("Research")}: Rønnestad 2011 (JSCR) · Silva 2015 (Sports Med Open) · Styles 2016 (JSCR) · van Dyk 2019 (BJSM) · Harøy 2019 (BJSM)</p></div>`;
+}
+
 
 function fitItem(kind, ex, d){ return { kind, ex, catId: kind === "warmup" ? "warmup" : ex.catId, sets:d.sets, work:d.work, rest:d.rest }; }
 function fitFill(spec, day, level, used, opt){
@@ -4578,6 +4961,15 @@ PHOTO_LIB["homeroom"] = "img/35cb9008b103.jpg";  /* Canva AI image MAHYdpDPEQI *
 DEFAULT_PHOTO["home-mastery"] = "homeroom";
 PHOTO_LIB["athletepush"] = "img/6758f9231476.jpg";  /* Canva AI image MAHYeBCYfvI */
 PHOTO_LIB["athletemob"] = "img/e09e56b5a1b6.jpg";  /* Canva AI image MAHYeBKRBzQ */
+Object.assign(EXPHOTO, {"Back Squat": ["img/80caf2131315.jpg", "img/424ebacbde6c.jpg"], "Front Squat": ["img/4795ad9cefe5.jpg", "img/b533a67c89ea.jpg"], "Rear-Foot-Elevated Split Squat": ["img/8a846cd4f802.jpg", "img/6a6452395380.jpg"], "Dumbbell Step-Ups": ["img/573f80beda9b.jpg", "img/c8504a6b55a7.jpg"], "Barbell Walking Lunge": ["img/c35c552c8af2.jpg", "img/bbf23dd5a4ef.jpg"], "Barbell Lateral Lunge": ["img/31218123a8e3.jpg", "img/1a3bc1313ee6.jpg"], "Trap-Bar Deadlift": ["img/b490d46ec569.jpg", "img/df13840c0a3d.jpg"], "Barbell Romanian Deadlift": ["img/705ae1d5b1cc.jpg", "img/d9620fb854b7.jpg"], "Barbell Hip Thrust": ["img/e214d2076a7a.jpg", "img/673542263d7c.jpg"], "Kettlebell Single-Leg RDL": ["img/d501db66d408.jpg", "img/0b6d7ee4cafb.jpg"], "Glute-Ham Raise": ["img/5fb45c85a6c0.jpg", "img/ca342da7ec43.jpg"], "Lying Leg Curl": ["img/26174c79a704.jpg", "img/50b59ef73fd4.jpg"], "Box Jumps": ["img/357c64a9210e.jpg", "img/686c07acc615.jpg"], "Med-Ball Scoop Throw": ["img/35e2df15b463.jpg", "img/61187af6ab16.jpg"], "Med-Ball Chest Pass": ["img/92ef485b288b.jpg", "img/2b7b19cf81ca.jpg"], "Depth Jumps": ["img/44fa03487065.jpg", "img/b0263fd1bc10.jpg"], "Push Press": ["img/bf21339dd1f8.jpg", "img/d50b56b9b62f.jpg"], "Hang Power Clean": ["img/4ea19f1fae62.jpg", "img/ee91ebdbcd86.jpg"], "Barbell Bench Press": ["img/f9f55d13db89.jpg", "img/617099b9dbf9.jpg"], "Dumbbell Bench Press": ["img/b09fe9f00ae5.jpg", "img/903823ac497d.jpg"], "One-Arm Dumbbell Row": ["img/869fe6133168.jpg", "img/9f361b0e0934.jpg"], "Lat Pulldown": ["img/683a63a6ef6d.jpg", "img/b66573b23d7a.jpg"], "Band Pull-Aparts": ["img/bf8e0c71c5cb.jpg", "img/9711c228f254.jpg"], "Farmer's Walk": ["img/3a6f3dd42848.jpg", "img/d83388f419c2.jpg"], "Landmine Rotations": ["img/a7302f0c1804.jpg", "img/17db78d5a810.jpg"], "Neck Isometrics": ["img/42c89f5bfd5e.jpg", "img/f68bf8afeff5.jpg"], "Standing Calf Raise (Dumbbell)": ["img/538e570fad47.jpg", "img/ea7706aeebaa.jpg"], "Seated Calf Raise": ["img/a6cc3c6a61ef.jpg", "img/631b1cfc93a8.jpg"], "Kettlebell Swings": ["img/e5dd40a8c02e.jpg", "img/968c660d78f1.jpg"]});
+EXPHOTO_GYM_CREDIT: { Object.keys(["Back Squat", "Front Squat", "Rear-Foot-Elevated Split Squat", "Dumbbell Step-Ups", "Barbell Walking Lunge", "Barbell Lateral Lunge", "Trap-Bar Deadlift", "Barbell Romanian Deadlift", "Barbell Hip Thrust", "Kettlebell Single-Leg RDL", "Glute-Ham Raise", "Lying Leg Curl", "Box Jumps", "Med-Ball Scoop Throw", "Med-Ball Chest Pass", "Depth Jumps", "Push Press", "Hang Power Clean", "Barbell Bench Press", "Dumbbell Bench Press", "One-Arm Dumbbell Row", "Lat Pulldown", "Band Pull-Aparts", "Farmer's Walk", "Landmine Rotations", "Neck Isometrics", "Standing Calf Raise (Dumbbell)", "Seated Calf Raise", "Kettlebell Swings"]).forEach(n=>{ if(typeof EXPHOTO_CREDIT !== "undefined") EXPHOTO_CREDIT[n] = "Free Exercise DB"; }); }
+PHOTO_LIB["gym-cb"] = "img/df13840c0a3d.jpg"; DEFAULT_PHOTO["gym-cb"] = "gym-cb";
+PHOTO_LIB["gym-fb"] = "img/bbf23dd5a4ef.jpg"; DEFAULT_PHOTO["gym-fb"] = "gym-fb";
+PHOTO_LIB["gym-cm"] = "img/6a6452395380.jpg"; DEFAULT_PHOTO["gym-cm"] = "gym-cm";
+PHOTO_LIB["gym-w"] = "img/686c07acc615.jpg"; DEFAULT_PHOTO["gym-w"] = "gym-w";
+PHOTO_LIB["gym-st"] = "img/d50b56b9b62f.jpg"; DEFAULT_PHOTO["gym-st"] = "gym-st";
+PHOTO_LIB["gym-gk"] = "img/2b7b19cf81ca.jpg"; DEFAULT_PHOTO["gym-gk"] = "gym-gk";
+PHOTO_LIB["f-gym"] = "img/424ebacbde6c.jpg"; DEFAULT_PHOTO["f-gym"] = "f-gym";
 Object.assign(DEFAULT_PHOTO, { "fit-beg":"athletemob", "fit-int":"athletepush", "fit-adv":"athletepush", "f-str":"athletepush", "f-core":"athletepush",
   "f-pwr":"agility", "f-agi":"winger", "f-bal":"control", "f-jnt":"quickfeet", "f-mob":"athletemob", "f-rec":"athletemob" });
 
@@ -4806,7 +5198,7 @@ function progDesc(P){
     return L("A focused month on {0} — {1} — supported by {2} and {3}.", L(c.name).toLowerCase(), L(c.focus).toLowerCase(), sp[0], sp[1]); }
   return L(P.desc);
 }
-function progName(P){ return L(P.name) + (P.group === "full" || P.group === "fit" ? " · " + L(P.sub) : ""); }
+function progName(P){ return L(P.name) + (P.group === "full" || P.group === "fit" || P.group === "gym" ? " · " + L(P.sub) : ""); }
 
 /* ---------------- programs ---------------- */
 function progCard(P){
@@ -4821,6 +5213,7 @@ function renderPrograms(){
   $("plPos").innerHTML = PROGRAMS.filter(p=>p.group==="position").map(progCard).join("");
   $("plHome").innerHTML = PROGRAMS.filter(p=>p.group==="home").map(progCard).join("");
   $("plFit").innerHTML = PROGRAMS.filter(p=>p.group==="fit").map(progCard).join("");
+  { const mine = gymForProfile(); $("plGym").innerHTML = PROGRAMS.filter(p=>p.group==="gym").sort((a,b)=> (b.id === mine) - (a.id === mine)).map(progCard).join(""); }
   document.querySelectorAll("#view-programs .pcard").forEach(b=> b.onclick = ()=> openProgram(b.dataset.pid));
 }
 let currentProgram = null, returnTab = "programs";
@@ -4840,7 +5233,8 @@ function openProgram(pid){
         : `<button class="btn primary block" id="pgActivate">${L(done ? "Resume this program" : "Start this program")}</button>`}</div></div>`;
   const comp = benchCompare(pid);
   if(comp) html += `<div class="card"><h3>${L("Day 1 vs Day 30")}</h3><table class="bench mt8"><tr><th>${L("Test")}</th><th>${L("Day 1")}</th><th>${L("Day 30")}</th><th>${L("Change")}</th></tr>${comp}</table></div>`;
-  if(P.group === "fit") html += fitEqHTML();
+  if(P.group === "gym") gymEnsureEq();
+  if(P.group === "fit" || P.group === "gym") html += fitEqHTML();
   html += `<div class="card"><h3>${L("30-day plan")}</h3><p class="hint">${L("Tap a day to see every exercise and its timing.")}</p>`;
   for(let w=0; w<5; w++){
     const a = w*7+1, b = Math.min(a+6, 30);
@@ -4848,15 +5242,17 @@ function openProgram(pid){
     for(let d=a; d<=b; d++){
       const tp = dayType(d), isDone = ps && ps.done[d];
       html += `<button class="day ${isDone ? "done" : ""} ${tp==="recovery" ? "rec" : tp==="test" ? "test" : ""} ${act && d===next && !isDone ? "next" : ""}" data-d="${d}">
-        <b>${isDone ? "✓" : d}</b><span>${tp==="test" ? "📋" : tp==="recovery" ? "🧘" : "⚽"}</span></button>`;
+        <b>${isDone ? "✓" : d}</b><span>${P.group === "gym" && tp === "train" ? GYM_ICON[gymKind(d)] : tp==="test" ? "📋" : tp==="recovery" ? "🧘" : "⚽"}</span></button>`;
     }
     html += `</div>`;
   }
   html += `<div class="legend"><span>⚽ ${L("Training")}</span><span>🧘 ${L("Recovery")}</span><span>📋 ${L("Benchmark test")}</span></div>
     ${done ? `<button class="btn ghost block mt12" id="pgReset">${L("Reset this program")}</button>` : ""}</div>`;
   if(P.group === "fit") html += fitScienceHTML();
+  if(P.group === "gym") html += gymScienceHTML(P);
   $("view-program").innerHTML = html;
-  if(P.group === "fit") bindFitEq(()=> openProgram(pid));
+  if(P.group === "fit" || P.group === "gym") bindFitEq(()=> openProgram(pid));
+  document.querySelectorAll("#gymSea .chip").forEach(b=> b.onclick = ()=>{ state.settings.gymSeason = b.dataset.s; saveState(); openProgram(pid); });
   $("pgBack").onclick = ()=> switchTab(returnTab);
   if($("pgStart")) $("pgStart").onclick = ()=> previewDay(pid, next);
   if($("pgActivate")) $("pgActivate").onclick = ()=>{ state.active = pid; const s = progState(pid); s.started = s.started || Date.now(); saveState(); refreshAll(); openProgram(pid); toast(L("Program set — it's on your home screen")); };
@@ -6183,6 +6579,13 @@ function sessionFor(type){
     if(type === "md+1" || type === "between"){ const s = PRESETS.find(p=> p.id === "recover").build(); s.label = lab; return s; }
     if(type === "md+2"){ const s = buildFitPreset("fitmob"); s.label = "Optional mobility"; return s; }
     if(type === "topup"){ const s = buildFitPreset("fitspeed"); s.label = lab; return s; }
+    const gp = typeof GYM_POS !== "undefined" && state.active && /^gym-/.test(state.active) && !(+state.profile.age && +state.profile.age < 14) ? programById(state.active).gpos : null;
+    if(gp && (type === "md-4" || type === "md-2")){
+      const kind = type === "md-4" ? "A" : "B", day = new Date().getDate();
+      const items = (FIT_WARM.slice(0, 4).map(n=> exByName(n)).filter(Boolean).map(ex=> fitItem("warmup", ex, { sets:1, work:45, rest:0 })))
+        .concat(gymSession(gp, kind, day, { season:"in" }).map(it=> type === "md-2" ? Object.assign(it, { sets: Math.min(it.sets, 2) }) : it));
+      return { label: type === "md-4" ? "Gym A — Strength (MD-4)" : "Gym B — Power, low volume (MD-2)", items };
+    }
     if(type === "md-2"){ const s = lighten(buildFitPreset("fitspeed")); s.label = lab; return s; }
     if(type === "md-3"){ const s = quickSession(["passing","dribbling","control","agility","speed"], 0, 3); s.label = lab; return s; }
     if(type === "md-4"){ const s = buildFitPreset("fit20"); s.label = lab; return s; }
