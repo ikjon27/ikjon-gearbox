@@ -30,12 +30,12 @@
       }
     },
     "button_second": {
-      "en": "Education Portal",
-      "uz": "Ta'lim portali",
-      "link": "/learn/",
+      "en": "Education",
+      "uz": "Ta'lim",
+      "link": "/education/",
       "note": {
-        "en": "Courses and progress for IKJON students · sign in",
-        "uz": "IKJON o'quvchilari uchun kurslar va natijalar · kirish"
+        "en": "English courses · free level test & IELTS tools",
+        "uz": "Ingliz tili kurslari · bepul daraja testi va IELTS vositalari"
       }
     }
   },
@@ -49,8 +49,8 @@
       "uz": "Ikki yo'nalish"
     },
     "text": {
-      "en": "Our sport and health tools are open to everyone. The Education Portal is for IKJON students and teachers.",
-      "uz": "Sport va sog'liq vositalarimiz hamma uchun ochiq. Ta'lim portali IKJON o'quvchi va o'qituvchilari uchun."
+      "en": "Both are open to everyone. Use our free tools, or apply to study with us. IKJON students sign in to the learning app.",
+      "uz": "Ikkalasi ham hamma uchun ochiq. Bepul vositalardan foydalaning yoki biz bilan o'qish uchun ariza qoldiring. IKJON o'quvchilari o'quv ilovasiga kiradi."
     }
   },
   "services": [
@@ -91,32 +91,36 @@
     },
     {
       "name": {
-        "en": "Education Portal",
-        "uz": "Ta'lim portali"
+        "en": "Education",
+        "uz": "Ta'lim"
       },
       "text": {
-        "en": "Courses, learning apps and your progress in one place, for IKJON students and teachers. Sign in with the email and passcode from your centre.",
-        "uz": "IKJON o'quvchi va o'qituvchilari uchun kurslar, o'quv ilovalari va natijalaringiz bir joyda. Markazdan berilgan email va parol bilan kiring."
+        "en": "English courses in our centre or online, plus free tools for learners: a level test, IELTS and Multilevel calculators, reading tips and grammar lessons.",
+        "uz": "Markazimizda yoki onlayn ingliz tili kurslari hamda o'quvchilar uchun bepul vositalar: daraja testi, IELTS va Multilevel kalkulyatorlari, reading maslahatlari va grammatika darslari."
       },
       "points": [
         {
-          "en": "English courses and exam preparation",
-          "uz": "Ingliz tili kurslari va imtihonlarga tayyorgarlik"
+          "en": "Free English level test with instant result",
+          "uz": "Darhol natija beradigan bepul daraja testi"
         },
         {
-          "en": "Ona tili lessons",
-          "uz": "Ona tili darslari"
+          "en": "IELTS and Multilevel (CEFR) score calculators",
+          "uz": "IELTS va Multilevel (CEFR) ball kalkulyatorlari"
         },
         {
-          "en": "Learning apps for grammar, vocabulary and IELTS",
-          "uz": "Grammatika, lug'at va IELTS uchun o'quv ilovalari"
+          "en": "General English, IELTS, Multilevel, Kids English and Ona tili",
+          "uz": "Umumiy ingliz tili, IELTS, Multilevel, bolalar uchun ingliz tili va ona tili"
+        },
+        {
+          "en": "Apply online, then learn with the IKJON app",
+          "uz": "Onlayn ariza qoldiring va IKJON ilovasi bilan o'qing"
         }
       ],
       "status": "live",
       "button": {
-        "en": "Sign in to the portal",
-        "uz": "Portalga kirish",
-        "link": "/learn/"
+        "en": "Open Education",
+        "uz": "Ta'limni ochish",
+        "link": "/education/"
       },
       "image": "/brand/covers/edu.jpg"
     }
@@ -254,8 +258,8 @@
         "uz": "O'qish uchun yagona joy"
       },
       "text": {
-        "en": "Open the Education Portal so courses, homework and progress are in one place.",
-        "uz": "Kurslar, uy vazifalari va natijalar bir joyda bo'lishi uchun Ta'lim portalini ochish."
+        "en": "Bring courses, free resources, homework and progress together in one place.",
+        "uz": "Kurslar, bepul resurslar, uy vazifalari va natijalarni bir joyga jamlash."
       }
     },
     {
@@ -289,8 +293,8 @@
       "uz": "Biz bilan bog'laning"
     },
     "text": {
-      "en": "For courses, partnerships or questions about our apps, email ikjongearbox@gmail.com.",
-      "uz": "Kurslar, hamkorlik yoki ilovalarimiz bo'yicha savollar uchun ikjongearbox@gmail.com manziliga yozing."
+      "en": "To join a course, apply on the Education page. For partnerships or questions about our apps, email ikjongearbox@gmail.com.",
+      "uz": "Kursga yozilish uchun Ta'lim sahifasida ariza qoldiring. Hamkorlik yoki ilovalarimiz bo'yicha savollar uchun ikjongearbox@gmail.com manziliga yozing."
     },
     "links": [
       {
@@ -307,6 +311,21 @@
   },
   "footer": {
     "links": [
+      {
+        "en": "Education",
+        "uz": "Ta'lim",
+        "link": "/education/"
+      },
+      {
+        "en": "English level test",
+        "uz": "Daraja testi",
+        "link": "/education/english-level-test/"
+      },
+      {
+        "en": "IELTS calculator",
+        "uz": "IELTS kalkulyatori",
+        "link": "/education/ielts-band-score-calculator/"
+      },
       {
         "en": "Fitness & Sport",
         "uz": "Fitnes va sport",
