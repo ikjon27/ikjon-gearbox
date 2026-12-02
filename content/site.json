@@ -23,12 +23,20 @@
     "button_main": {
       "en": "Fitness & Sport",
       "uz": "Fitnes va sport",
-      "link": "/sport/"
+      "link": "/sport/",
+      "note": {
+        "en": "Training, rehab and fitness apps · free, no account",
+        "uz": "Mashg'ulot, reabilitatsiya va fitnes ilovalari · bepul, ro'yxatsiz"
+      }
     },
     "button_second": {
       "en": "Education Portal",
       "uz": "Ta'lim portali",
-      "link": "/learn/"
+      "link": "/learn/",
+      "note": {
+        "en": "Courses and progress for IKJON students · sign in",
+        "uz": "IKJON o'quvchilari uchun kurslar va natijalar · kirish"
+      }
     }
   },
   "services_intro": {

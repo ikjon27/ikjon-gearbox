@@ -77,8 +77,18 @@
     var b = d.brand || {}, h = d.hero || {}, out = [];
     var svc = list(d.services), edu = svc.filter(function (s) { return s.status === "soon"; })[0];
     var second = h.button_second && t(h.button_second, lang) ? '<a class="btn ghost" href="' + (safeLink(h.button_second.link) || "#services") + '">' + t(h.button_second, lang) + (edu ? ' <small>· ' + esc(STATUS.soon[lang] || STATUS.soon.en) + "</small>" : "") + "</a>" : "";
-    out.push('<section class="hero"><div class="wrap"><div class="hero-copy"><p class="kicker">' + t(h.label, lang) + "</p><h1>" + t(h.title, lang) + '</h1><p class="lede">' + t(h.text, lang) + '</p><div class="cta">' +
-      action(h.button_main, true, lang, "btn solid") + second + "</div></div>" +
+    var IC = {
+      sport: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l2.5-6 4 12 2.5-6H21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+      edu: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z M6 11v5c3 2.5 9 2.5 12 0v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+    };
+    var ARR = '<svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    function entry(b, cls, icon) {
+      if (!b || !t(b, lang)) return "";
+      return '<a class="entry ' + cls + '" href="' + (safeLink(b.link) || "#services") + '"><span class="ic">' + icon + '</span><span class="tx"><b>' + t(b, lang) + "</b>" +
+        (b.note ? "<small>" + t(b.note, lang) + "</small>" : "") + "</span>" + ARR + "</a>";
+    }
+    out.push('<section class="hero"><div class="wrap"><div class="hero-copy"><p class="kicker">' + t(h.label, lang) + "</p><h1>" + t(h.title, lang) + '</h1><p class="lede">' + t(h.text, lang) + '</p><div class="entries">' +
+      entry(h.button_main, "main", IC.sport) + entry(h.button_second, "", IC.edu) + "</div></div>" +
       (safeImg(b.logo_footer) ? '<img class="hero-mark" src="' + safeImg(b.logo_footer) + '" alt="' + t(b.name, lang) + ' logo" width="715" height="716">' : "") + "</div></section>");
     out.push('<section class="block" id="services" aria-labelledby="h-services"><div class="wrap">' + head(d.services_intro || {}, lang, "h-services") + '<div class="cards two">' +
       svc.map(function (s) { return card(s, lang, s.status !== "soon"); }).join("") + "</div></div></section>");
