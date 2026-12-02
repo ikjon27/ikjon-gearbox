@@ -87,7 +87,7 @@
         "uz": "Fitnes va sportni ochish",
         "link": "/sport/"
       },
-      "image": "/brand/goals/sport.svg"
+      "image": "/brand/covers/sport.jpg"
     },
     {
       "name": {
@@ -118,7 +118,7 @@
         "uz": "Portalga kirish",
         "link": "/learn/"
       },
-      "image": "/brand/goals/english.svg"
+      "image": "/brand/covers/edu.jpg"
     }
   ],
   "about_intro": {
@@ -395,7 +395,7 @@
           "uz": "Joint Rehab'ni ochish",
           "link": "/rehab/"
         },
-        "image": "/brand/goals/injury.svg"
+        "image": "/brand/covers/rehab.jpg"
       },
       {
         "name": {
@@ -425,7 +425,7 @@
           "uz": "Qo'llanmalarni o'qish",
           "link": "/rehab/guides/"
         },
-        "image": "/brand/goals/guides.svg"
+        "image": "/brand/covers/guides.jpg"
       },
       {
         "name": {
@@ -455,7 +455,7 @@
           "uz": "Rejalarni ko'rish",
           "link": "/plans/"
         },
-        "image": "/brand/goals/women.svg"
+        "image": "/brand/covers/plans.jpg"
       },
       {
         "name": {
@@ -485,7 +485,7 @@
           "uz": "Kutubxonani ochish",
           "link": "/exercises/"
         },
-        "image": "/brand/goals/men.svg"
+        "image": "/brand/covers/library.jpg"
       },
       {
         "name": {
@@ -515,7 +515,7 @@
           "uz": "Kalkulyatorlarni ochish",
           "link": "/calculators/"
         },
-        "image": "/brand/goals/sport.svg"
+        "image": "/brand/covers/calc.jpg"
       },
       {
         "name": {
@@ -545,7 +545,7 @@
           "uz": "IKJON Fitness'ni ochish",
           "link": "/fitness/"
         },
-        "image": "/brand/goals/daily.svg"
+        "image": "/brand/covers/fitness.jpg"
       },
       {
         "name": {
@@ -575,7 +575,7 @@
           "uz": "Football Training'ni ochish",
           "link": "/football/"
         },
-        "image": "/brand/goals/football.svg"
+        "image": "/brand/covers/football.jpg"
       }
     ],
     "note": {

@@ -110,6 +110,9 @@ section.block.navy{background:var(--navy);color:#fff}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
 .card:hover{border-color:#B8CCD8;box-shadow:0 12px 30px -18px rgba(13,27,39,.35)}
 .cimg{aspect-ratio:2/1;overflow:hidden;background:var(--soft)}
+.card{position:relative}.card .cact a::after{content:"";position:absolute;inset:0;border-radius:14px}
+.card:hover{box-shadow:0 18px 40px rgba(15,44,69,.14);transform:translateY(-2px)}.card{transition:border-color .15s,box-shadow .2s,transform .2s}
+.card .cimg img{transition:transform .5s}.card:hover .cimg img{transform:scale(1.03)}
 .cimg img{width:100%;height:100%;object-fit:cover}
 .card.later .cimg img{filter:saturate(.5)}
 .cbody{padding:26px 28px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
