@@ -8,8 +8,8 @@
     soon: {cls: "soon", en: "Coming soon", uz: "Tez kunda"}
   };
   var NAV = {
-    home: [["#services", {en: "Services", uz: "Xizmatlar"}], ["#about", {en: "What we do", uz: "Faoliyat"}], ["#values", {en: "Values", uz: "Qadriyatlar"}], ["#goals", {en: "Goals", uz: "Maqsadlar"}], ["#contact", {en: "Contact", uz: "Aloqa"}]],
-    sport: [["/", {en: "Home", uz: "Bosh sahifa"}], ["#apps", {en: "Apps", uz: "Ilovalar"}], ["/#contact", {en: "Contact", uz: "Aloqa"}]]
+    home: [["/education/", {en: "Education", uz: "Ta'lim"}], ["/sport/", {en: "Fitness & Sport", uz: "Sport"}], ["#about", {en: "What we do", uz: "Faoliyat"}], ["#values", {en: "Values", uz: "Qadriyatlar"}], ["#contact", {en: "Contact", uz: "Aloqa"}]],
+    sport: [["/", {en: "Home", uz: "Bosh sahifa"}], ["#apps", {en: "Apps", uz: "Ilovalar"}], ["/education/", {en: "Education", uz: "Ta'lim"}], ["/#contact", {en: "Contact", uz: "Aloqa"}]]
   };
   var ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
