@@ -135,6 +135,22 @@ collections:
           widget: string
           required: false
           hint: 'A page on this site like /sport/, a section like #contact, or a full https:// address. Leave empty while something is not ready.'
+      - name: stats
+        label: Key facts under the buttons
+        widget: list
+        required: false
+        summary: '{{fields.value}} — {{fields.en}}'
+        fields:
+        - name: value
+          label: Big text (e.g. A1–C2 or 28)
+          widget: string
+        - name: en
+          label: Small text (English)
+          widget: string
+        - name: uz
+          label: Small text (O'zbekcha)
+          widget: string
+          required: false
     - name: services_intro
       label: Services — heading
       widget: object
@@ -577,15 +593,61 @@ collections:
           widget: string
           required: false
         - name: url
-          label: Address (https://…)
+          label: Address (https://… or mailto:…)
           widget: string
+        - name: area
+          label: Shown on
+          widget: select
+          required: false
+          default: all
+          options:
+          - {label: Everywhere, value: all}
+          - {label: Education, value: edu}
+          - {label: Fitness & Sport, value: sport}
+      - name: apply
+        label: Button under the contact text
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - {name: en, label: English, widget: string, required: false}
+        - {name: uz, label: O'zbekcha, widget: string, required: false}
+        - {name: link, label: Link, widget: string, required: false}
     - name: footer
       label: Footer
       widget: object
       collapsed: true
       fields:
+      - name: follow
+        label: Social icons heading
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - {name: en, label: English, widget: string, required: false}
+        - {name: uz, label: O'zbekcha, widget: string, required: false}
+      - name: groups
+        label: Footer columns
+        widget: list
+        required: false
+        summary: '{{fields.title.en}}'
+        fields:
+        - name: title
+          label: Column heading
+          widget: object
+          fields:
+          - {name: en, label: English, widget: string}
+          - {name: uz, label: O'zbekcha, widget: string, required: false}
+        - name: links
+          label: Links
+          widget: list
+          summary: '{{fields.en}}'
+          fields:
+          - {name: en, label: Text (English), widget: string}
+          - {name: uz, label: Text (O'zbekcha), widget: string, required: false}
+          - {name: link, label: Link, widget: string}
       - name: links
-        label: Footer links
+        label: Old footer links (used only when there are no columns)
         widget: list
         required: false
         summary: '{{fields.en}}'
