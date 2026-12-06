@@ -21,6 +21,15 @@
       "uz": "Ingliz tili va ona tilini o'qitamiz, talabalarni kerakli sertifikatlarga tayyorlaymiz hamda mashg'ulot va jarohatdan tiklanish uchun bepul vositalar yaratamiz."
     },
     "button_main": {
+      "en": "Education",
+      "uz": "Ta'lim",
+      "link": "/education/",
+      "note": {
+        "en": "English courses · free level test & IELTS tools",
+        "uz": "Ingliz tili kurslari · bepul daraja testi va IELTS vositalari"
+      }
+    },
+    "button_second": {
       "en": "Fitness & Sport",
       "uz": "Fitnes va sport",
       "link": "/sport/",
@@ -29,15 +38,28 @@
         "uz": "Mashg'ulot, reabilitatsiya va fitnes ilovalari · bepul, ro'yxatsiz"
       }
     },
-    "button_second": {
-      "en": "Education",
-      "uz": "Ta'lim",
-      "link": "/education/",
-      "note": {
-        "en": "English courses · free level test & IELTS tools",
-        "uz": "Ingliz tili kurslari · bepul daraja testi va IELTS vositalari"
+    "stats": [
+      {
+        "value": "A1–C2",
+        "en": "English levels, from beginner to advanced",
+        "uz": "Ingliz tili darajalari — boshlang'ichdan yuqorigacha"
+      },
+      {
+        "value": "IELTS · CEFR",
+        "en": "Exam preparation and free score calculators",
+        "uz": "Imtihonga tayyorlov va bepul ball kalkulyatorlari"
+      },
+      {
+        "value": "159",
+        "en": "grammar topics in the IKJON learning app",
+        "uz": "IKJON o'quv ilovasidagi grammatika mavzulari"
+      },
+      {
+        "value": "28",
+        "en": "injury recovery plans, free in 3 languages",
+        "uz": "jarohatdan tiklanish rejasi, 3 tilda bepul"
       }
-    }
+    ]
   },
   "services_intro": {
     "label": {
@@ -54,41 +76,6 @@
     }
   },
   "services": [
-    {
-      "name": {
-        "en": "Fitness & Sport",
-        "uz": "Fitnes va sport"
-      },
-      "text": {
-        "en": "Free apps and guides for football training, everyday fitness and recovering from injury.",
-        "uz": "Futbol mashg'ulotlari, kundalik fitnes va jarohatdan tiklanish uchun bepul ilovalar va qo'llanmalar."
-      },
-      "points": [
-        {
-          "en": "Joint Rehab — recovery plans for 28 injuries",
-          "uz": "Joint Rehab — 28 ta jarohat uchun tiklanish rejalari"
-        },
-        {
-          "en": "Injury guides in English, Uzbek and Russian",
-          "uz": "Ingliz, o'zbek va rus tillarida jarohat qo'llanmalari"
-        },
-        {
-          "en": "IKJON Fitness — daily plans for men and women",
-          "uz": "IKJON Fitness — erkak va ayollar uchun kundalik rejalar"
-        },
-        {
-          "en": "Football Training — programmes by position and level",
-          "uz": "Football Training — pozitsiya va darajaga mos dasturlar"
-        }
-      ],
-      "status": "live",
-      "button": {
-        "en": "Open Fitness & Sport",
-        "uz": "Fitnes va sportni ochish",
-        "link": "/sport/"
-      },
-      "image": "/brand/covers/sport.jpg"
-    },
     {
       "name": {
         "en": "Education",
@@ -123,6 +110,41 @@
         "link": "/education/"
       },
       "image": "/brand/covers/edu.jpg"
+    },
+    {
+      "name": {
+        "en": "Fitness & Sport",
+        "uz": "Fitnes va sport"
+      },
+      "text": {
+        "en": "Free apps and guides for football training, everyday fitness and recovering from injury.",
+        "uz": "Futbol mashg'ulotlari, kundalik fitnes va jarohatdan tiklanish uchun bepul ilovalar va qo'llanmalar."
+      },
+      "points": [
+        {
+          "en": "Joint Rehab — recovery plans for 28 injuries",
+          "uz": "Joint Rehab — 28 ta jarohat uchun tiklanish rejalari"
+        },
+        {
+          "en": "Injury guides in English, Uzbek and Russian",
+          "uz": "Ingliz, o'zbek va rus tillarida jarohat qo'llanmalari"
+        },
+        {
+          "en": "IKJON Fitness — daily plans for men and women",
+          "uz": "IKJON Fitness — erkak va ayollar uchun kundalik rejalar"
+        },
+        {
+          "en": "Football Training — programmes by position and level",
+          "uz": "Football Training — pozitsiya va darajaga mos dasturlar"
+        }
+      ],
+      "status": "live",
+      "button": {
+        "en": "Open Fitness & Sport",
+        "uz": "Fitnes va sportni ochish",
+        "link": "/sport/"
+      },
+      "image": "/brand/covers/sport.jpg"
     }
   ],
   "about_intro": {
@@ -293,21 +315,46 @@
       "uz": "Biz bilan bog'laning"
     },
     "text": {
-      "en": "To join a course, apply on the Education page. For partnerships or questions about our apps, email ikjongearbox@gmail.com.",
-      "uz": "Kursga yozilish uchun Ta'lim sahifasida ariza qoldiring. Hamkorlik yoki ilovalarimiz bo'yicha savollar uchun ikjongearbox@gmail.com manziliga yozing."
+      "en": "To join a course, apply on the Education page and we will call you back. Follow us on Instagram for lessons and news. For partnerships or questions about our apps, email us.",
+      "uz": "Kursga yozilish uchun Ta'lim sahifasida ariza qoldiring — biz siz bilan bog'lanamiz. Darslar va yangiliklar uchun Instagram'da kuzating. Hamkorlik yoki ilovalarimiz bo'yicha savollar uchun bizga yozing."
     },
     "links": [
       {
+        "name": "Instagram · Education",
+        "handle": "@ikjon_edu — English, IELTS & Multilevel",
+        "url": "https://www.instagram.com/ikjon_edu/",
+        "area": "edu"
+      },
+      {
+        "name": "Instagram · Fitness & Sport",
+        "handle": "@ikjon_edu_consulting_center — football, fitness & rehab",
+        "url": "https://www.instagram.com/ikjon_edu_consulting_center/",
+        "area": "sport"
+      },
+      {
         "name": "YouTube",
         "handle": "GearBox_23 · @ikjon",
-        "url": "https://www.youtube.com/@ikjon"
+        "url": "https://www.youtube.com/@ikjon",
+        "area": "sport"
       },
       {
         "name": "TikTok",
         "handle": "@ikjon__",
-        "url": "https://www.tiktok.com/@ikjon__"
+        "url": "https://www.tiktok.com/@ikjon__",
+        "area": "all"
+      },
+      {
+        "name": "Email",
+        "handle": "ikjongearbox@gmail.com",
+        "url": "mailto:ikjongearbox@gmail.com",
+        "area": "all"
       }
-    ]
+    ],
+    "apply": {
+      "en": "Apply for a course",
+      "uz": "Kursga ariza qoldirish",
+      "link": "/education/#apply"
+    }
   },
   "footer": {
     "links": [
@@ -370,6 +417,136 @@
     "fine": {
       "en": "© 2026 IKJON Consulting & Education Centre, Uzbekistan. All rights reserved. IKJON™ and the IKJON logo are trademarks of IKJON Consulting & Education Centre. This website uses no cookies and no tracking.",
       "uz": "© 2026 IKJON Consulting & Education Centre, O'zbekiston. Barcha huquqlar himoyalangan. IKJON™ va IKJON logotipi IKJON Consulting & Education Centre savdo belgilaridir. Bu sayt cookie yoki kuzatuv vositalaridan foydalanmaydi."
+    },
+    "groups": [
+      {
+        "title": {
+          "en": "Education",
+          "uz": "Ta'lim"
+        },
+        "links": [
+          {
+            "en": "Courses",
+            "uz": "Kurslar",
+            "link": "/education/"
+          },
+          {
+            "en": "Apply for a course",
+            "uz": "Kursga ariza",
+            "link": "/education/#apply"
+          },
+          {
+            "en": "English level test",
+            "uz": "Daraja testi",
+            "link": "/education/english-level-test/"
+          },
+          {
+            "en": "IELTS calculator",
+            "uz": "IELTS kalkulyatori",
+            "link": "/education/ielts-band-score-calculator/"
+          },
+          {
+            "en": "Multilevel calculator",
+            "uz": "Multilevel kalkulyatori",
+            "link": "/education/multilevel-score-calculator/"
+          },
+          {
+            "en": "IELTS Reading tips",
+            "uz": "IELTS Reading maslahatlari",
+            "link": "/education/ielts-reading-tips/"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "Fitness & Sport",
+          "uz": "Fitnes va sport"
+        },
+        "links": [
+          {
+            "en": "All apps",
+            "uz": "Barcha ilovalar",
+            "link": "/sport/"
+          },
+          {
+            "en": "Joint Rehab",
+            "uz": "Joint Rehab",
+            "link": "/rehab/"
+          },
+          {
+            "en": "Injury guides",
+            "uz": "Jarohat qo'llanmalari",
+            "link": "/rehab/guides/"
+          },
+          {
+            "en": "IKJON Fitness",
+            "uz": "IKJON Fitness",
+            "link": "/fitness/"
+          },
+          {
+            "en": "Football Training",
+            "uz": "Football Training",
+            "link": "/football/"
+          },
+          {
+            "en": "Workout plans",
+            "uz": "Mashq rejalari",
+            "link": "/plans/"
+          },
+          {
+            "en": "Exercise library",
+            "uz": "Mashqlar kutubxonasi",
+            "link": "/exercises/"
+          },
+          {
+            "en": "Health calculators",
+            "uz": "Sog'liq kalkulyatorlari",
+            "link": "/calculators/"
+          }
+        ]
+      },
+      {
+        "title": {
+          "en": "IKJON",
+          "uz": "IKJON"
+        },
+        "links": [
+          {
+            "en": "What we do",
+            "uz": "Faoliyatimiz",
+            "link": "/#about"
+          },
+          {
+            "en": "Our values",
+            "uz": "Qadriyatlarimiz",
+            "link": "/#values"
+          },
+          {
+            "en": "Contact",
+            "uz": "Aloqa",
+            "link": "/#contact"
+          },
+          {
+            "en": "Student sign in",
+            "uz": "O'quvchilar uchun kirish",
+            "link": "/learn/"
+          },
+          {
+            "en": "Check a certificate",
+            "uz": "Sertifikatni tekshirish",
+            "link": "/verify/"
+          },
+          {
+            "en": "How we write health pages",
+            "uz": "Sog'liq sahifalarini qanday yozamiz",
+            "link": "/about/health-content/"
+          }
+        ]
+      }
+    ],
+    "follow": {
+      "en": "Follow us",
+      "uz": "Bizni kuzating"
     }
   },
   "sport": {
