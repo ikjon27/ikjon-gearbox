@@ -105,6 +105,7 @@ table.t{border-collapse:collapse;width:100%;font-size:.95rem;margin:10px 0}table
 .ex{background:var(--soft);border-left:4px solid var(--teal);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:.95rem}
 .cta{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:22px;margin:30px 0 10px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}.cta h2{font-size:1.4rem;margin:0 0 4px}.cta p{margin:0;color:var(--muted)}
 .foot{background:var(--navy2);color:#C9D9E4;padding:30px 0;font-size:.88rem}.foot a{color:#fff;margin-right:14px;text-decoration:none}.foot .links{display:flex;flex-wrap:wrap;gap:6px 0;margin-bottom:12px}
+.foot .soc{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:4px 0 16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}.foot .soc .ig{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px 6px 10px;margin:0}.foot .soc .ig:hover{background:rgba(255,255,255,.1)}
 """
 
 def head(L, title, desc, key, schema):
@@ -139,7 +140,12 @@ def header(L, key):
 def footer(L):
     t = T[L]
     links = "".join(f'<a href="{url(k, L)}">{E(txt[L][0])}</a>' for k, ico, txt in RES)
-    return f"""<footer class="foot"><div class="wrap"><div class="links"><a href="{BASE[L]}">{t['edu']}</a>{links}<a href="/sport/">{t['sport']}</a></div><p>{E(t['fine'])}</p></div></footer>
+    ig = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>'
+          '<circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>')
+    follow = ("Follow us on Instagram" if L == "en" else "Instagram'da kuzating")
+    soc = (f'<div class="soc"><span>{follow}:</span><a class="ig" href="https://www.instagram.com/ikjon_edu/" target="_blank" rel="noopener">{ig}<b>@ikjon_edu</b></a>'
+           f'<a class="ig" href="mailto:ikjongearbox@gmail.com">✉ ikjongearbox@gmail.com</a></div>')
+    return f"""<footer class="foot"><div class="wrap"><div class="links"><a href="{BASE[L]}">{t['edu']}</a>{links}<a href="/sport/">{t['sport']}</a></div>{soc}<p>{E(t['fine'])}</p></div></footer>
 <script src="/education/assets/edu.js" defer></script>
 </body></html>"""
 
