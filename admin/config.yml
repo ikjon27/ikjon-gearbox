@@ -135,6 +135,14 @@ collections:
           widget: string
           required: false
           hint: 'A page on this site like /sport/, a section like #contact, or a full https:// address. Leave empty while something is not ready.'
+      - name: title_accent
+        label: Second line of the big heading (orange)
+        widget: object
+        collapsed: false
+        required: false
+        fields:
+        - {name: en, label: English, widget: string, required: false}
+        - {name: uz, label: O'zbekcha, widget: string, required: false}
       - name: stats
         label: Key facts under the buttons
         widget: list

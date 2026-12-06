@@ -98,7 +98,7 @@
       return '<a class="entry ' + cls + '" href="' + (safeLink(b.link) || "#services") + '"><span class="ic">' + icon + '</span><span class="tx"><b>' + t(b, lang) + "</b>" +
         (b.note ? "<small>" + t(b.note, lang) + "</small>" : "") + "</span>" + ARR + "</a>";
     }
-    out.push('<section class="hero"><div class="wrap"><div class="hero-copy"><p class="kicker">' + t(h.label, lang) + "</p><h1>" + t(h.title, lang) + '</h1><p class="lede">' + t(h.text, lang) + '</p><div class="entries">' +
+    out.push('<section class="hero"><div class="wrap"><div class="hero-copy"><p class="kicker">' + t(h.label, lang) + "</p><h1>" + t(h.title, lang) + (t(h.title_accent, lang) ? ' <span class="accent">' + t(h.title_accent, lang) + "</span>" : "") + '</h1><p class="lede">' + t(h.text, lang) + '</p><div class="entries">' +
       entry(h.button_main, "main", /sport/.test((h.button_main || {}).link || "") ? IC.sport : IC.edu) + entry(h.button_second, "", /sport/.test((h.button_second || {}).link || "") ? IC.sport : IC.edu) + "</div>" +
       (list(h.stats).length ? '<dl class="stats">' + list(h.stats).map(function (x) { return "<div><dt>" + t(x.value, lang) + "</dt><dd>" + t(x, lang) + "</dd></div>"; }).join("") + "</dl>" : "") + "</div>" +
       (safeImg(b.logo_footer) ? '<img class="hero-mark" src="' + safeImg(b.logo_footer) + '" alt="' + t(b.name, lang) + ' logo" width="715" height="716">' : "") + "</div></section>");

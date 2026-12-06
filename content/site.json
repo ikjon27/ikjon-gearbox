@@ -13,8 +13,8 @@
       "uz": "IKJON Consulting & Education Centre · O'zbekiston"
     },
     "title": {
-      "en": "Preparing people for university, work and a healthy life.",
-      "uz": "Odamlarni universitet, ish va sog'lom hayotga tayyorlaymiz."
+      "en": "Education. Work. Motivation. Health. Sport.",
+      "uz": "Ta'lim. Ish. Motivatsiya. Salomatlik. Sport."
     },
     "text": {
       "en": "We teach English and Ona tili, prepare students for the certificates they need, and build free tools for training and injury recovery.",
@@ -59,7 +59,11 @@
         "en": "injury recovery plans, free in 3 languages",
         "uz": "jarohatdan tiklanish rejasi, 3 tilda bepul"
       }
-    ]
+    ],
+    "title_accent": {
+      "en": "One Vision: Progress.",
+      "uz": "Yagona g'oya: Taraqqiyot."
+    }
   },
   "services_intro": {
     "label": {
