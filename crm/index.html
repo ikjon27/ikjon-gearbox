@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#D9711F">
 <title>IKJON CRM</title>
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="/crm/manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/favicon-48.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -18,18 +18,25 @@
   #splash img{width:120px;height:auto}
   #splash.gone{opacity:0;pointer-events:none}
   #offline{display:none;position:fixed;inset:0;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:24px;text-align:center;background:#fff;font:15px Calibri,Candara,"Segoe UI",system-ui,sans-serif;color:#1A4264}
+  #install{display:none;position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:5;border:0;border-radius:999px;background:#D9711F;color:#fff;font:700 15px Calibri,Candara,"Segoe UI",system-ui,sans-serif;padding:13px 22px;box-shadow:0 6px 20px rgba(0,0,0,.25);align-items:center;gap:10px}
+  #install img{width:24px;height:24px;border-radius:6px;background:#fff}
   #offline button{border:0;border-radius:10px;background:#D9711F;color:#fff;font:700 15px inherit;padding:12px 22px}
 </style>
 </head>
 <body>
 <div id="splash"><img src="icons/icon-192.png" alt="IKJON"><div>IKJON CRM</div></div>
 <div id="offline"><img src="icons/icon-192.png" alt="" width="96"><b>No internet connection</b><div>Connect to the internet, then try again. / Internetga ulaning va qayta urinib ko'ring.</div><button onclick="location.reload()">Try again / Qayta urinish</button></div>
+<button id="install" type="button"><img src="icons/icon-192.png" alt="">Install IKJON CRM app / Ilovani o'rnatish</button>
 <iframe id="crm" title="IKJON CRM" allow="clipboard-write" src="https://script.google.com/macros/s/AKfycbxmgamTpbd-c0jfkY722cZai4bPxwugTjUENAZzQgRvkoqN2nlhuNRhQZinuHwyrvbHgg/exec"></iframe>
 <script>
   var f=document.getElementById('crm'), s=document.getElementById('splash');
   f.addEventListener('load',function(){ s.classList.add('gone'); });
   setTimeout(function(){ s.classList.add('gone'); }, 8000);
   if(!navigator.onLine){ document.getElementById('offline').style.display='flex'; }
+  var deferred=null, btn=document.getElementById('install');
+  window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e; if(!matchMedia('(display-mode: standalone)').matches) btn.style.display='flex'; });
+  btn.addEventListener('click',function(){ if(!deferred) return; deferred.prompt(); deferred.userChoice.finally(function(){ deferred=null; btn.style.display='none'; }); });
+  window.addEventListener('appinstalled',function(){ btn.style.display='none'; });
   if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catch(function(){}); }
 </script>
 </body>
