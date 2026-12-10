@@ -40,7 +40,7 @@ function check(n, c){
       if(d.valid){ show("ok", '<h2>✅ Genuine IKJON certificate</h2><div class="uz">Haqiqiy IKJON sertifikati</div><dl><dt>Name</dt><dd>' + e(d.name) + '</dd><dt>Course</dt><dd>' + e(d.title) + '</dd>' + (d.grade && d.grade !== "Pass" ? '<dt>Grade</dt><dd>' + e(d.grade) + '</dd>' : '') + '<dt>Issued</dt><dd>' + (d.issued ? e(new Date(d.issued).toLocaleDateString("en-GB", { day:"numeric", month:"long", year:"numeric" })) : "") + '</dd><dt>No.</dt><dd>' + e(d.no) + '</dd></dl>'); }
       else if(d.revoked){ show("bad", '<h2>⛔ This certificate was revoked</h2><div class="uz">Bu sertifikat bekor qilingan.</div><p>No. ' + e(d.no) + ' is no longer valid. Please contact IKJON.</p>'); }
       else { show("bad", '<h2>❌ Not found</h2><div class="uz">Topilmadi — raqam yoki kod noto‘g‘ri.</div><p>The number and code do not match any IKJON certificate. Check them carefully. A certificate that cannot be checked here is not genuine.</p>'); }
-    }).catch(function(err){ show("bad", '<h2>⚠️ Could not check right now</h2><p>' + e(err.message) + '. Please try again later. · Keyinroq qayta urinib ko‘ring.</p>'); })
+    }).catch(function(err){ show("bad", '<h2>⚠️ Could not check right now</h2><p>' + e(String(err.message).replace(/[.\s]+$/, "")) + '. Please try again later. · Keyinroq qayta urinib ko‘ring.</p>'); })
     .then(function(){ document.getElementById("b").disabled = false; });
 }
 var q = new URLSearchParams(location.search); if(q.get("n")){ document.getElementById("n").value = q.get("n"); document.getElementById("c").value = q.get("c") || ""; check(q.get("n"), q.get("c")); }
