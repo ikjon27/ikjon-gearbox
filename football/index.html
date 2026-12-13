@@ -4660,7 +4660,8 @@ function gymDay(pid, day){
 ["Test sprints on day 1 and day 30 of each block, after a full warm-up. Lower time = faster.", "Sprintlarni har blokning 1- va 30-kunida, to'liq qizishdan keyin sinang. Vaqt kamroq = tezroq.", "Проверяйте спринт в 1-й и 30-й день каждого блока после полной разминки. Меньше время = быстрее."],
 ["Enter a number first", "Avval raqam kiriting", "Сначала введите число"],
 ["New personal best!", "Yangi shaxsiy rekord!", "Новый личный рекорд!"],
-["Saved", "Saqlandi", "Сохранено"]].forEach(([en, uz, ru])=>{ I18N.uz[en] = uz; I18N.ru[en] = ru; });
+["Saved", "Saqlandi", "Сохранено"],
+["since your first entry", "birinchi yozuvdan beri", "с первой записи"]].forEach(([en, uz, ru])=>{ I18N.uz[en] = uz; I18N.ru[en] = ru; });
 Object.entries(GYM_POS).forEach(([k, G])=> PROGRAMS.push({ id:"gym-" + k, group:"gym", gpos:k, level:"int", name:G.name, sub:G.sub, art:G.art, color:"#B03A2E",
   desc:G.why, focus:["f-gym","f-pwr","f-core","f-jnt"] }));
 function gymForProfile(){ const p = state.profile.position; return p === "winger" ? "gym-w" : p === "midfielder" ? "gym-cm" : p === "striker" ? "gym-st" : p === "goalkeeper" ? "gym-gk" : p === "defender" ? "gym-cb" : null; }
@@ -4680,7 +4681,15 @@ function gymLogHTML(P){
   const log = gymLog();
   const row = (name, unit, lower)=>{
     const h = log[name] || [], last = h[h.length - 1], best = h.length ? (lower ? Math.min(...h.map(x=>x.v)) : Math.max(...h.map(x=>x.v))) : null;
-    return `<tr><td><b>${esc(L(name))}</b><div class="hint" style="font-size:.78rem">${last ? L("Last") + ": " + last.v + " " + L(unit) : L("No entry yet")}${best !== null && h.length > 1 ? " · 🏆 " + L("Best") + ": " + best + " " + L(unit) : ""}</div></td>
+    let spark = "";
+    if(h.length >= 2){
+      const pts = h.slice(-12), vs = pts.map(x=>x.v), mn = Math.min(...vs), mx = Math.max(...vs), rg = (mx - mn) || 1, W = 150, Hh = 30;
+      const xy = pts.map((x, i)=> [4 + i * (W - 8) / (pts.length - 1), lower ? 4 + (x.v - mn) / rg * (Hh - 8) : Hh - 4 - (x.v - mn) / rg * (Hh - 8)]);
+      const good = lower ? vs[vs.length - 1] <= vs[0] : vs[vs.length - 1] >= vs[0], col = good ? "#14B8CC" : "#E8771F";
+      spark = `<svg viewBox="0 0 ${W} ${Hh}" width="${W}" height="${Hh}" style="display:block;margin-top:4px"><polyline fill="none" stroke="${col}" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="${xy.map(p=> p.map(n=> n.toFixed(1)).join(",")).join(" ")}"/>${xy.map((p, i)=> `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="${i === xy.length - 1 ? 3.6 : 2.2}" fill="${col}"/>`).join("")}</svg>
+        <div class="hint" style="font-size:.74rem;color:${col}">${good ? "▲" : "▼"} ${Math.abs(+(vs[vs.length - 1] - vs[0]).toFixed(2))} ${L(unit)} ${L("since your first entry")}</div>`;
+    }
+    return `<tr><td><b>${esc(L(name))}</b><div class="hint" style="font-size:.78rem">${last ? L("Last") + ": " + last.v + " " + L(unit) : L("No entry yet")}${best !== null && h.length > 1 ? " · 🏆 " + L("Best") + ": " + best + " " + L(unit) : ""}</div>${spark}</td>
       <td style="width:118px"><div style="display:flex;gap:6px"><input type="number" inputmode="decimal" step="${unit === "kg" ? "2.5" : "0.01"}" min="0" class="lgIn" data-n="${esc(name)}" data-lower="${lower ? 1 : 0}" placeholder="${L(unit)}" style="width:64px;padding:8px;border:1px solid var(--line,#d6dde3);border-radius:10px;font:inherit">
       <button class="btn ghost lgSave" data-n="${esc(name)}" style="padding:8px 10px">✓</button></div></td></tr>`;
   };
