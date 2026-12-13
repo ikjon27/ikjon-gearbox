@@ -4499,16 +4499,26 @@ const GYM_TITLE = { A:"Gym A — Strength", B:"Gym B — Power", C:"Gym C — Po
 const GYM_ICON = { A:"🏋️", B:"⚡", C:"🎯", spd:"💨", prehab:"🦵", mob:"🧘", rec:"🧘" };
 function gymSeason(){ return state.settings && state.settings.gymSeason === "pre" ? "pre" : "in"; }
 function gymKind(day){ if(day === 1 || day === 30) return "test"; return GYM_WEEK[gymSeason()][(day - 1) % 7]; }
+function gymBlock(){ const b = +(state.settings && state.settings.gymBlock); return b === 2 || b === 3 ? b : 1; }
+const GYM_BLOCKS = [null, { name:"Foundation", weeks:"Weeks 1–4" }, { name:"Strength", weeks:"Weeks 5–8" }, { name:"Power & speed", weeks:"Weeks 9–12" }];
+const GYM_TGT = {
+  1: { st:"8–10 reps · controlled, 3 in reserve", pw:"3–5 reps · perfect landings", ac:"10–12 reps" },
+  2: { st:"4–6 reps · heavy, 2 in reserve", pw:"4–5 reps · maximum effort", ac:"8–10 reps" },
+  3: { st:"3–4 reps · move the weight fast", pw:"3–5 reps · max speed, full rest", ac:"6–8 reps" } };
 function gymDose(role, level, season, wk, taper){
-  const pre = season === "pre";
+  const pre = season === "pre", blk = gymBlock();
   let d = role === "pw" ? { sets: pre ? 4 : 3, work:20, rest:90 } : role === "st" ? { sets: pre ? 4 : 3, work:40, rest:120 }
         : role === "ac" ? { sets: pre ? 3 : 2, work:40, rest:75 } : { sets:2, work:30, rest:30 };
   if(level === "beg" && role !== "pr") d.sets -= 1;
   if(level === "adv" && (role === "st" || role === "pw") && pre) d.sets += 1;
-  if(wk === 0 && role === "st") d.sets -= 1;          // week 1: learn the lifts
-  if(wk === 2 && pre && role === "st") d.sets += 1;   // week 3: heaviest block
+  if(blk === 1){ if(role === "st") d.rest = 90; if(role === "pw") d.sets -= 1; }
+  if(blk === 2 && role === "st") d.rest = 150;
+  if(blk === 3){ if(role === "st"){ d.sets -= 1; d.rest = 150; } if(role === "pw"){ d.sets += 1; d.rest = 120; } }
+  if(wk === 0 && blk === 1 && role === "st") d.sets -= 1;          // block 1, week 1: learn the lifts
+  if(wk === 2 && pre && role === "st") d.sets += 1;                // week 3: hardest week
+  if(wk === 3 && role !== "pr") d.sets -= 1;                       // week 4: deload
   if(taper) d.sets -= 1;
-  d.sets = clamp(d.sets, 1, 6);
+  d.sets = clamp(d.sets, role === "pr" ? 1 : 2, 6);
   return d;
 }
 function gymSession(posId, kind, day, opts){
@@ -4516,7 +4526,8 @@ function gymSession(posId, kind, day, opts){
   const wk = weekIndex(day), used = new Set(), out = [];
   G[kind].forEach(([pool, n, role], si)=>{
     let pl = pool; if(pl === "gol" && level !== "adv") pl = "gvert";
-    fitFill([[pl, n]], day + si*3, level, used, ex=> fitItem("main", ex, gymDose(role, level, season, wk, (opts && opts.taper) || day === 29))).forEach(x=> out.push(x));
+    fitFill([[pl, n]], day + si*3, level, used, ex=>{ const it = fitItem("main", ex, gymDose(role, level, season, wk, (opts && opts.taper) || day === 29));
+      if(role !== "pr" && ex.catId === "f-gym") it.tgt = GYM_TGT[gymBlock()][role]; return it; }).forEach(x=> out.push(x));
   });
   return out;
 }
@@ -4541,7 +4552,7 @@ function gymDay(pid, day){
     return { pid, day, type:"train", title:T.title, phase: PHASES[wk], items: warm(3).concat(main, fitFill(T.cool, day, level, used, cool)) };
   }
   const main = gymSession(posId, kind, day, { level }).filter(it=>{ if(used.has(it.ex.n)) return false; used.add(it.ex.n); return true; });
-  return { pid, day, type:"train", title: day === 29 ? "Taper — sharp & light" : GYM_TITLE[kind], phase: PHASES[wk],
+  return { pid, day, type:"train", title: day === 29 ? "Taper — sharp & light" : wk === 3 ? GYM_TITLE[kind] + " · deload" : GYM_TITLE[kind], phase: PHASES[wk],
     items: warm(4).concat(main, fitFill([["hip",1],["leg",1]], day, level, used, cool)) };
 }
 /* ---------- gym programs: translations ---------- */
@@ -4606,6 +4617,50 @@ function gymDay(pid, day){
 ["Under 16: learn every lift with light weights and a qualified coach before adding load.","16 yoshgacha: vazn qo'shishdan oldin har bir mashqni yengil vazn va malakali murabbiy bilan o'rganing.","До 16 лет: освойте каждое упражнение с лёгким весом и квалифицированным тренером, прежде чем добавлять нагрузку."],
 ["Research","Tadqiqotlar","Исследования"]
 ].forEach(([en, uz, ru])=>{ I18N.uz[en] = uz; I18N.ru[en] = ru; });
+
+[["Foundation", "Asos", "Фундамент"],
+["Strength", "Kuch", "Сила"],
+["Power & speed", "Portlovchi kuch va tezlik", "Мощность и скорость"],
+["Weeks 1–4", "1–4-haftalar", "Недели 1–4"],
+["Weeks 5–8", "5–8-haftalar", "Недели 5–8"],
+["Weeks 9–12", "9–12-haftalar", "Недели 9–12"],
+["8–10 reps · controlled, 3 in reserve", "8–10 marta · nazorat bilan, 3 tasi zaxirada", "8–10 повторов · под контролем, 3 в запасе"],
+["3–5 reps · perfect landings", "3–5 marta · mukammal qo'nish", "3–5 повторов · идеальные приземления"],
+["10–12 reps", "10–12 marta", "10–12 повторов"],
+["4–6 reps · heavy, 2 in reserve", "4–6 marta · og'ir, 2 tasi zaxirada", "4–6 повторов · тяжело, 2 в запасе"],
+["4–5 reps · maximum effort", "4–5 marta · maksimal kuch", "4–5 повторов · максимальное усилие"],
+["8–10 reps", "8–10 marta", "8–10 повторов"],
+["3–4 reps · move the weight fast", "3–4 marta · vaznni tez harakatlantiring", "3–4 повтора · двигайте вес быстро"],
+["3–5 reps · max speed, full rest", "3–5 marta · maksimal tezlik, to'liq dam", "3–5 повторов · максимальная скорость, полный отдых"],
+["6–8 reps", "6–8 marta", "6–8 повторов"],
+["Gym A — Strength · deload", "Zal A — Kuch · yengil hafta", "Зал A — Сила · разгрузка"],
+["Gym B — Power · deload", "Zal B — Portlovchi kuch · yengil hafta", "Зал B — Мощность · разгрузка"],
+["Gym C — Position work · deload", "Zal C — Pozitsiya mashqlari · yengil hafta", "Зал C — Работа по позиции · разгрузка"],
+["Your 12-week path", "12 haftalik yo'lingiz", "Ваш 12-недельный путь"],
+["Each block is 30 days. Week 4 of every block is a lighter deload week so your body adapts. Finish a block, retest on day 30, then start the next one.", "Har bir blok 30 kun. Har blokning 4-haftasi yengil — tana moslashishi uchun. Blokni tugating, 30-kuni qayta test qiling, keyin keyingisini boshlang.", "Каждый блок — 30 дней. 4-я неделя каждого блока — лёгкая разгрузочная, чтобы тело адаптировалось. Закончите блок, пройдите тесты на 30-й день и начните следующий."],
+["Is this for you?", "Bu siz uchunmi?", "Это для вас?"],
+["For", "Kim uchun", "Для кого"],
+["Players 16+ who want to be stronger, faster and less likely to get injured", "Kuchliroq, tezroq va jarohatga chidamliroq bo'lishni istagan 16+ yoshli futbolchilar", "Игроки 16+, которые хотят стать сильнее, быстрее и меньше травмироваться"],
+["You need", "Sizga kerak", "Что нужно"],
+["A gym with a barbell, rack, bench and dumbbells. No gym? Untick it above and every lift swaps to a bodyweight version.", "Shtanga, stoyka, skameyka va gantelli zal. Zal yo'qmi? Yuqorida belgini olib tashlang — har bir mashq o'z vazn bilan bajariladigan variantga almashadi.", "Зал со штангой, стойкой, скамьёй и гантелями. Нет зала? Снимите отметку выше — каждое упражнение заменится вариантом с собственным весом."],
+["Time", "Vaqt", "Время"],
+["Gym days 30–45 min · light days 15–20 min", "Zal kunlari 30–45 daqiqa · yengil kunlar 15–20 daqiqa", "Дни в зале 30–45 мин · лёгкие дни 15–20 мин"],
+["10 m sprint", "10 m sprint", "Спринт 10 м"],
+["30 m sprint", "30 m sprint", "Спринт 30 м"],
+["s", "s", "с"],
+["kg", "kg", "кг"],
+["seconds", "soniya", "секунды"],
+["Last", "Oxirgi", "Последний"],
+["Best", "Eng yaxshi", "Лучший"],
+["No entry yet", "Hali yozuv yo'q", "Пока нет записей"],
+["Your logbook", "Mashg'ulot daftaringiz", "Ваш дневник тренировок"],
+["Write down the weight of your top set after each gym day. Hit the top of the rep range on every set? Add 2.5–5 kg next time.", "Har bir zal kunidan keyin eng og'ir setingiz vaznini yozing. Har setda takrorlar diapazonining yuqorisiga yetdingizmi? Keyingi safar 2,5–5 kg qo'shing.", "Записывайте вес самого тяжёлого подхода после каждого дня в зале. Сделали верх диапазона повторов в каждом подходе? В следующий раз добавьте 2,5–5 кг."],
+["Key lifts", "Asosiy mashqlar", "Ключевые упражнения"],
+["Speed tests", "Tezlik testlari", "Тесты скорости"],
+["Test sprints on day 1 and day 30 of each block, after a full warm-up. Lower time = faster.", "Sprintlarni har blokning 1- va 30-kunida, to'liq qizishdan keyin sinang. Vaqt kamroq = tezroq.", "Проверяйте спринт в 1-й и 30-й день каждого блока после полной разминки. Меньше время = быстрее."],
+["Enter a number first", "Avval raqam kiriting", "Сначала введите число"],
+["New personal best!", "Yangi shaxsiy rekord!", "Новый личный рекорд!"],
+["Saved", "Saqlandi", "Сохранено"]].forEach(([en, uz, ru])=>{ I18N.uz[en] = uz; I18N.ru[en] = ru; });
 Object.entries(GYM_POS).forEach(([k, G])=> PROGRAMS.push({ id:"gym-" + k, group:"gym", gpos:k, level:"int", name:G.name, sub:G.sub, art:G.art, color:"#B03A2E",
   desc:G.why, focus:["f-gym","f-pwr","f-core","f-jnt"] }));
 function gymForProfile(){ const p = state.profile.position; return p === "winger" ? "gym-w" : p === "midfielder" ? "gym-cm" : p === "striker" ? "gym-st" : p === "goalkeeper" ? "gym-gk" : p === "defender" ? "gym-cb" : null; }
@@ -4613,6 +4668,40 @@ function gymEnsureEq(){
   if(state.settings.gymEqInit) return;
   const s = fitEqSet(); ["gym","db","kb","mb","band","chair","bar"].forEach(e=> s.add(e));
   state.settings.fitEq = Array.from(s); state.settings.gymEqInit = true; saveState();
+}
+const GYM_TESTS = [["10 m sprint","s"],["30 m sprint","s"]];
+function gymLog(){ if(!state.liftLog) state.liftLog = {}; return state.liftLog; }
+function gymKeyLifts(P){
+  const G = GYM_POS[P.gpos], out = [];
+  ["A","B","C"].forEach(k=> G[k].forEach(([pool, n, role])=>{ if(role !== "st") return; const nm = (FIT_POOLS[pool] || [])[0]; if(nm && !out.includes(nm)) out.push(nm); }));
+  return out.slice(0, 5);
+}
+function gymLogHTML(P){
+  const log = gymLog();
+  const row = (name, unit, lower)=>{
+    const h = log[name] || [], last = h[h.length - 1], best = h.length ? (lower ? Math.min(...h.map(x=>x.v)) : Math.max(...h.map(x=>x.v))) : null;
+    return `<tr><td><b>${esc(L(name))}</b><div class="hint" style="font-size:.78rem">${last ? L("Last") + ": " + last.v + " " + L(unit) : L("No entry yet")}${best !== null && h.length > 1 ? " · 🏆 " + L("Best") + ": " + best + " " + L(unit) : ""}</div></td>
+      <td style="width:118px"><div style="display:flex;gap:6px"><input type="number" inputmode="decimal" step="${unit === "kg" ? "2.5" : "0.01"}" min="0" class="lgIn" data-n="${esc(name)}" data-lower="${lower ? 1 : 0}" placeholder="${L(unit)}" style="width:64px;padding:8px;border:1px solid var(--line,#d6dde3);border-radius:10px;font:inherit">
+      <button class="btn ghost lgSave" data-n="${esc(name)}" style="padding:8px 10px">✓</button></div></td></tr>`;
+  };
+  return `<div class="card fitsci" id="gymLogCard"><h3>📒 ${L("Your logbook")}</h3>
+    <p class="hint" style="line-height:1.5">${L("Write down the weight of your top set after each gym day. Hit the top of the rep range on every set? Add 2.5–5 kg next time.")}</p>
+    <div class="blockhead"><span>${L("Key lifts")}</span><span>kg</span></div>
+    <table class="bench mt8">${gymKeyLifts(P).map(n=> row(n, "kg", false)).join("")}</table>
+    <div class="blockhead"><span>${L("Speed tests")}</span><span>${L("seconds")}</span></div>
+    <table class="bench mt8">${GYM_TESTS.map(([n, u])=> row(n, u, true)).join("")}</table>
+    <p class="hint mt8" style="font-size:.78rem;line-height:1.45">${L("Test sprints on day 1 and day 30 of each block, after a full warm-up. Lower time = faster.")}</p></div>`;
+}
+function bindGymLog(pid){
+  document.querySelectorAll(".lgSave").forEach(b=> b.onclick = ()=>{
+    const inp = [...document.querySelectorAll(".lgIn")].find(i=> i.dataset.n === b.dataset.n), v = parseFloat(inp && inp.value);
+    if(!(v > 0) || v > 1000) { toast(L("Enter a number first")); return; }
+    const log = gymLog(), h = log[b.dataset.n] = log[b.dataset.n] || [], lower = inp.dataset.lower === "1";
+    const prev = h.length ? (lower ? Math.min(...h.map(x=>x.v)) : Math.max(...h.map(x=>x.v))) : null;
+    h.push({ ts: Date.now(), v }); if(h.length > 60) h.shift(); saveState();
+    toast(prev !== null && (lower ? v < prev : v > prev) ? "🏆 " + L("New personal best!") : L("Saved"));
+    openProgram(pid); setTimeout(()=>{ const c = $("gymLogCard"); if(c) c.scrollIntoView({ block:"center" }); }, 50);
+  });
 }
 function gymScienceHTML(P){
   const G = GYM_POS[P.gpos], sea = gymSeason(), age = +state.profile.age || 0;
@@ -4622,8 +4711,15 @@ function gymScienceHTML(P){
     <p class="hint" style="line-height:1.5">${L(G.why)}</p>
     <div class="blockhead"><span>${L("The 4 pillars")}</span><span>${L("why")}</span></div>
     <table class="bench mt8">${rows.map(r=>`<tr><td><b>${L(r[0])}</b></td><td>${L(r[1])}</td><td>${L(r[2])}</td></tr>`).join("")}</table>
+    <div class="blockhead"><span>${L("Your 12-week path")}</span></div>
+    <div class="chips" id="gymBlk">${[1,2,3].map(b=>`<button class="chip ${gymBlock() === b ? "on" : ""}" data-b="${b}">${L(GYM_BLOCKS[b].weeks)} · ${L(GYM_BLOCKS[b].name)}</button>`).join("")}</div>
+    <p class="hint mt8" style="line-height:1.45">${L("Each block is 30 days. Week 4 of every block is a lighter deload week so your body adapts. Finish a block, retest on day 30, then start the next one.")}</p>
     <div class="blockhead"><span>${L("Your season")}</span></div>
     <div class="chips" id="gymSea"><button class="chip ${sea === "in" ? "on" : ""}" data-s="in">${L("In-season · 2 gym days")}</button><button class="chip ${sea === "pre" ? "on" : ""}" data-s="pre">${L("Pre-season / off-season · 3 gym days")}</button></div>
+    <div class="blockhead"><span>${L("Is this for you?")}</span></div>
+    <table class="bench mt8"><tr><td><b>${L("For")}</b></td><td>${L("Players 16+ who want to be stronger, faster and less likely to get injured")}</td></tr>
+      <tr><td><b>${L("You need")}</b></td><td>${L("A gym with a barbell, rack, bench and dumbbells. No gym? Untick it above and every lift swaps to a bodyweight version.")}</td></tr>
+      <tr><td><b>${L("Time")}</b></td><td>${L("Gym days 30–45 min · light days 15–20 min")}</td></tr></table>
     <ul class="fitmyth mt12">
       <li>${L("In season, keep the heavy day 3–4 days before a game and the light power day 2 days before. Nothing heavy the day before a match.")}</li>
       <li>${L("Pick a weight you could lift 2 more times. Clean reps beat heavy, ugly ones.")}</li>
@@ -5249,10 +5345,12 @@ function openProgram(pid){
   html += `<div class="legend"><span>⚽ ${L("Training")}</span><span>🧘 ${L("Recovery")}</span><span>📋 ${L("Benchmark test")}</span></div>
     ${done ? `<button class="btn ghost block mt12" id="pgReset">${L("Reset this program")}</button>` : ""}</div>`;
   if(P.group === "fit") html += fitScienceHTML();
-  if(P.group === "gym") html += gymScienceHTML(P);
+  if(P.group === "gym") html += gymLogHTML(P) + gymScienceHTML(P);
   $("view-program").innerHTML = html;
   if(P.group === "fit" || P.group === "gym") bindFitEq(()=> openProgram(pid));
   document.querySelectorAll("#gymSea .chip").forEach(b=> b.onclick = ()=>{ state.settings.gymSeason = b.dataset.s; saveState(); openProgram(pid); });
+  document.querySelectorAll("#gymBlk .chip").forEach(b=> b.onclick = ()=>{ state.settings.gymBlock = +b.dataset.b; saveState(); openProgram(pid); toast(L(GYM_BLOCKS[+b.dataset.b].name)); });
+  if(P.group === "gym") bindGymLog(pid);
   $("pgBack").onclick = ()=> switchTab(returnTab);
   if($("pgStart")) $("pgStart").onclick = ()=> previewDay(pid, next);
   if($("pgActivate")) $("pgActivate").onclick = ()=>{ state.active = pid; const s = progState(pid); s.started = s.started || Date.now(); saveState(); refreshAll(); openProgram(pid); toast(L("Program set — it's on your home screen")); };
