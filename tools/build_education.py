@@ -104,7 +104,7 @@ table.t{border-collapse:collapse;width:100%;font-size:.95rem;margin:10px 0}table
 .tip h3{font-size:1.12rem;margin:6px 0 4px}.tip p{margin:0;color:var(--muted)}
 .ex{background:var(--soft);border-left:4px solid var(--teal);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:.95rem}
 .cta{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:22px;margin:30px 0 10px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}.cta h2{font-size:1.4rem;margin:0 0 4px}.cta p{margin:0;color:var(--muted)}
-.foot{background:var(--navy2);color:#C9D9E4;padding:30px 0;font-size:.88rem}.foot a{color:#fff;margin-right:14px;text-decoration:none}.foot .links{display:flex;flex-wrap:wrap;gap:6px 0;margin-bottom:12px}
+.foot{background:var(--navy2);color:#C9D9E4;padding:30px 0;font-size:.88rem}.foot a{color:#fff;margin-right:14px;text-decoration:none}.foot .links{display:flex;flex-wrap:wrap;gap:6px 0;margin-bottom:12px}.foot .links a{display:inline-flex;align-items:center;min-height:28px}
 .foot .soc{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:4px 0 16px;padding:14px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}.foot .soc .ig{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:6px 14px 6px 10px;margin:0}.foot .soc .ig:hover{background:rgba(255,255,255,.1)}
 """
 
