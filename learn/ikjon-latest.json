@@ -1,1083 +1,2409 @@
 {
  "app": "ikjon-latest",
  "version": 1,
- "updated": "2026-11-23",
+ "updated": "2026-12-14",
  "from": "IKJON Education & Consulting Centre",
  "items": [
   {
-   "id": "wk20261123-r01",
+   "id": "wk20261214-r01",
    "skill": "digest",
    "type": "read",
    "level": "A2",
-   "title": "Grand Theft Auto 6 is released worldwide (Level 1)",
-   "url": "https://breakingnewsenglish.com/2611/261119-gta-6-1.html",
+   "title": "Young Africans choosing to study and work in China",
+   "url": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html",
+   "note": "Read the A2 version and write 3 sentences: would you study abroad? Where and why?",
+   "words": [
+    "survey | soʻrovnoma | Our school did a survey about favourite subjects.",
+    "destination | borish manzili | Samarkand is a popular destination for tourists.",
+    "affordable | arzon, hamyonbop | This phone is good and affordable.",
+    "tuition | oʻqish toʻlovi | Tuition at this university is quite high.",
+    "scholarship | grant, stipendiya | She won a scholarship to study in Korea.",
+    "temporary | vaqtinchalik | He has a temporary job for the summer."
+   ],
+   "date": "7 Dec 2026",
    "src": "Breaking News English",
-   "date": "19 Nov 2026",
-   "note": "Read it and write 3 sentences: is it OK to miss school or work for a new game? (Hobbies topic)",
-   "words": [
-    "release | chiqarish | The new phone will be released in March.",
-    "fan | muxlis | Thousands of fans waited outside the shop.",
-    "sales | sotuvlar | Sales of the game were very high.",
-    "graphics | grafika | The graphics in this game look real.",
-    "violence | zo'ravonlik | Some games have too much violence.",
-    "unsuitable | mos emas | This film is unsuitable for children."
-   ],
-   "added": "2026-11-23"
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-r02",
+   "id": "wk20261214-r02",
    "skill": "digest",
    "type": "read",
    "level": "B1",
-   "title": "Wire upgrade at fault for grounding all US flights",
-   "url": "https://breakingnewsenglish.com/2611/261116-ground-stop-at-us-airports.html",
-   "src": "Breaking News English",
-   "date": "16 Nov 2026",
-   "note": "Read Level 4 and list 5 words about air travel problems. Who or what was blamed?",
+   "title": "Is the Southwest's megadrought here to stay?",
+   "url": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
+   "note": "Read it and list 3 causes of the drought. Then compare: is water a problem in your region?",
    "words": [
-    "grounded | uchishi to'xtatilgan | All planes were grounded because of the storm.",
-    "stranded | yo'lda qolib ketgan | Hundreds of passengers were stranded at the airport.",
-    "maintenance | texnik xizmat | The lift is closed for maintenance.",
-    "infrastructure | infratuzilma | Old infrastructure causes many problems.",
-    "reassure | ishontirmoq, tinchlantirmoq | The pilot reassured the passengers.",
-    "incident | hodisa | Nobody was hurt in the incident."
+    "drought | qurgʻoqchilik | The drought destroyed most of the wheat.",
+    "reservoir | suv ombori | The city gets its water from a large reservoir.",
+    "snowpack | togʻdagi qor qatlami | A thin snowpack means less water in spring.",
+    "precipitation | yogʻingarchilik | Precipitation was very low this autumn.",
+    "arid | qurgʻoq, quruq | Plants that grow in arid places need little water.",
+    "conservation | tejash, muhofaza | Water conservation starts at home."
    ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-r03",
-   "skill": "digest",
-   "type": "read",
-   "level": "B1",
-   "title": "Peru's penguins are in trouble. A super El Niño could worsen things",
-   "url": "https://www.snexplores.org/article/peru-penguins-el-nino-trouble",
+   "date": "10 Dec 2026",
    "src": "Science News Explores",
-   "date": "19 Nov 2026",
-   "note": "Read it and find the three main threats to the penguins. Which one do people cause?",
-   "words": [
-    "prey | o'lja | Small fish are the penguins' main prey.",
-    "ecosystem | ekotizim | Pollution damages the whole ecosystem.",
-    "conservation | tabiatni muhofaza qilish | Conservation projects need money.",
-    "population | populyatsiya, son | The bird population fell by half.",
-    "overfishing | haddan ortiq baliq ovlash | Overfishing leaves seabirds hungry.",
-    "colony | koloniya, to'da | A large colony lives on the island."
-   ],
-   "added": "2026-11-23"
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-r04",
+   "id": "wk20261214-r03",
    "skill": "digest",
    "type": "read",
    "level": "B1",
-   "title": "A new flying drone uses touch to perch like a bird",
-   "url": "https://www.snexplores.org/article/flying-drone-perch-like-bird",
+   "title": "How one writer explored what 'brain rot' does to us",
+   "url": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+   "note": "Read the interview and write down the writer's 2 main findings about screens and the brain.",
+   "words": [
+    "curiosity | qiziqish | Her curiosity made her ask many questions.",
+    "evidence | dalil | There is strong evidence that sleep helps memory.",
+    "harmful | zararli | Too much sugar is harmful to your teeth.",
+    "moderation | meʼyor | You can play games, but in moderation.",
+    "addicted | qaram, oʻrganib qolgan | Some teenagers feel addicted to their phones.",
+    "crowd out | siqib chiqarmoq | Screen time can crowd out sleep and exercise."
+   ],
+   "date": "10 Dec 2026",
    "src": "Science News Explores",
-   "date": "18 Nov 2026",
-   "note": "Read it and explain in 2 sentences how the drone saves energy.",
-   "words": [
-    "drone | dron | The farmer uses a drone to check his fields.",
-    "sensor | sensor, datchik | The sensor can feel pressure.",
-    "grip | ushlamoq | The robot can grip a small branch.",
-    "engineer | muhandis | Engineers tested the new design.",
-    "perch | qo'nmoq (shoxga) | A bird perched on the window.",
-    "battery | batareya | The battery lasts two hours."
-   ],
-   "added": "2026-11-23"
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-r05",
+   "id": "wk20261214-r04",
    "skill": "digest",
    "type": "read",
    "level": "B2",
-   "title": "AI is set to change the graduate job market. Here's how unis can respond",
-   "url": "https://www.westernsydney.edu.au/news-centre/stories/2026/opinion-ai-is-set-to-change-the-graduate-job-market-heres-how-the-unis-can-respond",
-   "src": "The Conversation (via Western Sydney University)",
-   "date": "16 Nov 2026",
-   "note": "Useful for the Multilevel topic 'A university degree is no longer...'. Note 3 skills the writer says graduates need.",
+   "title": "Meet the 'fire amoeba', which thrives in record-breaking heat",
+   "url": "https://www.snexplores.org/article/fire-amoeba-heat-record",
+   "note": "Read it and explain in 3 sentences why this tiny organism surprised scientists.",
    "words": [
-    "automation | avtomatlashtirish | Automation has replaced many factory jobs.",
-    "graduate | bitiruvchi | Many graduates cannot find a job.",
-    "entry-level | boshlang'ich (lavozim) | She applied for an entry-level role.",
-    "critical thinking | tanqidiy fikrlash | Critical thinking helps you check AI answers.",
-    "vocational | kasbiy | Vocational courses teach practical skills.",
-    "white-collar | ofis xodimi | White-collar workers may be affected first."
+    "thrive | gullab-yashnamoq | Cacti thrive in hot, dry places.",
+    "dormant | nofaol, uyqudagi | Some seeds stay dormant for years.",
+    "resilient | chidamli | Children are often more resilient than adults think.",
+    "adaptation | moslashish | Thick fur is an adaptation to the cold.",
+    "tolerance | bardoshlilik | This plant has a high tolerance to salt.",
+    "scalding | qaynoq, kuydiradigan | Be careful, the tea is scalding."
    ],
-   "added": "2026-11-23"
+   "date": "8 Dec 2026",
+   "src": "Science News Explores",
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-r06",
+   "id": "wk20261214-r05",
    "skill": "digest",
    "type": "read",
    "level": "B2",
-   "title": "This simple habit is linked to a 33% lower risk of Alzheimer's",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261118065536.htm",
-   "src": "ScienceDaily",
-   "date": "20 Nov 2026",
-   "note": "Read it and find 4 benefits of reading for pleasure. Does the study prove cause and effect?",
+   "title": "A choir of ancient insects filled Jurassic rainforests with song",
+   "url": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+   "note": "Read it and describe, step by step, how scientists 'heard' insects that died 160 million years ago.",
    "words": [
-    "dementia | demensiya, aqli zaiflik | Reading may lower the risk of dementia.",
-    "cognitive decline | aqliy qobiliyat pasayishi | Exercise slows cognitive decline.",
-    "well-being | farovonlik | Hobbies improve our well-being.",
-    "empathy | hamdardlik | Novels can build empathy.",
-    "correlational | bog'liqlikni ko'rsatuvchi | It is a correlational study, not proof.",
-    "stress relief | stressdan xalos bo'lish | Music is good stress relief."
+    "fossilized | qotib toshga aylangan | They found a fossilized leaf in the rock.",
+    "amplify | kuchaytirmoq | A microphone amplifies your voice.",
+    "soundscape | tovush manzarasi | The forest soundscape changes at night.",
+    "humid | nam, dim | Tashkent is dry, but Batumi is very humid.",
+    "simulate | modellashtirmoq | The computer can simulate a storm.",
+    "predator | yirtqich | Owls are predators that hunt at night."
    ],
-   "added": "2026-11-23"
+   "date": "11 Dec 2026",
+   "src": "Science News Explores",
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-r07",
-   "skill": "digest",
-   "type": "read",
-   "level": "B2",
-   "title": "For better mental health, how often you exercise may matter more than how hard",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261119194601.htm",
-   "src": "ScienceDaily",
-   "date": "20 Nov 2026",
-   "note": "Read it and compare 'frequency' and 'intensity'. Write one piece of advice for a busy student.",
-   "words": [
-    "frequency | tezlik, takrorlanish | The frequency of training matters.",
-    "intensity | jadallik | Start at low intensity.",
-    "anxiety | xavotir | Exercise can reduce anxiety.",
-    "routine | kun tartibi | A regular routine helps students.",
-    "inactive | harakatsiz | Inactive people have more health problems.",
-    "observational | kuzatuvga asoslangan | This is an observational study."
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-r08",
-   "skill": "digest",
-   "type": "read",
-   "level": "B2",
-   "title": "Solo meerkats can find their way back home",
-   "url": "https://www.sciencenews.org/article/solo-meerkats-can-find-their-way-home",
-   "src": "Science News",
-   "date": "19 Nov 2026",
-   "note": "Read it and describe the experiment in 4 steps using sequence words (first, then...).",
-   "words": [
-    "navigation | yo'l topish | Birds use the sun for navigation.",
-    "tracking | kuzatib borish | GPS tracking showed their route.",
-    "spatial memory | fazoviy xotira | Taxi drivers have good spatial memory.",
-    "visual cues | ko'rish belgilari | Animals use visual cues like trees.",
-    "release | qo'yib yubormoq | They released the animal far from home.",
-    "cooperation | hamkorlik | Meerkats depend on cooperation."
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-r09",
+   "id": "wk20261214-r06",
    "skill": "digest",
    "type": "read",
    "level": "C1",
-   "title": "A New Clue to Where Speech Originates in the Brain",
-   "url": "https://www.nationalgeographic.com/science/article/brain-wernicke-speech-listening-neurons",
-   "src": "National Geographic",
-   "date": "19 Nov 2026",
-   "note": "Read it and summarise the main finding in 40 words using your own words.",
+   "title": "7 incredible archaeological finds unearthed in 2026",
+   "url": "https://www.history.com/articles/archaeology-discoveries-2026",
+   "note": "Read it, choose the 2 finds you think matter most and justify your choice in a short paragraph (IELTS-style).",
    "words": [
-    "neuron | neyron, nerv hujayrasi | Neurons send signals in the brain.",
-    "cortex | po'stloq (miya) | This part of the cortex controls language.",
-    "auditory | eshitishga oid | Auditory areas process sound.",
-    "speech production | nutq hosil qilish | Speech production needs planning.",
-    "neurosurgery | neyroxirurgiya | The data came from neurosurgery patients.",
-    "interface | interfeys | A brain-computer interface helps paralysed people."
+    "intriguing | qiziqarli, sirli | The results of the study were intriguing.",
+    "decipher | oʻqib chiqmoq, ochmoq | Experts deciphered the ancient tablets.",
+    "long-standing assumption | uzoq yillik taxmin | The find challenges a long-standing assumption.",
+    "adept | mohir | She is adept at solving problems quickly.",
+    "renowned | mashhur | Samarkand is renowned for its blue domes.",
+    "ravage | vayron qilmoq | Floods ravaged the village last spring."
    ],
-   "added": "2026-11-23"
+   "date": "9 Dec 2026",
+   "src": "HISTORY",
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-r10",
-   "skill": "digest",
-   "type": "read",
-   "level": "C1",
-   "title": "How do scientists learn from failure? This researcher has clues",
-   "url": "https://www.sciencenews.org/article/scientists-learn-failure-sn-10-yian-yin",
-   "src": "Science News",
-   "date": "21 Nov 2026",
-   "note": "Great for Multilevel Part 2 'a time you failed'. Find 3 ideas you can use in your own talk.",
-   "words": [
-    "persistence | qat'iyat | Persistence led to her success.",
-    "rejection | rad etilish | He faced many rejections before winning.",
-    "feedback | fikr-mulohaza | Use feedback to improve your essay.",
-    "bounce back | o'zini tiklamoq | She bounced back after the failure.",
-    "peer review | mutaxassislar ko'rigi | The paper passed peer review.",
-    "innovation | innovatsiya | Failure often leads to innovation."
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-p01",
+   "id": "wk20261214-p01",
    "skill": "digest",
    "type": "listen",
-   "level": "B1",
-   "title": "6 Minute English: Are microplastics harming us?",
-   "url": "https://podcasts.apple.com/us/podcast/are-microplastics-harming-us/id262026947?i=1000802907917",
-   "src": "BBC Learning English",
-   "date": "19 Nov 2026",
-   "note": "Listen twice. Write down 5 words about food packaging and health.",
+   "level": "B2",
+   "title": "Two surprising ways your sleep changes your health (NPR Short Wave)",
+   "url": "https://podimo.com/lt/shows/short-wave/episode/bfd54d8c-4209-5692-b82d-c4a87b7a57c5",
+   "note": "Listen (8 min) and note the 2 'surprising ways'. Then read the Daily Digest B2 text 'Why a Regular Bedtime Matters'.",
    "words": [
-    "microplastics | mikroplastik | Microplastics are found in water.",
-    "packaging | qadoq | Plastic packaging keeps food fresh.",
-    "particle | zarra | The particles are too small to see.",
-    "naked eye | oddiy ko'z bilan | You can't see it with the naked eye."
+    "sleep schedule | uyqu tartibi | A regular sleep schedule helps you focus.",
+    "a strong predictor of | ...ning kuchli koʻrsatkichi | Sleep is a strong predictor of health.",
+    "doze off | mudrab qolmoq | I dozed off on the sofa after lunch."
    ],
-   "added": "2026-11-23"
+   "date": "11 Dec 2026",
+   "src": "NPR Short Wave",
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-p02",
+   "id": "wk20261214-p02",
+   "skill": "digest",
+   "type": "listen",
+   "level": "B2",
+   "title": "Trouble hearing in a crowd? You might have 'hidden' hearing loss (NPR Short Wave)",
+   "url": "https://podimo.com/lt/shows/short-wave/episode/5e06841b-05a8-5b9e-81be-4643562a86ae",
+   "note": "Listen (13 min) and write 3 tips to protect your hearing. Good for IELTS 'health' and 'technology' topics.",
+   "words": [
+    "hearing loss | eshitish qobiliyatining pasayishi | Loud music can cause hearing loss.",
+    "at risk of | ...xavfi ostida | Young people are at risk of ear damage.",
+    "background noise | atrofdagi shovqin | It's hard to talk with so much background noise."
+   ],
+   "date": "8 Dec 2026",
+   "src": "NPR Short Wave",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "wk20261214-p03",
    "skill": "digest",
    "type": "listen",
    "level": "C1",
-   "title": "Science Quickly: The sopranos of the jungle",
-   "url": "https://podcasts.apple.com/us/podcast/the-sopranos-of-the-jungle/id189330872?i=1000803106841",
-   "src": "Scientific American",
-   "date": "20 Nov 2026",
-   "note": "Listen to the first 10 minutes. How do the lemurs' songs help scientists protect them?",
+   "title": "The big problem with using AI in science (NPR Short Wave)",
+   "url": "https://podimo.com/lt/shows/short-wave/episode/730da384-ef42-5986-a7c4-512ba7908e61",
+   "note": "Listen (15 min) and explain the 'big problem' in 2–3 sentences. Then try the C1 speaking task 'AI in Scientific Research'.",
    "words": [
-    "species | tur | This species lives only in Madagascar.",
-    "vocal | ovozga oid | The animals have strong vocal skills.",
-    "rainforest | tropik o'rmon | The rainforest is losing trees."
+    "black box | ichi nomaʼlum tizim | The AI is a black box: we see the answer but not the method.",
+    "neural network | neyron tarmoq | A neural network learns from examples.",
+    "long-standing problem | uzoq yillik muammo | AI solved a long-standing problem in biology."
    ],
-   "added": "2026-11-23"
+   "date": "9 Dec 2026",
+   "src": "NPR Short Wave",
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-p03",
-   "skill": "digest",
-   "type": "listen",
-   "level": "C1",
-   "title": "Science Quickly: A Roman-era frog whodunit and more science surprises",
-   "url": "https://podcasts.apple.com/us/podcast/a-roman-era-frog-whodunit-and-more-science-surprises/id189330872?i=1000802256084",
-   "src": "Scientific American",
-   "date": "16 Nov 2026",
-   "note": "Listen and note the three news stories. Which is about the environment?",
-   "words": [
-    "emissions | chiqindilar (gaz) | Emissions from cars are falling.",
-    "fossil fuels | qazilma yoqilg'ilar | Fossil fuels pollute the air.",
-    "archive | arxiv | The archive holds old magazines."
-   ],
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-w01",
+   "id": "wk20261214-v01",
    "skill": "digest",
    "type": "words",
    "level": "B2",
    "title": "Idioms and collocations from this week's news",
+   "note": "Learn 4 a day. Use each one in a sentence about your own life or town.",
+   "words": [
+    "here to stay | doimiy boʻlib qolmoq | Online lessons seem to be here to stay.",
+    "run out of | tugab qolmoq | The town may run out of water by summer.",
+    "crowd out | siqib chiqarmoq | Phones can crowd out time for reading.",
+    "strike a balance | muvozanat topmoq | Try to strike a balance between work and study.",
+    "in moderation | meʼyorida | Sweets are fine in moderation.",
+    "shed light on | oydinlik kiritmoq | The new fossils shed light on ancient life.",
+    "long-standing assumption | uzoq yillik taxmin | The study overturned a long-standing assumption.",
+    "push back the date | sanani orqaga surmoq | The find pushes back the date of the first cave art.",
+    "a strong predictor of | ...ning kuchli koʻrsatkichi | Regular sleep is a strong predictor of good health.",
+    "at risk of | ...xavfi ostida | Millions of young people are at risk of hearing loss.",
+    "a black box | ichi nomaʼlum tizim | For many users, AI is still a black box.",
+    "thrive in | ...da gullab-yashnamoq | This amoeba thrives in extreme heat."
+   ],
+   "date": "14 Dec 2026",
    "src": "IKJON",
-   "date": "23 Nov 2026",
-   "note": "Learn 4 a day. Use each one in a sentence about your own life.",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "wk20261214-c01",
+   "skill": "speaking",
+   "type": "cue",
+   "title": "Describe an important decision you changed",
+   "bullets": [
+    "what the decision was",
+    "why you made it at first",
+    "what made you change your mind",
+    "and explain how you feel about it now"
+   ],
+   "p3": [
+    "Why do some people find it hard to change their minds?",
+    "Should young people always follow their parents' advice when making decisions?",
+    "Is changing a decision a sign of weakness or of wisdom?",
+    "How can people make better decisions in everyday life?"
+   ],
+   "example": [
+    "I'd like to talk about a decision I made after school about what to study at university, and how I eventually changed it.",
+    "At first I decided to apply for a law degree in Tashkent. Several of my relatives work in law, and everyone around me seemed to think it was a safe and respectable choice.",
+    "I chose it mainly because of other people's expectations. To be honest, I hadn't really asked myself whether I enjoyed the subject; I just liked the idea of a stable career.",
+    "What changed my mind was a summer job at a small IT company. I helped with simple websites, and I realised I could spend hours solving problems without noticing the time. A senior developer told me I had a talent for it, so I talked to my parents and switched my application to computer science.",
+    "Looking back, I feel proud and relieved. It wasn't easy to disappoint people at first, but now I study something I genuinely love, and my family can see that I'm motivated. It taught me that a decision isn't fixed just because you've announced it."
+   ],
+   "p3ex": [
+    [
+     "Many people feel that changing their mind makes them look unreliable.",
+     "There's also something called the sunk-cost effect: once you've invested time or money, it feels wasteful to stop.",
+     "In addition, pride plays a role, especially when a decision was made publicly."
+    ],
+    [
+     "Parents usually have valuable experience, so their advice deserves serious attention.",
+     "However, they may not fully understand new careers or the personality of their child.",
+     "I think the best approach is to listen carefully but make the final decision yourself."
+    ],
+    [
+     "In my view, it's usually a sign of wisdom, as long as it's based on new information.",
+     "Sticking to a bad plan just to look consistent is far more harmful.",
+     "Of course, someone who changes their mind every week may seem indecisive."
+    ],
+    [
+     "People can make better decisions by gathering information from several sources.",
+     "It also helps to write down the advantages and disadvantages before choosing.",
+     "Finally, it's wise to wait a day before making important decisions when you feel emotional."
+    ]
+   ],
+   "date": "10 Dec 2026",
+   "src": "EduStars Academy (reported Nov–Dec 2026)",
+   "srcUrl": "https://edustarsacademy.com/ielts/speaking-questions/",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "wk20261214-c02",
+   "skill": "speaking",
+   "type": "cue",
+   "title": "Describe a skill you learned as a teenager",
+   "bullets": [
+    "what the skill was",
+    "who taught you",
+    "how you learned it",
+    "and explain how this skill has helped you"
+   ],
+   "p3": [
+    "What practical skills should children learn at school?",
+    "Is it better to learn skills from parents or from professional teachers?",
+    "Do older people find it harder to learn new skills? Why?",
+    "How has technology changed the way people learn new skills?"
+   ],
+   "example": [
+    "The skill I'd like to describe is cooking, in particular making traditional Uzbek dishes like plov and lagman, which I learned when I was about fifteen.",
+    "My grandmother taught me. She is famous in our mahalla for her plov, and when I said I wanted to learn, she was delighted to have a student.",
+    "I learned it by watching and helping her every Friday for almost a year. At first I only chopped carrots and onions, but gradually she let me control the fire and the timing. She never used exact measurements, so I started writing notes and taking photos to remember the steps.",
+    "This skill has helped me a lot. When I moved to Tashkent for my studies, I could cook healthy, cheap meals instead of buying fast food, and my flatmates loved it.",
+    "More importantly, it gave me confidence and patience, and it connected me with my grandmother. Whenever I cook plov now, I feel proud that I'm keeping a family tradition alive."
+   ],
+   "p3ex": [
+    [
+     "I think schools should teach basic money management, such as budgeting and saving.",
+     "First aid is another essential skill because it can save lives.",
+     "Simple cooking and digital safety would also prepare children for adult life."
+    ],
+    [
+     "Parents are often more patient and can pass on family traditions.",
+     "However, professional teachers usually know the correct techniques and can explain them clearly.",
+     "Ideally, children benefit from both."
+    ],
+    [
+     "Generally, yes, partly because the brain becomes less flexible with age.",
+     "Older people may also have less free time or feel embarrassed about making mistakes.",
+     "That said, many older learners are very motivated and achieve excellent results."
+    ],
+    [
+     "Technology has made learning far more accessible: you can watch a tutorial on almost anything for free.",
+     "Apps also allow people to practise at their own pace and track their progress.",
+     "The downside is that without a teacher, it's easy to develop bad habits or give up."
+    ]
+   ],
+   "date": "10 Dec 2026",
+   "src": "EduStars Academy (reported Nov–Dec 2026)",
+   "srcUrl": "https://edustarsacademy.com/ielts/speaking-questions/",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ml20261214-w01",
+   "exam": "multilevel",
+   "skill": "writing",
+   "type": "mlq",
+   "part": "Task 2",
+   "title": "Students: work part-time while studying, or only study? (discuss both views)",
+   "qs": [
+    "Some people believe that students should work part-time while they are studying, while others think students should focus only on their studies. Discuss both views and say which factors should be considered when making this decision."
+   ],
+   "seen": [
+    "13 Dec 2026 (2nd shift)"
+   ],
+   "note": "Plan 4 paragraphs: introduction, view 1 (skills, money), view 2 (grades, time), your opinion with 2–3 factors (hours, type of course, family situation).",
+   "model": [
+    "Many students today combine their studies with part-time jobs, while others devote all their time to learning. Both approaches have clear merits, and the right choice depends on several factors.",
+    "Those who support part-time work argue that it builds skills that university alone cannot teach. A job in a shop or café develops responsibility, punctuality and communication, and it gives students some financial independence, which can reduce pressure on their families.",
+    "On the other hand, people who favour full-time study believe that work distracts students from their main goal. Long shifts leave little energy for lectures and revision, and demanding subjects such as medicine or engineering require almost all of a student's time. Poor grades may cost far more in the long run than a small salary earns.",
+    "In my opinion, the decision should depend on three factors: the difficulty of the course, the family's financial situation and the number of working hours. A job of around ten hours a week, ideally related to the student's future career, is usually beneficial. However, if work begins to damage academic results, study must come first."
+   ],
+   "date": "13 Dec 2026",
+   "src": "MultiLevelRecord (Telegram)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ml20261214-w02",
+   "exam": "multilevel",
+   "skill": "writing",
+   "type": "mlq",
+   "part": "Task 2",
+   "title": "Home-made food vs eating in restaurants (discuss both views)",
+   "qs": [
+    "Some people think it is better to eat home-made food, while others prefer to eat in restaurants and cafés. Discuss both views and give your own opinion."
+   ],
+   "seen": [
+    "13 Dec 2026 (1st shift)"
+   ],
+   "note": "Same topic as Speaking Part 1.2 'eating at home vs restaurant' — the ideas you prepared for Speaking work here too. Use health, cost, time and social life.",
+   "model": [
+    "Eating habits are changing rapidly, especially in cities. While many people still prefer meals cooked at home, a growing number choose to eat in restaurants and cafés. Both preferences can be justified.",
+    "Supporters of home cooking point out that it is healthier and cheaper. People who cook for themselves control the ingredients, the amount of oil and the size of portions, and a family meal costs a fraction of a restaurant bill. In many Uzbek families, cooking together is also an important tradition that keeps relatives close.",
+    "Those who prefer eating out, however, emphasise convenience and enjoyment. Busy professionals and students often have no time to shop and cook after work, and restaurants offer a wide variety of dishes. Eating out is also a pleasant way to meet friends or celebrate special occasions without anyone spending hours in the kitchen.",
+    "In my view, home-made food should be the everyday choice because of its health and financial benefits, while restaurants are best kept for social events and occasional treats. A balance between the two allows people to enjoy variety without harming their health or budget."
+   ],
+   "date": "13 Dec 2026",
+   "src": "MultiLevelRecord (Telegram)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ml20261214-w03",
+   "exam": "multilevel",
+   "skill": "writing",
+   "type": "mlq",
+   "part": "Task 1",
+   "title": "Language school moves evening lessons online at 7:30 a.m. (letters to a classmate + the school)",
+   "qs": [
+    "You are a student at a language school. You received this email: 'From next month, all lessons will be held online at 7:30 a.m. instead of 6:30 p.m., because the teacher is only available in the mornings.'",
+    "Task 1.1: Write a letter to a classmate (about 50 words). Tell them how you feel about the change and what you think the school should do.",
+    "Task 1.2: Write a letter to the language school (120–150 words). Explain how the change affects you and suggest a solution."
+   ],
+   "seen": [
+    "13 Dec 2026 (2nd shift)"
+   ],
+   "note": "1.1 = informal (Hi ..., contractions, feelings). 1.2 = formal (Dear Sir or Madam, reason for writing, problem, 2 polite suggestions such as keeping one evening group or offering a refund).",
+   "date": "13 Dec 2026",
+   "src": "MultiLevelRecord (Telegram)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ml20261214-w04",
+   "exam": "multilevel",
+   "skill": "writing",
+   "type": "mlq",
+   "part": "Task 1",
+   "title": "Notice about the laundry machines (letter to a friend + letter to building management)",
+   "qs": [
+    "You live in a building with shared laundry machines. You have received a notice from the building management about the laundry machines.",
+    "Task 1.1: Write a letter to a friend who lives in the building (about 50 words). Tell them about the notice and how you feel about it.",
+    "Task 1.2: Write a letter to the building management (120–150 words). Explain your opinion and make suggestions."
+   ],
+   "seen": [
+    "13 Dec 2026 (1st shift)"
+   ],
+   "note": "The exact notice wording was not reported. Practise both versions: machines broken/closed for repair, or new rules and fees. Always give 2 practical suggestions in 1.2.",
+   "date": "13 Dec 2026",
+   "src": "MultiLevelRecord (Telegram)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ml20261214-r01",
+   "exam": "multilevel",
+   "skill": "reading",
+   "type": "mlq",
+   "part": "Part 5",
+   "title": "Vertical farming",
+   "qs": [
+    "Topic: vertical farming (growing crops indoors in stacked layers). Task: long text with gap-fill and multiple-choice questions."
+   ],
+   "seen": [
+    "13 Dec 2026 (2nd shift)"
+   ],
+   "note": "Answer keys are not published here. Read the Daily Digest B2 text 'Growing Upwards: The Rise of Vertical Farms' and learn these topic words.",
    "words": [
-    "learn from failure | xatodan saboq olmoq | Good students learn from failure.",
-    "switch gears | yo'nalishni o'zgartirmoq | After the exam I switched gears and started IELTS.",
-    "make things worse | vaziyatni yomonlashtirmoq | Shouting will only make things worse.",
-    "be at fault | aybdor bo'lmoq | The driver was not at fault.",
-    "return to normal | izga tushmoq | Life returned to normal after the holiday.",
-    "stay relevant | dolzarbligini saqlamoq | Teachers must update skills to stay relevant.",
-    "in real time | real vaqtda | The app shows bus times in real time.",
-    "in the wild | yovvoyi tabiatda | These animals rarely survive in the wild.",
-    "tight-knit | bir-biriga juda yaqin | We are a tight-knit family.",
-    "make a beeline for | to'g'ri ... tomon yo'l olmoq | The kids made a beeline for the cakes.",
-    "far-reaching | keng qamrovli | The new law will have far-reaching effects.",
-    "an open question | hali hal bo'lmagan savol | Whether it works is still an open question."
+    "crop | ekin | Wheat is the main crop in this region.",
+    "yield | hosildorlik | New methods increased the yield by 30 per cent.",
+    "hydroponics | gidroponika (tuproqsiz yetishtirish) | Hydroponics uses water instead of soil.",
+    "urban | shahar(ga oid) | Urban farms grow food close to shoppers.",
+    "pesticide | pestitsid | Indoor farms rarely need pesticides.",
+    "energy-efficient | energiya tejamkor | LED lamps are energy-efficient."
    ],
-   "added": "2026-11-23"
+   "date": "13 Dec 2026",
+   "src": "MultiLevelRecord (Telegram)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord",
+   "added": "2026-12-14"
   },
   {
-   "id": "wk20261123-t01",
-   "skill": "writing",
-   "type": "task2",
-   "title": "The availability of entertainment such as electronic games on portable devices is harmful to individuals and society.",
-   "prompt": "The availability of entertainment such as electronic games on portable devices is harmful to individuals and to the society they live in.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
-   "qType": "Opinion",
-   "topic": "Technology / leisure",
-   "date": "22 Nov 2026",
-   "src": "Tram Nguyen IELTS (candidate reports, Vietnam)",
-   "srcUrl": "https://www.tramnguyenielts.com/post/t%E1%BB%95ng-h%E1%BB%A3p-%C4%91%E1%BB%81-thi-ielts-writing-2024-2025-m%E1%BB%9Bi-nh%E1%BA%A5t",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-t02",
-   "skill": "writing",
-   "type": "task2",
-   "title": "In some cities people are choosing cars instead of bicycles, while in others bicycles are replacing cars.",
-   "prompt": "In some cities, people are choosing cars instead of bicycles, while in other cities riding bicycles is replacing cars.\n\nWhy is this the case? Which development do you think is better?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
-   "qType": "Two-part",
-   "topic": "Transport / cities",
-   "date": "21 Nov 2026",
-   "src": "Tram Nguyen IELTS (candidate reports, Vietnam)",
-   "srcUrl": "https://www.tramnguyenielts.com/post/t%E1%BB%95ng-h%E1%BB%A3p-%C4%91%E1%BB%81-thi-ielts-writing-2024-2025-m%E1%BB%9Bi-nh%E1%BA%A5t",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-t03",
-   "skill": "writing",
-   "type": "task2",
-   "title": "The typical teaching situation of a teacher and students in a classroom will not exist by 2050.",
-   "prompt": "The typical teaching situation of a teacher and students in a classroom will not exist by the year 2050.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
-   "qType": "Opinion",
-   "topic": "Education / technology",
-   "date": "20 Nov 2026",
-   "src": "Tram Nguyen IELTS (candidate reports, Vietnam)",
-   "srcUrl": "https://www.tramnguyenielts.com/post/t%E1%BB%95ng-h%E1%BB%A3p-%C4%91%E1%BB%81-thi-ielts-writing-2024-2025-m%E1%BB%9Bi-nh%E1%BA%A5t",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-t04",
-   "skill": "writing",
-   "type": "task2",
-   "title": "Economic progress is one way to measure a country's success, but other factors should be considered.",
-   "prompt": "Economic progress is one way to measure a country's success. Some people believe that there are other factors that should be considered when measuring the success of a country.\n\nWhat are the other factors? Do you think there is a factor that is more important than the others?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
-   "qType": "Two-part",
-   "topic": "Society / economy",
-   "date": "16 Nov 2026",
-   "src": "Tram Nguyen IELTS (candidate reports, Vietnam)",
-   "srcUrl": "https://www.tramnguyenielts.com/post/t%E1%BB%95ng-h%E1%BB%A3p-%C4%91%E1%BB%81-thi-ielts-writing-2024-2025-m%E1%BB%9Bi-nh%E1%BA%A5t",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "wk20261123-t05",
-   "skill": "writing",
-   "type": "task2",
-   "title": "All young adults should undertake a period of unpaid work helping people in the community.",
-   "prompt": "It is suggested that all young adults should undertake a period of unpaid work, helping people in the community.\n\nDo the advantages of this outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
-   "qType": "Advantages / disadvantages",
-   "topic": "Youth / volunteering",
-   "date": "15 Nov 2026",
-   "src": "Tram Nguyen IELTS (candidate reports, Vietnam)",
-   "srcUrl": "https://www.tramnguyenielts.com/post/t%E1%BB%95ng-h%E1%BB%A3p-%C4%91%E1%BB%81-thi-ielts-writing-2024-2025-m%E1%BB%9Bi-nh%E1%BA%A5t",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p2_fail",
-   "skill": "speaking",
-   "part": "Part 2",
-   "title": "A time you failed at something important",
-   "qs": [
-    "Describe a time when you failed at something important.",
-    "What happened and why did you fail?",
-    "How did this failure affect your future?"
-   ],
-   "seen": [
-    "Sep–Oct 2026",
-    "2026 (repeating)",
-    "9–16 Nov 2026",
-    "17 Nov 2026 (2 reports)"
-   ],
-   "note": "Repeated again this week, now with 'how it affected your future'. Finish with a clear lesson you learned.",
-   "model": [
-    "I'd like to talk about the time I failed my first attempt at a national English exam, which turned out to be one of the most useful setbacks of my life.",
-    "It happened two years ago. I had studied grammar for months, but I hardly practised speaking or timed writing. On the day, I ran out of time in the writing section and froze during the speaking interview, so my score was well below what I needed.",
-    "Looking back, the main reason I failed was poor preparation strategy rather than a lack of effort. I was studying hard but not studying smart, and I never tested myself under real exam conditions.",
-    "The failure changed my future in a positive way. I joined a study group, recorded myself speaking every day and wrote two timed essays a week. Six months later I passed with a much higher score and won a place at university.",
-    "Since then, I have treated mistakes as feedback rather than as a disaster. That experience taught me persistence, and I honestly believe I would not be where I am now without it."
-   ],
+   "id": "ml20261214-r02",
    "exam": "multilevel",
+   "skill": "reading",
    "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p2_secret",
-   "skill": "speaking",
-   "part": "Part 2",
-   "title": "A time you shared a secret",
+   "part": "Part 4",
+   "title": "University entrance examinations",
    "qs": [
-    "Describe a time when you shared a secret with someone.",
-    "Who did you share it with and why?",
-    "How did you feel afterwards?"
+    "Topic: university entrance examinations. Task: long text with questions (reported as Part 4)."
    ],
    "seen": [
-    "Jan 2025",
-    "Sep–Oct 2026",
-    "9–16 Nov 2026 (2 reports)",
-    "17 Nov 2026 (Namangan)"
+    "13 Dec 2026 (1st shift)"
    ],
-   "note": "A favourite topic in recent sessions. Choose a harmless secret, such as a surprise or a plan, so the story is easy to tell.",
-   "model": [
-    "I'm going to describe a time when I shared a secret with my older sister about a surprise party for our parents' anniversary.",
-    "My brother and I had been planning it for weeks, but we realised we couldn't organise the food and the guest list without help, so I told my sister everything one evening and made her promise not to say a word.",
-    "I chose her because she is very reliable and good at keeping things to herself. She immediately offered to take care of the cooking, which took a huge weight off my shoulders.",
-    "Afterwards I felt relieved and a little nervous at the same time, because the more people know a secret, the easier it is to slip out. Luckily she kept her promise, and our parents were completely surprised.",
-    "The experience showed me that sharing a secret with the right person can actually make a plan stronger, as long as you trust them completely."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p2_happy",
-   "skill": "speaking",
-   "part": "Part 2",
-   "title": "A happy moment or event",
-   "qs": [
-    "Describe a happy moment or event in your life.",
-    "When and where did it happen?",
-    "Why did it make you so happy?"
-   ],
-   "seen": [
-    "4 Jan 2025",
-    "24 Feb 2025",
-    "25 Feb 2025",
-    "Sep–Oct 2026",
-    "17 Nov 2026 (Samarqand)"
-   ],
-   "note": "Back again after a month. Use feeling words: thrilled, over the moon, proud, relieved.",
-   "model": [
-    "One of the happiest moments of my life was the day I found out I had been accepted to university.",
-    "It was a hot afternoon last August. I was at home with my family when the results appeared online, and my hands were shaking as I typed in my number.",
-    "When I saw my name on the list, I screamed so loudly that our neighbours came to check on us. My mother burst into tears, and my father, who rarely shows emotion, gave me a big hug.",
-    "It made me so happy because it was the reward for two years of hard work, early mornings and many sacrifices. I also felt proud that I had made my parents proud.",
-    "Even now, whenever I feel tired or unmotivated, I remember that moment and it reminds me that effort really does pay off."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p2_decision",
-   "skill": "speaking",
-   "part": "Part 2",
-   "title": "An important decision you made",
-   "qs": [
-    "Describe an important decision you made.",
-    "Why was it difficult to make?",
-    "How do you feel about it now?"
-   ],
-   "seen": [
-    "4 Jan 2025",
-    "25 Feb 2025",
-    "Sep–Oct 2026",
-    "12 Oct 2026",
-    "17 Nov 2026 (Nukus)"
-   ],
-   "note": "The Nukus report gave only part of the wording, so prepare a story that fits 'difficult', 'important' or 'regretted' decisions.",
-   "model": [
-    "I'd like to talk about the decision to change my field of study from economics to English teaching.",
-    "It was difficult because my parents had always imagined me working in a bank, and economics seemed like the safer choice for a stable salary. I was worried about disappointing them.",
-    "I spent weeks weighing up the pros and cons. In the end I talked openly with my family, explained how much I enjoyed helping my classmates with English, and showed them that teachers are in high demand.",
-    "Now I feel it was absolutely the right choice. I enjoy my studies, my results are much better, and my parents are proud of me.",
-    "The experience taught me that an important decision should be based on your strengths and interests, not only on what others expect."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-s01",
-   "skill": "speaking",
-   "part": "Part 2",
-   "title": "A time you felt stronger",
-   "src": "Multilevelexamm (Telegram), Samarqand",
-   "qs": [
-    "Describe a time when you felt stronger than before.",
-    "What made you feel stronger?",
-    "How did this experience change you?"
-   ],
-   "seen": [
-    "17 Nov 2026 (Samarqand)"
-   ],
-   "note": "New this week. 'Stronger' can mean mentally strong. A story about overcoming a difficulty works best.",
-   "model": [
-    "I'd like to describe the time I felt much stronger after finishing my first half-marathon last spring.",
-    "For years I believed I was not a sporty person, and I could barely run for ten minutes. A friend persuaded me to join a running club, and we trained three times a week for four months.",
-    "What made me feel stronger was not only my fitness but crossing the finish line after twenty-one kilometres. My legs were aching, but I realised I could do far more than I had thought.",
-    "This experience changed my attitude to challenges in general. Now, when I face a difficult exam or a busy week, I tell myself that if I could finish that race, I can manage this too.",
-    "So it made me physically fitter, but more importantly it made me mentally tougher and more confident."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-s02",
-   "skill": "speaking",
-   "part": "Part 3",
-   "title": "Should society move to a four-day working week?",
-   "src": "Multilevelexamm (Telegram), Samarqand",
-   "qs": [
-    "Society should move from a five-day to a four-day working week. Discuss the arguments for and against."
-   ],
-   "seen": [
-    "17 Nov 2026 (Samarqand)"
-   ],
-   "note": "New this week. Give two points on each side, then a clear opinion.",
-   "for": [
-    "Better work-life balance and mental health",
-    "Rested staff are often more productive",
-    "Less commuting means less traffic and pollution"
-   ],
-   "against": [
-    "Some services (hospitals, shops) must stay open",
-    "Longer daily hours can cause tiredness",
-    "Small businesses may lose income"
-   ],
-   "model": [
-    "Many countries are now experimenting with a four-day working week, and it is a controversial issue.",
-    "On the one hand, a shorter week gives people more time for their families, hobbies and rest, which can reduce stress and burnout.",
-    "Furthermore, several trials have shown that well-rested employees often get the same amount of work done in four days, so productivity does not necessarily fall.",
-    "On the other hand, not every job can be shortened. Hospitals, shops and public transport need staff every day, so this system is difficult to apply everywhere.",
-    "In addition, if the same hours are squeezed into four days, the working day becomes longer and people may feel exhausted, and small businesses could lose customers.",
-    "In my opinion, a four-day week is a good idea for office jobs where results matter more than hours, but it should be introduced gradually and flexibly rather than for everyone at once."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-s03",
-   "skill": "speaking",
-   "part": "Part 3",
-   "title": "Private cars vs bicycles in cities",
-   "src": "Multilevelexamm (Telegram), Nukus",
-   "qs": [
-    "People in cities should use bicycles instead of private cars. Discuss the arguments for and against."
-   ],
-   "seen": [
-    "17 Nov 2026 (Nukus)"
-   ],
-   "note": "New this week, and the same theme appeared in an IELTS Writing task on 21 Nov. Related to the logged 'private cars banned in city centres' essay.",
-   "for": [
-    "No pollution and less traffic",
-    "Cycling keeps people fit",
-    "Much cheaper than owning a car"
-   ],
-   "against": [
-    "Unsafe without bike lanes",
-    "Hard in very hot or cold weather",
-    "Not practical for long distances or families"
-   ],
-   "model": [
-    "Whether city residents should choose bicycles over cars is an important question as our cities become more crowded.",
-    "One strong argument for bicycles is the environment. Bikes produce no exhaust fumes, so if more people cycled, air quality and traffic jams would both improve.",
-    "Another advantage is health and cost. Cycling to work is free daily exercise, and it saves the large expense of fuel, insurance and parking.",
-    "However, cycling can be dangerous in cities without proper bike lanes, where cyclists have to share the road with fast cars and buses.",
-    "Moreover, bicycles are not practical for everyone. Elderly people, parents with small children or anyone travelling long distances in extreme heat or snow will still need a car.",
-    "Overall, I believe bicycles should be encouraged for short trips, but only if the government first builds safe bike lanes; cars will still be necessary for some journeys."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261102-s06",
-   "skill": "speaking",
-   "part": "Part 3",
-   "title": "Nature documentaries raise environmental awareness",
-   "src": "Multilevelexamm (Telegram), Samarqand",
-   "qs": [
-    "Nature documentaries are an effective way to raise awareness of environmental problems. Discuss the arguments for and against."
-   ],
-   "seen": [
-    "13 Oct 2026",
-    "17 Nov 2026 (Samarqand)"
-   ],
-   "note": "Repeated after a month. Mention a real example of a documentary you have watched.",
-   "for": [
-    "Powerful images make problems real",
-    "Reach millions of viewers worldwide",
-    "Inspire young people to act"
-   ],
-   "against": [
-    "Viewers forget quickly and do not change habits",
-    "Some films focus on beauty, not problems",
-    "People who watch them already care"
-   ],
-   "model": [
-    "Nature documentaries have become extremely popular, and many people believe they help protect the planet.",
-    "First, these films show problems that most of us never see with our own eyes, such as melting ice or plastic in the ocean, and strong images can change people's attitudes.",
-    "Second, documentaries on television and streaming platforms reach millions of viewers, including children, who may later choose careers in science or conservation.",
-    "On the other hand, many viewers feel sad for an hour and then forget, without changing their daily habits like using less plastic.",
-    "Also, the people who choose to watch these films are often those who already care about nature, so the message may not reach the people who need it most.",
-    "In my view, documentaries are a useful starting point, but they work best when combined with education in schools and practical action by governments."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p3_phones",
-   "skill": "speaking",
-   "part": "Part 3",
-   "title": "Smartphones should be banned in classrooms",
-   "src": "Multilevelexamm (Telegram), Namangan",
-   "qs": [
-    "Smartphones should be banned in classrooms. Discuss the arguments for and against."
-   ],
-   "seen": [
-    "24 Feb 2025",
-    "25 Feb 2025",
-    "Sep–Oct 2026",
-    "17 Nov 2026 (Namangan)"
-   ],
-   "note": "One of the most repeated Part 3 topics, reported this week in Namangan. Students at our centre should know this one well.",
-   "for": [
-    "Fewer distractions and better focus",
-    "Less cheating in tests",
-    "More face-to-face interaction"
-   ],
-   "against": [
-    "Useful for dictionaries and research",
-    "Needed to contact parents in emergencies",
-    "Students must learn to use technology responsibly"
-   ],
-   "model": [
-    "Whether smartphones should be banned from classrooms is a hot topic for schools around the world.",
-    "Supporters of a ban argue that phones are a huge distraction. Notifications and social media make it very hard for students to concentrate on the lesson.",
-    "They also point out that phones make cheating easier and reduce real conversation between classmates during breaks.",
-    "However, smartphones can be excellent learning tools. Students can use online dictionaries, educational apps and search for information quickly.",
-    "In addition, many parents want their children to be reachable in an emergency, and a total ban does not teach young people to manage technology responsibly.",
-    "Personally, I support a middle way: phones should be switched off and kept in bags during lessons, but teachers can allow them for specific learning tasks."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-s04",
-   "skill": "speaking",
-   "part": "Part 3",
-   "title": "A university degree is no longer ... (reported incomplete)",
-   "qs": [
-    "A university degree is no longer ... (the candidate did not remember the end; most likely 'necessary for success'). Discuss the arguments for and against."
-   ],
-   "seen": [
-    "17 Nov 2026 (2 reports)"
-   ],
-   "note": "Reported in two posts but the statement was cut off. Prepare the 'degree vs skills and experience' arguments; they also fit the 7 Nov Writing Task 2.",
-   "for": [
-    "Many successful people have no degree",
-    "Employers value practical skills",
-    "Online courses teach skills cheaply"
-   ],
-   "against": [
-    "Doctors, lawyers and engineers must have degrees",
-    "Graduates usually earn more",
-    "University builds critical thinking and networks"
-   ],
-   "model": [
-    "Some people now claim that a university degree is no longer necessary for success, especially with so many online learning options.",
-    "Those who agree point to famous entrepreneurs and IT specialists who built careers without a degree, which shows that talent and hard work matter most.",
-    "They also argue that many employers now care more about practical skills and certificates, which can be gained quickly and cheaply online.",
-    "On the other hand, many professions, such as medicine, law and engineering, are impossible without a formal degree, for obvious safety reasons.",
-    "Furthermore, statistics in most countries show that graduates still earn more on average, and university develops critical thinking and useful contacts.",
-    "In my opinion, a degree is still very valuable, but it is no longer the only path; the best results come from combining a degree with practical experience."
-   ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p12_walkdrive",
-   "skill": "speaking",
-   "part": "Part 1.2",
-   "title": "Driving a car vs waiting at a bus stop (pictures)",
-   "qs": [
-    "Picture 1: a woman driving a car. Picture 2: a man and a woman talking at a bus stop.",
-    "What are the advantages of each way of travelling?",
-    "Why do some people prefer public transport?"
-   ],
-   "seen": [
-    "Nov 2026 (pack)",
-    "17 Nov 2026"
-   ],
-   "note": "Compare the two pictures first (similarity, then difference), then answer each question with a reason and an example.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p12_market",
-   "skill": "speaking",
-   "part": "Part 1.2",
-   "title": "Market / bazaar vs supermarket (pictures)",
-   "src": "Multilevelexamm (Telegram), Samarqand",
-   "qs": [
-    "What are the advantages of shopping at a market or bazaar?",
-    "Why do some people choose supermarkets instead?"
-   ],
-   "seen": [
-    "24 Feb 2025",
-    "25 Feb 2025",
-    "Sep–Oct 2026",
-    "22 Oct 2026",
-    "Nov 2026 (pack, 4 sets)",
-    "17 Nov 2026 (Samarqand)"
-   ],
-   "note": "Very frequent. Key words: fresh produce, bargain, fixed prices, convenience, under one roof.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-s05",
-   "skill": "speaking",
-   "part": "Part 1.2",
-   "title": "Watching TV vs playing video games (pictures)",
-   "src": "Multilevelexamm (Telegram), Nukus",
-   "qs": [
-    "Compare the pictures: people watching TV and people playing video games.",
-    "Which activity is better for young people, and why?",
-    "Can video games have any benefits?"
-   ],
-   "seen": [
-    "17 Nov 2026 (Nukus)"
-   ],
-   "note": "New this week. Only the topic was reported, so practise comparing the two activities: passive vs interactive, alone vs together, benefits and risks.",
+   "note": "Answer keys are not published here. Prepare vocabulary about exams, admissions and fairness; skim for the writer's opinion in each paragraph.",
    "words": [
-    "passive | sust, faol bo'lmagan | Watching TV is quite a passive activity.",
-    "interactive | interaktiv | Video games are more interactive.",
-    "screen time | ekran oldida o'tkazilgan vaqt | Parents should limit screen time.",
-    "addictive | o'ziga qaram qiluvchi | Some games are very addictive.",
-    "reflexes | reflekslar | Gaming may improve your reflexes."
+    "admission | qabul | University admission depends on test scores.",
+    "applicant | abituriyent, ariza beruvchi | Each applicant must take two tests.",
+    "assessment | baholash | Continuous assessment reduces exam stress.",
+    "aptitude | qobiliyat | The test measures aptitude, not memory.",
+    "quota | kvota | Some universities have quotas for rural students.",
+    "rote learning | yod olish | Rote learning is common before entrance exams."
    ],
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
+   "date": "13 Dec 2026",
+   "src": "MultiLevelRecord (Telegram)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord",
+   "added": "2026-12-14"
   },
   {
-   "id": "ml20261102-s07",
-   "skill": "speaking",
-   "part": "Part 1.2",
-   "title": "Eating at home with family vs at a restaurant with friends (pictures)",
-   "src": "Multilevelexamm (Telegram), Samarqand",
+   "id": "ml20261214-r03",
+   "exam": "multilevel",
+   "skill": "reading",
+   "type": "mlq",
+   "part": "Part 1",
+   "title": "Short gap-fill texts: a market visit and a bike ride",
    "qs": [
-    "Compare eating at home with family and eating at a restaurant with friends.",
-    "What are the advantages of each?"
+    "Topic: short everyday texts with word gaps (1st shift: a visit to a market; 2nd shift: a bike ride in the countryside)."
    ],
    "seen": [
-    "12 Oct 2026",
-    "17 Nov 2026 (Samarqand)"
+    "13 Dec 2026 (1st shift)",
+    "13 Dec 2026 (2nd shift)"
    ],
-   "note": "Repeated. Talk about cost, healthiness, atmosphere and conversation.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
+   "note": "Answer keys are not published here. In Part 1, check grammar around each gap: article, singular/plural and part of speech.",
+   "words": [
+    "stall | rasta | She bought apples from a small stall.",
+    "fresh | yangi, toza | The bread is fresh every morning.",
+    "local | mahalliy | We buy local honey at the weekend market.",
+    "countryside | qishloq joy, tabiat | We cycled through the countryside.",
+    "path | soʻqmoq, yoʻlak | The path goes along the river."
+   ],
+   "date": "13 Dec 2026",
+   "src": "MultiLevelRecord (Telegram)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord",
+   "added": "2026-12-14"
   },
   {
-   "id": "mls_p12_planetrain",
-   "skill": "speaking",
-   "part": "Part 1.2",
-   "title": "Travelling by plane vs train (pictures)",
-   "src": "Multilevelexamm (Telegram), Namangan",
+   "id": "ml20261214-l01",
+   "exam": "multilevel",
+   "skill": "listening",
+   "type": "mlq",
+   "part": "Part 2",
+   "title": "Photography course (form / note completion)",
    "qs": [
-    "What are the advantages of travelling by train?",
-    "Why do many people prefer to fly?"
+    "Topic: information about a photography course. Task: complete the notes with words or numbers you hear."
    ],
    "seen": [
-    "24 Feb 2025",
-    "25 Feb 2025",
-    "Sep–Oct 2026",
-    "12 Oct 2026",
-    "Nov 2026 (pack)",
-    "17 Nov 2026 (Namangan)"
+    "13 Dec 2026 (1st shift)"
    ],
-   "note": "One of the most repeated picture sets. Mention the Afrosiyob high-speed train as a local example.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
+   "note": "Answer keys are not published here. In Part 2 listen for spelling of names, numbers, days and prices; write exactly what you hear.",
+   "words": [
+    "enrol | roʻyxatdan oʻtmoq | You can enrol online or at reception.",
+    "beginner | boshlovchi | This course is for complete beginners.",
+    "tripod | shtativ | Bring a tripod for night photos.",
+    "fee | toʻlov | The course fee includes all materials.",
+    "workshop | amaliy mashgʻulot | There is a free workshop on Saturday."
+   ],
+   "date": "13 Dec 2026",
+   "src": "MultiLevelRecord (Telegram)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord",
+   "added": "2026-12-14"
   },
   {
-   "id": "mls_p12_food",
-   "skill": "speaking",
-   "part": "Part 1.2",
-   "title": "Healthy vs unhealthy eating (pictures)",
-   "qs": [
-    "What are the benefits of avoiding fast food?",
-    "Why do people choose unhealthy food?"
-   ],
-   "seen": [
-    "Oct 2026 (undated report)",
-    "Nov 2026 (pack, 2 sets)",
-    "9–16 Nov 2026 (2 reports)",
-    "17 Nov 2026"
-   ],
-   "note": "Reported again this week. Key words: processed, nutritious, convenient, cheap, balanced diet.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p11_room",
-   "skill": "speaking",
-   "part": "Part 1.1",
-   "title": "Describe your house / home",
-   "qs": [
-    "Describe your house.",
-    "Do you live in a house or a flat?"
-   ],
-   "seen": [
-    "3 Jan 2025",
-    "24 Feb 2025",
-    "25 Feb 2025",
-    "Sep–Oct 2026",
-    "12 Oct 2026",
-    "13 Oct 2026",
-    "22 Oct 2026",
-    "9–16 Nov 2026",
-    "17 Nov 2026 (3 reports)"
-   ],
-   "note": "The most repeated Part 1.1 question. Prepare a 30-second answer with size, rooms and your favourite place.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p11_teacher",
-   "skill": "speaking",
-   "part": "Part 1.1",
-   "title": "Tell me about your first teacher",
-   "qs": [
-    "Tell me about your first teacher."
-   ],
-   "seen": [
-    "3 Jan 2025",
-    "24 Feb 2025",
-    "9–16 Nov 2026 (3 reports)",
-    "17 Nov 2026 (2 reports)"
-   ],
-   "note": "Very common in November. Describe the person, one memory and why you remember them.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261116-s03",
-   "skill": "speaking",
-   "part": "Part 1.1",
-   "title": "Evening plans, typical day, pets, house or flat",
-   "qs": [
-    "What are your plans for this evening?",
-    "Describe your typical day.",
-    "Do you have any pets?",
-    "Do you live in a house or a flat?"
-   ],
-   "seen": [
-    "9–16 Nov 2026",
-    "17 Nov 2026 (2 reports)"
-   ],
-   "note": "Repeated. Keep Part 1.1 answers to 2–3 sentences with one reason or example.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "mls_p11_home",
-   "skill": "speaking",
-   "part": "Part 1.1",
-   "title": "Hometown",
-   "qs": [
-    "Tell me about your hometown."
-   ],
-   "seen": [
-    "3 Jan 2025",
-    "24 Feb 2025",
-    "Aug 2026",
-    "Sep–Oct 2026",
-    "17 Nov 2026 (Nukus)"
-   ],
-   "note": "Mention location, size and one thing your town is famous for.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-s06",
-   "skill": "speaking",
-   "part": "Part 1.1",
-   "title": "Weather, transport, sport, weekends, friends, bedtime, drinks",
-   "qs": [
-    "What is your favourite weather?",
-    "Do you often use public transport?",
-    "What is your favourite sport?",
-    "What do you usually do at weekends?",
-    "What are your hobbies?",
-    "What do you usually do with your friends?",
-    "What do you do before going to bed?",
-    "What is your favourite drink?"
-   ],
-   "seen": [
-    "17 Nov 2026"
-   ],
-   "note": "New Part 1.1 questions from Samarqand, Nukus and Namangan reports. Answer directly, then add one reason.",
-   "exam": "multilevel",
-   "type": "mlq",
-   "src": "Multilevelexamm (Telegram)",
-   "srcUrl": "https://t.me/s/Multilevelexamm",
-   "date": "17 Nov 2026",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-n01",
+   "id": "ml20261214-n01",
    "exam": "multilevel",
    "skill": "dates",
    "type": "date",
-   "title": "December Multilevel: pay the fee by 28 Nov",
-   "when": "2026-11-28",
-   "note": "Registration on my.gov.uz runs 13–27 Nov. The 594,000 so'm fee must be paid by 28 Nov or the application is cancelled.",
-   "url": "https://infoedu.uz/dekabr-chet-tili-imtihoni-royxatdan-otish-2026",
-   "date": "13 Nov 2026",
-   "src": "infoedu.uz",
-   "added": "2026-11-23"
+   "title": "December session: Speaking days 14–30 December (weekdays only)",
+   "when": "2026-12-14",
+   "note": "The written part was 12–14 Dec. Speaking runs 14–30 Dec, not at weekends — check your time on your permit (ruxsatnoma) and bring your passport or ID card.",
+   "url": "https://t.me/s/multilevelB2C1",
+   "date": "14 Dec 2026",
+   "src": "MULTILEVEL B2/C1 (Telegram, official notice forwarded)",
+   "added": "2026-12-14"
   },
   {
-   "id": "ml20261123-n02",
-   "exam": "multilevel",
-   "skill": "dates",
-   "type": "date",
-   "title": "December Multilevel exam: 12–14 Dec",
-   "when": "2026-12-12",
-   "note": "Written exam 12–14 Dec. Speaking is on separate days shown on the admission ticket. Arrive early: entry closes 30 minutes before the start.",
-   "url": "https://talimxabarlari.uz/83119/",
-   "date": "13 Nov 2026",
-   "src": "Ta'lim xabarlari",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-m01",
+   "id": "ml20261214-m01",
    "exam": "multilevel",
    "skill": "digest",
    "type": "read",
-   "title": "Alberta bill would give province power to bulldoze bike lanes",
-   "url": "https://ctvnews.ca/edmonton/article/alberta-bill-would-give-province-power-to-bulldoze-bike-lanes-ban-new-ones-on-municipal-roads",
-   "level": "B2",
-   "note": "Matches Part 3 'cars vs bicycles'. Find 2 arguments for and 2 against bike lanes.",
-   "words": [
-    "bike lane | velosiped yo'lagi | The city built a new bike lane.",
-    "legislation | qonunchilik | New legislation was introduced.",
-    "municipality | shahar hokimligi | The municipality controls local roads.",
-    "cyclist | velosipedchi | Cyclists need safe roads.",
-    "priority | ustuvorlik | Safety should be the top priority."
-   ],
-   "date": "19 Nov 2026",
-   "src": "CTV News",
-   "added": "2026-11-23"
-  },
-  {
-   "id": "ml20261123-m02",
-   "exam": "multilevel",
-   "skill": "digest",
-   "type": "read",
-   "title": "China's crowded bike lanes reveal what e-bike crackdowns may be missing",
-   "url": "https://thecooldown.com/green-tech/china-crowded-bike-lanes-e-bike-crackdowns",
+   "title": "Read about megadrought — link to the Vertical farming reading (Part 5)",
+   "url": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
    "level": "B1",
-   "note": "Matches Part 3 'cars vs bicycles' and Part 1.2 transport pictures. Write 3 ideas the writer suggests.",
+   "note": "Read it and write 3 sentences: how could indoor farming help a region with little water?",
    "words": [
-    "e-bike | elektr velosiped | E-bikes are popular with commuters.",
-    "commuter | ishga qatnovchi | Commuters fill the roads at 8 a.m.",
-    "crackdown | qattiq choralar | Police started a crackdown on speeding.",
-    "crowded | gavjum | The bus was very crowded."
+    "drought | qurgʻoqchilik | Drought makes farming very difficult.",
+    "reservoir | suv ombori | The reservoir is almost empty.",
+    "conservation | tejash | Water conservation is everyone's job.",
+    "allotment | ajratilgan ulush | Each farm has a water allotment."
    ],
-   "date": "18 Nov 2026",
-   "src": "The Cool Down",
-   "added": "2026-11-23"
+   "date": "10 Dec 2026",
+   "src": "Science News Explores",
+   "added": "2026-12-14"
   },
   {
-   "id": "ml20261123-m03",
+   "id": "ml20261214-m02",
    "exam": "multilevel",
    "skill": "digest",
    "type": "read",
-   "title": "Ultraprocessed foods alter brain responses in younger adults",
-   "url": "https://news-medical.net/news/20261119/Ultraprocessed-foods-alter-brain-responses-in-younger-adults.aspx",
-   "level": "B2",
-   "note": "Matches Part 1.2 'healthy vs unhealthy eating'. Find who took part and what changed.",
+   "title": "Screens, study and the brain — link to the online-lessons letter (Writing Task 1)",
+   "url": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+   "level": "B1",
+   "note": "Read it and note 2 arguments you could use in a letter about online vs classroom lessons.",
    "words": [
-    "ultraprocessed | o'ta qayta ishlangan | Chips are ultraprocessed food.",
-    "diet | ovqatlanish tartibi | A healthy diet includes vegetables.",
-    "reward | mukofot, rag'bat | Sugar activates the brain's reward system.",
-    "trial | sinov | The trial lasted two weeks.",
-    "independence | mustaqillik | Students gain independence at university."
+    "evidence | dalil | There is little evidence for that claim.",
+    "moderation | meʼyor | Use social media in moderation.",
+    "practical | amaliy | She gave me some practical advice.",
+    "harmful | zararli | Late-night screens can be harmful to sleep."
    ],
-   "date": "19 Nov 2026",
-   "src": "News-Medical",
-   "added": "2026-11-23"
+   "date": "10 Dec 2026",
+   "src": "Science News Explores",
+   "added": "2026-12-14"
   },
   {
-   "id": "ml20261123-m04",
+   "id": "ml20261214-m03",
    "exam": "multilevel",
    "skill": "digest",
    "type": "read",
-   "title": "An 'Eruption of Baby Sea Turtles' Makes History on the California Coast",
-   "url": "https://www.nationalgeographic.com/environment/article/california-olive-ridley-sea-turtle-baby-hatchlings-el-nino",
-   "level": "C1",
-   "note": "Matches Part 3 'nature documentaries'. Retell the story in 1 minute as if presenting a documentary.",
+   "title": "Studying abroad — link to university entrance exams (Reading Part 4)",
+   "url": "https://breakingnewsenglish.com/2612/261207-african-youth-survey.html",
+   "level": "B1",
+   "note": "Read the B1 version and list reasons students choose a university in another country.",
    "words": [
-    "hatchling | tuxumdan yangi chiqqan jo'ja | The hatchlings ran to the sea.",
-    "nesting | uya qurish | This beach is a nesting site.",
-    "relocation | ko'chirish | Relocation of the eggs saved them.",
-    "incubation | inkubatsiya | Incubation takes about 50 days.",
-    "instinct | instinkt | Turtles find the sea by instinct."
+    "tuition | oʻqish toʻlovi | Tuition is cheaper in some countries.",
+    "scholarship | grant | He applied for a government scholarship.",
+    "migration | migratsiya | Migration for study is increasing.",
+    "permanent | doimiy | She is looking for a permanent job abroad."
    ],
-   "date": "20 Nov 2026",
-   "src": "National Geographic",
-   "added": "2026-11-23"
+   "date": "7 Dec 2026",
+   "src": "Breaking News English",
+   "added": "2026-12-14"
   },
   {
-   "id": "mld20261123",
+   "id": "mld20261214",
    "exam": "multilevel",
    "skill": "digest",
    "type": "issue",
-   "title": "Digest #5 · 23 Nov 2026",
-   "date": "23 Nov 2026",
+   "title": "Digest #8 · 14 December 2026",
    "summary": [
-    "No format changes. December exam 12–14 Dec; registration closes 27 Nov and the 594,000 so'm fee must be paid by 28 Nov. November results not announced yet (watch my.gov.uz).",
-    "Reports this week: 6 Speaking posts from the November speaking stage (17 Nov: Samarqand, Nukus, Namangan).",
-    "New Speaking: Part 2 'a time you felt stronger'; Part 3 four-day working week, cars vs bicycles, 'a university degree is no longer...'; Part 1.2 TV vs video games; new Part 1.1 questions (weather, bedtime, favourite drink).",
-    "Repeated Speaking: first teacher and house (5 times this week), a day of failure (2), shared secret, happy moment, decision, smartphones in classrooms, nature documentaries, market vs supermarket, plane vs train, healthy vs fast food, eating at home vs restaurant.",
-    "Writing: no new reports after the 7–8 Nov tasks (already in Digest #4).",
-    "Reading and Listening: no new topic reports this week (only answer keys for 7–8 Nov were posted).",
-    "4 new reading materials on bike lanes, e-bikes, ultra-processed food and sea turtles."
+    "No format change. The December written exam was held 12–14 Dec; Speaking runs 14–30 Dec on weekdays. 2027 exam dates are still not announced.",
+    "Reports this week come from the 13 Dec 1st and 2nd shifts (MultiLevelRecord channel).",
+    "Writing — 4 new tasks: Task 2 home-made food vs restaurants (1st shift) and part-time work while studying (2nd shift); Task 1 laundry-machine notice (1st shift) and lessons moved online at 7:30 a.m. (2nd shift).",
+    "Reading — 3 new topics: Part 1 short gap-fills (a market, a bike ride), Part 4 university entrance examinations, Part 5 vertical farming.",
+    "Listening — 1 new topic: Part 2 photography course. Other listening posts were answer keys only, so they are not included.",
+    "Speaking — no reports yet because the Speaking days have only just started. Expect new Speaking questions next week.",
+    "Repeats: no exact repeats. Related topics: eating at home vs restaurant (Speaking Part 1.2, reported 2×) is now a Writing Task 2; online vs classroom learning (Part 1.2, 4×) links to the 7:30 a.m. online-lessons letter.",
+    "Study tip: write the two Task 2 essays this week in 40 minutes each, then compare with the IKJON models."
    ],
-   "note": "Before 12 Dec, record yourself answering the 5 most repeated Part 2 topics (failure, secret, happy moment, decision, success) in 2 minutes each and listen back for missing linkers.",
-   "added": "2026-11-23"
+   "note": "If you have Speaking this fortnight, practise one Part 3 argument a day out loud: 2 points for, 2 against, then your opinion.",
+   "date": "14 Dec 2026",
+   "added": "2026-12-14"
+  }
+ ],
+ "dg": [
+  {
+   "id": "dgw20261214-a1r1",
+   "level": "A1",
+   "kind": "r",
+   "t": "A Snowy Day in Kosonsoy",
+   "uz": "Kosonsoyda qorli kun",
+   "week": "2026-12-14",
+   "text": "Today is Saturday. It is very cold in Kosonsoy. There is snow on the streets and on the trees. My little brother and I put on our warm coats, hats and gloves. We go outside and make a big snowman in our garden. His nose is a carrot. Then our mother calls us. We go inside and drink hot green tea with bread and honey. In the evening, we watch a film with our family. I love snowy days!",
+   "q": [
+    {
+     "q": "What do the children make?",
+     "o": [
+      "a snowman",
+      "a cake",
+      "a car"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the snowman's nose?",
+     "o": [
+      "an apple",
+      "a carrot",
+      "a stone"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What do they drink?",
+     "o": [
+      "coffee",
+      "milk",
+      "hot green tea"
+     ],
+     "a": 2
+    }
+   ],
+   "w": [
+    "snow|qor",
+    "gloves|qoʻlqop",
+    "warm|issiq",
+    "garden|bogʻ"
+   ]
+  },
+  {
+   "id": "dgw20261214-a1r2",
+   "level": "A1",
+   "kind": "r",
+   "t": "My Cousin Works at the Bazaar",
+   "uz": "Amakivachcham bozorda ishlaydi",
+   "week": "2026-12-14",
+   "text": "My cousin Dilnoza is twenty years old. She works at the bazaar in Namangan. She sells fruit and vegetables. Every day she gets up at five o'clock. She opens her stall at six. In summer she sells grapes, melons and apricots. In winter she sells apples, carrots and potatoes. Her customers are friendly. Dilnoza is busy, but she is happy. On Sundays she does not work. She visits our family and we eat plov together.",
+   "q": [
+    {
+     "q": "How old is Dilnoza?",
+     "o": [
+      "fifteen",
+      "twenty",
+      "thirty"
+     ],
+     "a": 1
+    },
+    {
+     "q": "When does she open her stall?",
+     "o": [
+      "at five",
+      "at seven",
+      "at six"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does she do on Sundays?",
+     "o": [
+      "She visits the family.",
+      "She works at the bazaar.",
+      "She goes to school."
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "stall|rasta",
+    "customer|xaridor",
+    "busy|band",
+    "sell|sotmoq"
+   ]
+  },
+  {
+   "id": "dgw20261214-a1l1",
+   "level": "A1",
+   "kind": "l",
+   "t": "Buying a Train Ticket",
+   "uz": "Poyezd chiptasini sotib olish",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Good morning. One ticket to Samarkand, please."
+    ],
+    [
+     "B",
+     "Good morning. For today?"
+    ],
+    [
+     "A",
+     "Yes, for today. What time is the next train?"
+    ],
+    [
+     "B",
+     "The next train is at ten thirty."
+    ],
+    [
+     "A",
+     "Great. How much is it?"
+    ],
+    [
+     "B",
+     "It is two hundred thousand som."
+    ],
+    [
+     "A",
+     "OK. Here you are."
+    ],
+    [
+     "B",
+     "Thank you. Your seat is number twelve, in car three."
+    ],
+    [
+     "A",
+     "Is the train fast?"
+    ],
+    [
+     "B",
+     "Yes, it is very fast. It takes two hours."
+    ],
+    [
+     "A",
+     "Thank you very much!"
+    ],
+    [
+     "B",
+     "You're welcome. Have a nice trip!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Where is A going?",
+     "o": [
+      "Bukhara",
+      "Samarkand",
+      "Khiva"
+     ],
+     "a": 1
+    },
+    {
+     "q": "When is the next train?",
+     "o": [
+      "at ten thirty",
+      "at nine",
+      "at twelve"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long is the trip?",
+     "o": [
+      "one hour",
+      "three hours",
+      "two hours"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-a1l2",
+   "level": "A1",
+   "kind": "l",
+   "t": "A Birthday Party",
+   "uz": "Tugʻilgan kun ziyofati",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Hi, Aziz! It's my birthday on Friday."
+    ],
+    [
+     "B",
+     "Happy birthday, Laylo! How old are you?"
+    ],
+    [
+     "A",
+     "I am eleven. Can you come to my party?"
+    ],
+    [
+     "B",
+     "Yes, I can. What time is it?"
+    ],
+    [
+     "A",
+     "It is at four o'clock, at my house."
+    ],
+    [
+     "B",
+     "Where is your house?"
+    ],
+    [
+     "A",
+     "It is next to the school, near the big park."
+    ],
+    [
+     "B",
+     "OK. What can I bring?"
+    ],
+    [
+     "A",
+     "Bring your football! We can play in the park after the cake."
+    ],
+    [
+     "B",
+     "Great idea. See you on Friday!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "When is Laylo's birthday?",
+     "o": [
+      "on Friday",
+      "on Monday",
+      "on Sunday"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How old is Laylo?",
+     "o": [
+      "ten",
+      "twelve",
+      "eleven"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does Aziz bring?",
+     "o": [
+      "a cake",
+      "a football",
+      "a book"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-a1s1",
+   "level": "A1",
+   "kind": "s",
+   "t": "My Winter Clothes",
+   "uz": "Qishki kiyimlarim",
+   "week": "2026-12-14",
+   "q": "Talk about your winter clothes. What do you wear when it is cold? What colour are your clothes?",
+   "f": [
+    "In winter I wear ...",
+    "My coat is ...",
+    "When it snows, I ...",
+    "My favourite winter clothes are ..."
+   ],
+   "m": "In winter I wear a long black coat and a warm hat. My hat is red. My grandmother made it for me. I also wear gloves and big boots. When it snows, I wear two pairs of socks. My favourite winter clothes are my boots because they are very warm."
+  },
+  {
+   "id": "dgw20261214-a1s2",
+   "level": "A1",
+   "kind": "s",
+   "t": "My Best Friend",
+   "uz": "Eng yaqin doʻstim",
+   "week": "2026-12-14",
+   "q": "Talk about your best friend. What is his or her name? What do you do together?",
+   "f": [
+    "My best friend is ...",
+    "He/She is ... years old.",
+    "We like to ...",
+    "I like him/her because ..."
+   ],
+   "m": "My best friend is Bekzod. He is twelve years old and he lives on my street. He is tall and funny. We go to the same school. After school we play football or do our homework together. I like him because he is kind and he always helps me."
+  },
+  {
+   "id": "dgw20261214-a2r1",
+   "level": "A2",
+   "kind": "r",
+   "t": "A Weekend in Chimgan",
+   "uz": "Chimyonda dam olish kunlari",
+   "week": "2026-12-14",
+   "text": "Last weekend, my family and I went to Chimgan. It is in the mountains, about two hours from Tashkent by car. We left home early on Saturday morning. When we arrived, everything was white with snow. My father rented skis for me and my sister. It was my first time, so I fell down many times! A young teacher helped us, and after an hour I could ski slowly down a small hill. My mother did not ski. She sat in a café and took photos of us. In the evening we stayed in a small hotel and ate hot shurpa. On Sunday we took the cable car to the top of the mountain. The view was beautiful. I want to go back next winter.",
+   "q": [
+    {
+     "q": "How did they travel to Chimgan?",
+     "o": [
+      "by car",
+      "by train",
+      "by plane"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Who helped the children to ski?",
+     "o": [
+      "their father",
+      "a young teacher",
+      "their mother"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did they do on Sunday?",
+     "o": [
+      "They skied at night.",
+      "They visited Tashkent.",
+      "They took the cable car."
+     ],
+     "a": 2
+    }
+   ],
+   "w": [
+    "rent|ijaraga olmoq",
+    "view|manzara",
+    "cable car|osma yoʻl",
+    "fall down|yiqilmoq"
+   ]
+  },
+  {
+   "id": "dgw20261214-a2r2",
+   "level": "A2",
+   "kind": "r",
+   "t": "Getting Ready for New Year",
+   "uz": "Yangi yilga tayyorgarlik",
+   "week": "2026-12-14",
+   "text": "In Uzbekistan, many families celebrate New Year at home. In our house, preparations start a week before the holiday. First, we clean every room. Then my father buys a small New Year tree, and my sister and I decorate it with lights and coloured balls. On the 31st of December, my mother and grandmother cook all day. They make plov, salads and a big honey cake. In the evening our relatives come. We eat, talk and watch the New Year concert on TV. At midnight everybody says 'Happy New Year!' and we give small presents to each other. The next morning we visit our neighbours. New Year is my favourite holiday because the whole family is together.",
+   "q": [
+    {
+     "q": "When do the preparations start?",
+     "o": [
+      "a month before",
+      "a week before",
+      "on the same day"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Who cooks on 31 December?",
+     "o": [
+      "the father",
+      "the children",
+      "the mother and grandmother"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What do they do the next morning?",
+     "o": [
+      "They visit their neighbours.",
+      "They go to school.",
+      "They clean the house."
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "decorate|bezamoq",
+    "relatives|qarindoshlar",
+    "midnight|yarim tun",
+    "preparation|tayyorgarlik"
+   ]
+  },
+  {
+   "id": "dgw20261214-a2l1",
+   "level": "A2",
+   "kind": "l",
+   "t": "At the Doctor's",
+   "uz": "Shifokor qabulida",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Good afternoon. Please sit down. What's the problem?"
+    ],
+    [
+     "B",
+     "Hello, doctor. I have a sore throat and a headache."
+    ],
+    [
+     "A",
+     "When did it start?"
+    ],
+    [
+     "B",
+     "Two days ago. I was very cold at the football match on Sunday."
+    ],
+    [
+     "A",
+     "Do you have a temperature?"
+    ],
+    [
+     "B",
+     "Yes, last night it was thirty-eight."
+    ],
+    [
+     "A",
+     "Let me look. Open your mouth, please. Your throat is red. It's a cold, not the flu."
+    ],
+    [
+     "B",
+     "Do I need medicine?"
+    ],
+    [
+     "A",
+     "Take this syrup three times a day after meals. Drink a lot of warm water and tea with lemon."
+    ],
+    [
+     "B",
+     "Can I go to school tomorrow?"
+    ],
+    [
+     "A",
+     "No, stay at home for two days and rest. Come back on Friday if you don't feel better."
+    ],
+    [
+     "B",
+     "Thank you, doctor."
+    ]
+   ],
+   "q": [
+    {
+     "q": "When did the problem start?",
+     "o": [
+      "two days ago",
+      "last week",
+      "this morning"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How often should B take the syrup?",
+     "o": [
+      "once a day",
+      "twice a day",
+      "three times a day"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What should B do tomorrow?",
+     "o": [
+      "go to school",
+      "stay at home",
+      "play football"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-a2l2",
+   "level": "A2",
+   "kind": "l",
+   "t": "Planning a Football Match",
+   "uz": "Futbol oʻyinini rejalashtirish",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Hi Sardor! Are you free after school on Thursday?"
+    ],
+    [
+     "B",
+     "I think so. Why?"
+    ],
+    [
+     "A",
+     "Our class wants to play football against class 9B."
+    ],
+    [
+     "B",
+     "Great! Where can we play?"
+    ],
+    [
+     "A",
+     "The school field is closed because of the snow. But the sports centre near the bazaar has an indoor pitch."
+    ],
+    [
+     "B",
+     "Is it expensive?"
+    ],
+    [
+     "A",
+     "It's one hundred thousand som for one hour. If ten of us play, it's only ten thousand each."
+    ],
+    [
+     "B",
+     "That's fine. What time?"
+    ],
+    [
+     "A",
+     "At five o'clock. Can you bring the ball? Mine is old."
+    ],
+    [
+     "B",
+     "Sure. And I'll ask Jasur to be the goalkeeper. He's really good."
+    ],
+    [
+     "A",
+     "Perfect. Let's meet at the school gate at half past four."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Why can't they play on the school field?",
+     "o": [
+      "It is too small.",
+      "It is closed because of the snow.",
+      "It is too expensive."
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much does each player pay?",
+     "o": [
+      "ten thousand som",
+      "one hundred thousand som",
+      "five thousand som"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Where will they meet?",
+     "o": [
+      "at the sports centre",
+      "at the bazaar",
+      "at the school gate"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-a2s1",
+   "level": "A2",
+   "kind": "s",
+   "t": "New Year in My Family",
+   "uz": "Oilamizda Yangi yil",
+   "week": "2026-12-14",
+   "q": "Describe how your family celebrates New Year. Who comes? What do you eat and do?",
+   "f": [
+    "Every year my family ...",
+    "Before the holiday we ...",
+    "We usually eat ...",
+    "The best part is ..."
+   ],
+   "m": "Every year my family celebrates New Year at my grandparents' house in the village. Before the holiday we help my grandmother clean and cook. We usually eat plov, samsa and fresh salads, and there is always a big cake. My uncles and cousins come too, so the house is very noisy. The best part is midnight, when we go outside and watch the fireworks together."
+  },
+  {
+   "id": "dgw20261214-a2s2",
+   "level": "A2",
+   "kind": "s",
+   "t": "A Place I Like in My Town",
+   "uz": "Shahrimdagi sevimli joyim",
+   "week": "2026-12-14",
+   "q": "Describe a place in your town or city that you like. Where is it and why do you go there?",
+   "f": [
+    "My favourite place is ...",
+    "It is near ...",
+    "I usually go there with ...",
+    "I like it because ..."
+   ],
+   "m": "My favourite place is the central park in Namangan. It is near the theatre, about ten minutes from my house. There are big trees, a lake and many cafés. I usually go there with my friends on Sunday afternoon. We walk, take photos and sometimes ride bicycles. I like it because it is quiet and green, and I can forget about homework for a few hours."
+  },
+  {
+   "id": "dgw20261214-b1r1",
+   "level": "B1",
+   "kind": "r",
+   "t": "The Young Baker of Margilan",
+   "uz": "Margʻilonlik yosh qandolatchi",
+   "week": "2026-12-14",
+   "text": "When Nodira finished college in Margilan, she could not find a job in her subject, accounting. Instead of waiting, she decided to turn her hobby into a business. Since she was a child, she had baked cakes with her grandmother, so she started selling home-made cakes to neighbours and friends. At first she took orders only by phone. Then her younger brother helped her open a Telegram channel, where she posted photos of her cakes every day. Within six months she had more than two thousand followers. Now Nodira rents a small kitchen near the city centre and employs two assistants. Her most popular product is a honey cake with walnuts, which customers order for weddings and birthdays. She says the hardest part is not baking but planning: buying ingredients at the right price, delivering on time and answering messages late at night. Her advice to other young people is simple: 'Start small, be patient and listen to your customers.'",
+   "q": [
+    {
+     "q": "What did Nodira study at college?",
+     "o": [
+      "baking",
+      "accounting",
+      "design",
+      "marketing"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How did she first take orders?",
+     "o": [
+      "through Telegram",
+      "at a market stall",
+      "by phone",
+      "through a website"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does she find most difficult?",
+     "o": [
+      "baking the cakes",
+      "finding customers",
+      "decorating the cakes",
+      "planning and organising"
+     ],
+     "a": 3
+    }
+   ],
+   "w": [
+    "turn a hobby into a business|sevimli mashgʻulotni biznesga aylantirmoq",
+    "order|buyurtma",
+    "employ|ishga olmoq",
+    "ingredients|masalliqlar",
+    "patient|sabrli"
+   ]
+  },
+  {
+   "id": "dgw20261214-b1r2",
+   "level": "B1",
+   "kind": "r",
+   "t": "Learning to Drive in Tashkent",
+   "uz": "Toshkentda haydashni oʻrganish",
+   "week": "2026-12-14",
+   "text": "Last spring, my older brother Javlon decided it was time to get his driving licence. He was twenty-two and tired of waiting for buses on cold mornings. He signed up at a driving school near his university. The course lasted three months. Twice a week he had theory lessons, where he learned road signs and traffic rules, and on Saturdays he practised with an instructor in a small white car. Javlon says the theory was easy, but driving in Tashkent traffic was frightening at first. Drivers changed lanes without warning, and taxis stopped suddenly to pick up passengers. His instructor told him to stay calm, keep a safe distance and always check his mirrors. He failed his first practical test because he forgot to use his indicator at a roundabout. Two weeks later he passed. Now he drives our parents to the village every weekend, and he says he has become much more patient.",
+   "q": [
+    {
+     "q": "Why did Javlon want a driving licence?",
+     "o": [
+      "His university required it.",
+      "He was tired of waiting for buses.",
+      "His parents bought him a car.",
+      "He wanted to be a taxi driver."
+     ],
+     "a": 1
+    },
+    {
+     "q": "When did he practise driving?",
+     "o": [
+      "on Saturdays",
+      "every evening",
+      "twice a week",
+      "on Sundays"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why did he fail his first test?",
+     "o": [
+      "He drove too fast.",
+      "He did not stop at a red light.",
+      "He hit another car.",
+      "He forgot to use his indicator."
+     ],
+     "a": 3
+    }
+   ],
+   "w": [
+    "driving licence|haydovchilik guvohnomasi",
+    "traffic rules|yoʻl harakati qoidalari",
+    "instructor|yoʻriqchi",
+    "pass a test|imtihondan oʻtmoq",
+    "roundabout|aylanma yoʻl"
+   ]
+  },
+  {
+   "id": "dgw20261214-b1l1",
+   "level": "B1",
+   "kind": "l",
+   "t": "Should I Get a Part-Time Job?",
+   "uz": "Yarim kunlik ishga kirsammikan?",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Hey Malika, you look tired. Are you OK?"
+    ],
+    [
+     "B",
+     "I'm fine, just busy. I started working at a café in the evenings."
+    ],
+    [
+     "A",
+     "Really? How many hours?"
+    ],
+    [
+     "B",
+     "About fifteen hours a week, mostly on Tuesdays, Thursdays and Saturdays."
+    ],
+    [
+     "A",
+     "Isn't that hard with university?"
+    ],
+    [
+     "B",
+     "Sometimes. Last week I had two exams, and I could hardly sleep. But I like having my own money. I don't have to ask my parents for everything."
+    ],
+    [
+     "A",
+     "I understand. I'd like a job too, but my father says I should only study until I graduate."
+    ],
+    [
+     "B",
+     "That's fair. Your course is much harder than mine. Medicine takes a lot of time."
+    ],
+    [
+     "A",
+     "True. Maybe I could work in the summer holidays instead."
+    ],
+    [
+     "B",
+     "That's a good idea. And honestly, the café has taught me a lot, like how to talk to customers and how to stay calm when it's busy."
+    ],
+    [
+     "A",
+     "So you'd recommend it?"
+    ],
+    [
+     "B",
+     "Yes, but only if you can organise your time well."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How many hours a week does Malika work?",
+     "o": [
+      "about five",
+      "about ten",
+      "about fifteen",
+      "about twenty-five"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does A study?",
+     "o": [
+      "medicine",
+      "economics",
+      "languages",
+      "law"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is Malika's advice?",
+     "o": [
+      "Never work while studying.",
+      "Work only at weekends.",
+      "Work in a café.",
+      "Work only if you manage your time well."
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-b1l2",
+   "level": "B1",
+   "kind": "l",
+   "t": "Booking a Guesthouse in Khiva",
+   "uz": "Xivada mehmonxona band qilish",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Good morning, Old Town Guesthouse. How can I help?"
+    ],
+    [
+     "B",
+     "Hello. I'd like to book a room for three nights, from the 20th to the 23rd of January."
+    ],
+    [
+     "A",
+     "Certainly. Is that for one person?"
+    ],
+    [
+     "B",
+     "No, for two. My friend and I are students."
+    ],
+    [
+     "A",
+     "We have a twin room on the second floor. It costs forty dollars a night, with breakfast."
+    ],
+    [
+     "B",
+     "Is there a student discount?"
+    ],
+    [
+     "A",
+     "Yes, ten per cent if you show your student cards when you arrive."
+    ],
+    [
+     "B",
+     "Great. Is the guesthouse far from Ichan Kala?"
+    ],
+    [
+     "A",
+     "Not at all. It's a five-minute walk from the West Gate."
+    ],
+    [
+     "B",
+     "Perfect. And can you help us arrange a trip to the desert fortresses?"
+    ],
+    [
+     "A",
+     "Of course. A driver can take you for a full day. It's about sixty dollars for the car."
+    ],
+    [
+     "B",
+     "Wonderful. Please book the room, and we'll decide about the trip when we arrive."
+    ],
+    [
+     "A",
+     "No problem. Can I have your name and phone number, please?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "How many nights do they want to stay?",
+     "o": [
+      "two",
+      "three",
+      "four",
+      "five"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What do they need for the discount?",
+     "o": [
+      "a passport",
+      "a booking code",
+      "their student cards",
+      "cash"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How far is the guesthouse from the West Gate?",
+     "o": [
+      "a five-minute walk",
+      "ten minutes by car",
+      "next door",
+      "a twenty-minute walk"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-b1s1",
+   "level": "B1",
+   "kind": "s",
+   "t": "Home Cooking or Eating Out?",
+   "uz": "Uy taomi yoki restoran?",
+   "week": "2026-12-14",
+   "q": "Do you prefer eating home-made food or eating in cafés and restaurants? Give reasons and examples.",
+   "f": [
+    "Personally, I prefer ...",
+    "One reason is that ...",
+    "On the other hand, ...",
+    "For example, last week ..."
+   ],
+   "m": "Personally, I prefer home-made food, although I enjoy eating out from time to time. One reason is that I know exactly what is in my meal. My mother uses fresh vegetables from the bazaar and not much oil, so her cooking is healthier than most fast food. It is also much cheaper for a big family like mine. On the other hand, restaurants are great for special occasions. For example, last week we celebrated my cousin's graduation in a restaurant, and nobody had to spend the whole day in the kitchen. So I think eating at home is better for everyday life, but restaurants make celebrations easier."
+  },
+  {
+   "id": "dgw20261214-b1s2",
+   "level": "B1",
+   "kind": "s",
+   "t": "Something I Learned Online",
+   "uz": "Internetdan oʻrgangan narsam",
+   "week": "2026-12-14",
+   "q": "Describe something you learned from the internet. How did you learn it, and was it useful?",
+   "f": [
+    "A few months ago I learned how to ...",
+    "I watched ...",
+    "At first it was difficult because ...",
+    "Now I can ..."
+   ],
+   "m": "A few months ago I learned how to edit videos on my phone. I wanted to make short clips about our school football team, so I watched free tutorials on YouTube every evening for about two weeks. At first it was difficult because the app had so many buttons, and I often lost my work. However, I practised step by step and asked a friend for help. Now I can cut clips, add music and write subtitles. It was very useful, because our coach shares my videos with parents, and I even helped my uncle make an advert for his shop."
+  },
+  {
+   "id": "dgw20261214-b2r1",
+   "level": "B2",
+   "kind": "r",
+   "t": "Growing Upwards: The Rise of Vertical Farms",
+   "uz": "Yuqoriga qarab oʻsish: vertikal fermalar",
+   "week": "2026-12-14",
+   "text": "Imagine a farm with no fields, no tractors and no sky. In a vertical farm, crops such as lettuce, herbs and strawberries grow on shelves stacked from floor to ceiling inside a warehouse. Instead of soil, their roots sit in nutrient-rich water, and instead of sunlight, they receive light from energy-efficient LED lamps. Supporters argue that this approach could transform food production in crowded cities. Because the crops are grown indoors, they are protected from droughts, frosts and pests, so farmers rarely need pesticides. Vertical farms can also use up to ninety per cent less water than traditional agriculture, since the water is recycled. And when a farm is located close to supermarkets, vegetables reach shoppers within hours rather than days. However, the technology has serious drawbacks. Lighting and climate control consume large amounts of electricity, which makes many vertical farms expensive to run, and several well-known companies have gone bankrupt. Moreover, staple crops such as wheat and rice are not suitable for indoor growing. For dry regions like Central Asia, experts suggest that vertical farms may become a useful addition to, but not a replacement for, conventional farming.",
+   "q": [
+    {
+     "q": "What replaces soil in vertical farms?",
+     "o": [
+      "sand",
+      "nutrient-rich water",
+      "recycled paper",
+      "plastic beads"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why do vertical farms rarely need pesticides?",
+     "o": [
+      "The crops are genetically modified.",
+      "The lamps kill insects.",
+      "The crops are protected indoors.",
+      "Farmers grow only herbs."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the main financial problem of vertical farms?",
+     "o": [
+      "high electricity costs",
+      "expensive land",
+      "low vegetable prices",
+      "a lack of workers"
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "stack|taxlamoq",
+    "drawback|kamchilik",
+    "staple crop|asosiy ekin",
+    "go bankrupt|bankrot boʻlmoq",
+    "conventional|anʼanaviy"
+   ]
+  },
+  {
+   "id": "dgw20261214-b2r2",
+   "level": "B2",
+   "kind": "r",
+   "t": "Why a Regular Bedtime Matters",
+   "uz": "Nega muntazam uyqu vaqti muhim",
+   "week": "2026-12-14",
+   "text": "For decades, health advice about sleep has focused on one number: most adults are told to aim for seven to nine hours a night. Yet a growing body of research suggests that how regularly we sleep may matter just as much as how long. In several large studies, scientists gave volunteers wrist-worn devices that tracked when they fell asleep and woke up over many nights. People whose sleep times varied a lot, for example going to bed at eleven on weekdays but at two in the morning at weekends, had a higher risk of heart disease and depression, even when their total hours were similar to those of regular sleepers. One explanation involves the body clock, an internal timer that controls hormones, body temperature and appetite. When bedtimes keep shifting, the clock receives mixed signals, a little like permanent jet lag. Researchers have also found links between irregular sleep and eating habits: tired people tend to crave sugary, high-calorie snacks. The good news is that consistency is relatively easy to improve. Experts recommend choosing a fixed wake-up time, keeping phones out of the bedroom and getting daylight early in the morning.",
+   "q": [
+    {
+     "q": "What did the volunteers wear?",
+     "o": [
+      "a heart monitor",
+      "a sleep mask",
+      "a wrist-worn device",
+      "headphones"
+     ],
+     "a": 2
+    },
+    {
+     "q": "According to the text, irregular sleep is a little like ...",
+     "o": [
+      "permanent jet lag",
+      "a short holiday",
+      "a long illness",
+      "a hot day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which piece of advice do experts give?",
+     "o": [
+      "Sleep for ten hours.",
+      "Choose a fixed wake-up time.",
+      "Eat a snack before bed.",
+      "Use your phone to relax."
+     ],
+     "a": 1
+    }
+   ],
+   "w": [
+    "body of research|tadqiqotlar majmui",
+    "track|kuzatib bormoq",
+    "body clock|biologik soat",
+    "crave|juda xohlamoq",
+    "consistency|barqarorlik"
+   ]
+  },
+  {
+   "id": "dgw20261214-b2l1",
+   "level": "B2",
+   "kind": "l",
+   "t": "Moving Lessons Online",
+   "uz": "Darslarni onlaynga koʻchirish",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Did you get the email from the language school?"
+    ],
+    [
+     "B",
+     "Yes, I read it this morning. From next month, all our evening lessons are moving online, and they'll start at half past seven in the morning instead of half past six in the evening."
+    ],
+    [
+     "A",
+     "Half past seven! I leave for work at eight. That's impossible for me."
+    ],
+    [
+     "B",
+     "I know. Apparently, our teacher has a new job and can only teach in the mornings."
+    ],
+    [
+     "A",
+     "I understand that, but they could have asked us first. Half the group works full-time."
+    ],
+    [
+     "B",
+     "To be fair, online lessons do have some advantages. We wouldn't waste forty minutes on the bus, especially in winter."
+    ],
+    [
+     "A",
+     "True, but I learn much better face to face. Online, people switch off their cameras and nobody speaks."
+    ],
+    [
+     "B",
+     "That depends on the teacher. Mine last year used breakout rooms, and it was quite interactive."
+    ],
+    [
+     "A",
+     "Maybe. Still, I'm going to write to the manager. I'll suggest keeping at least one evening group in the classroom, perhaps with a different teacher."
+    ],
+    [
+     "B",
+     "Good idea. You could also ask for a discount if they won't change the time. We paid for evening classes, after all."
+    ],
+    [
+     "A",
+     "Exactly. Will you sign the letter with me?"
+    ],
+    [
+     "B",
+     "Of course. I'll ask the others in our Telegram group too."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What time will the new lessons start?",
+     "o": [
+      "6:30 p.m.",
+      "7:30 a.m.",
+      "8:00 a.m.",
+      "6:30 a.m."
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why is the change happening?",
+     "o": [
+      "The building is closing.",
+      "Students asked for it.",
+      "The teacher can only work in the mornings.",
+      "It saves the school money."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What will A suggest to the manager?",
+     "o": [
+      "keeping one evening group in the classroom",
+      "cancelling the course",
+      "moving lessons to weekends",
+      "finding a new school"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-b2l2",
+   "level": "B2",
+   "kind": "l",
+   "t": "When the River Runs Low",
+   "uz": "Daryo sayozlashganda",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Did you see the report about the Amu Darya? Water levels are the lowest in years."
+    ],
+    [
+     "B",
+     "I did. My uncle farms near Urgench, and he says they had to cut their cotton area this year."
+    ],
+    [
+     "A",
+     "Is it just because of the dry winter?"
+    ],
+    [
+     "B",
+     "Partly. There was less snow in the mountains, so there was less meltwater in spring. But a lot of water is lost before it even reaches the fields."
+    ],
+    [
+     "A",
+     "You mean the old canals?"
+    ],
+    [
+     "B",
+     "Exactly. Many of them have no lining, so water soaks into the ground or evaporates. Some experts say up to half is wasted."
+    ],
+    [
+     "A",
+     "That's shocking. What are farmers doing about it?"
+    ],
+    [
+     "B",
+     "Some are switching to drip irrigation. It's expensive to install, but the government gives subsidies, and it uses far less water."
+    ],
+    [
+     "A",
+     "And what about crops? Cotton and rice need huge amounts of water."
+    ],
+    [
+     "B",
+     "Right. More farmers are growing vegetables, fruit trees or even pistachios, which cope better with dry conditions."
+    ],
+    [
+     "A",
+     "So the solution is technology plus different crops?"
+    ],
+    [
+     "B",
+     "And cooperation. The river crosses several countries, so nobody can solve the problem alone. Sharing data and agreeing on fair quotas matters as much as new pipes."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Why did B's uncle reduce his cotton area?",
+     "o": [
+      "Cotton prices fell.",
+      "There was less water.",
+      "He bought new land.",
+      "Cotton was banned."
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much water may the old canals waste?",
+     "o": [
+      "about a tenth",
+      "about a quarter",
+      "up to half",
+      "almost all of it"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which crop copes better with dry conditions?",
+     "o": [
+      "rice",
+      "cotton",
+      "wheat",
+      "pistachios"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-b2s1",
+   "level": "B2",
+   "kind": "s",
+   "t": "Should Students Work Part-Time?",
+   "uz": "Talabalar yarim kunlik ishlashi kerakmi?",
+   "week": "2026-12-14",
+   "q": "Some people think students should have part-time jobs while studying; others believe they should focus only on their studies. Discuss both views and give your opinion.",
+   "f": [
+    "On the one hand, ...",
+    "Supporters of this idea argue that ...",
+    "However, critics point out that ...",
+    "In my view, the key factor is ..."
+   ],
+   "m": "On the one hand, working part-time can be extremely valuable for students. Supporters of this idea argue that a job teaches responsibility, time management and communication skills that no textbook can provide. It also gives young people some financial independence, which matters in families where money is tight. However, critics point out that work can easily damage academic results. A student who serves customers until midnight will struggle to concentrate in a morning lecture, and demanding courses such as medicine leave almost no free time. In my view, the key factor is the number of hours. A job of around ten hours a week, ideally connected to the student's future career, can be a real advantage. Anything more, especially during exam periods, usually does more harm than good."
+  },
+  {
+   "id": "dgw20261214-b2s2",
+   "level": "B2",
+   "kind": "s",
+   "t": "Screens and Teenagers",
+   "uz": "Ekranlar va oʻsmirlar",
+   "week": "2026-12-14",
+   "q": "Some people believe smartphones and social media are damaging teenagers' minds. To what extent do you agree?",
+   "f": [
+    "I partly agree that ...",
+    "There is evidence that ...",
+    "Having said that, ...",
+    "A sensible approach would be ..."
+   ],
+   "m": "I partly agree that smartphones can harm teenagers, but I think the problem is how they are used rather than the devices themselves. There is evidence that heavy social media use is linked to anxiety, poor sleep and low self-esteem, mainly because young people constantly compare themselves with others. Endless short videos may also crowd out activities like reading, sport and spending time with family. Having said that, phones are also powerful learning tools. Many of my classmates practise English with apps and watch science channels that are genuinely educational. A sensible approach would be to set clear limits, such as no phones at the dinner table or after ten at night, and to teach teenagers to notice how different apps make them feel."
+  },
+  {
+   "id": "dgw20261214-c1r1",
+   "level": "C1",
+   "kind": "r",
+   "t": "Life at the Limits",
+   "uz": "Hayot chegarasida",
+   "week": "2026-12-14",
+   "text": "For most of the twentieth century, biologists assumed that complex life could not survive above roughly 50°C. That assumption has been steadily dismantled. Researchers have now described a single-celled amoeba, found in a hot spring in California, that not only survives but reproduces at 63°C, the highest temperature recorded for any organism whose cells contain a nucleus. When conditions become even more extreme, it enters a dormant state and can endure temperatures of up to 70°C. Such organisms, known as extremophiles, are far more than scientific curiosities. Their proteins remain stable under conditions that would destroy ordinary molecules, and this resilience has already been exploited by industry: an enzyme taken from a heat-loving bacterium underpins the PCR technique used in medical testing worldwide. Extremophiles also inform the search for life beyond Earth. If organisms can thrive in boiling springs, acidic lakes or ice kilometres thick, then environments once dismissed as hopeless, such as the hidden oceans beneath the ice of Jupiter's moon Europa, begin to look more promising. There is a sobering side to the research, too. As the climate warms, scientists want to know which organisms will adapt and which will disappear. Studying creatures that already live at the edge of what is biologically possible may help predict how ecosystems, including the soil microbes on which agriculture depends, will respond to rising temperatures.",
+   "q": [
+    {
+     "q": "What is remarkable about the amoeba?",
+     "o": [
+      "It lives without water.",
+      "It reproduces at 63°C.",
+      "It contains no proteins.",
+      "It was found on Europa."
+     ],
+     "a": 1
+    },
+    {
+     "q": "How has industry used extremophiles?",
+     "o": [
+      "to produce fuel",
+      "to clean up oil spills",
+      "in a medical testing technique",
+      "to make plastics"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Why are extremophiles relevant to climate change?",
+     "o": [
+      "They may help predict how ecosystems respond to heat.",
+      "They absorb carbon dioxide.",
+      "They cause global warming.",
+      "They can replace soil microbes."
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "dismantle|rad etmoq, barbod qilmoq",
+    "dormant|nofaol, uyqudagi",
+    "resilience|chidamlilik",
+    "exploit|foydalanmoq",
+    "sobering|oʻylantiruvchi, jiddiy"
+   ]
+  },
+  {
+   "id": "dgw20261214-c1r2",
+   "level": "C1",
+   "kind": "r",
+   "t": "Fighting Climate Misinformation",
+   "uz": "Iqlim haqidagi yolgʻon maʼlumotlarga qarshi kurash",
+   "week": "2026-12-14",
+   "text": "Scientific consensus on climate change has rarely been stronger, yet public debate often suggests otherwise. One reason, researchers argue, is a steady stream of misleading claims that delay action. Modern climate disinformation seldom denies that the planet is warming; instead, it shifts the argument. Some campaigns accept the science but insist that solutions are unaffordable, unreliable or a threat to jobs. Others take individual studies out of context to exaggerate uncertainty. Methane regulation is a revealing example. Livestock are a major source of this powerful greenhouse gas, and there are legitimate questions about how emissions should be measured and reduced. However, some messaging presents any regulation as an attack on farmers and food security, relying on fear rather than evidence. Because such messages are emotionally charged, simply correcting them after they spread is often ineffective. Increasingly, experts favour 'pre-bunking': warning audiences in advance about common manipulation techniques, such as fake experts or cherry-picked data, so that people recognise them when they appear. Universities are seen as natural partners in this effort. They employ researchers who can explain evidence clearly, they train future journalists and teachers, and they have long-standing links with local communities. Critics caution that institutions must avoid appearing partisan, since trust, once lost, is difficult to rebuild. Nevertheless, a combination of transparent science, media literacy education and early warnings may prove more effective than endless fact-checks.",
+   "q": [
+    {
+     "q": "According to the text, modern climate disinformation usually ...",
+     "o": [
+      "denies that warming exists.",
+      "questions solutions rather than the science.",
+      "comes only from farmers.",
+      "is easy to correct."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is 'pre-bunking'?",
+     "o": [
+      "checking facts after a story spreads",
+      "banning false websites",
+      "warning people about manipulation techniques in advance",
+      "paying journalists to write the truth"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What risk do critics mention?",
+     "o": [
+      "high costs",
+      "students losing interest",
+      "too many fact-checks",
+      "universities appearing partisan"
+     ],
+     "a": 3
+    }
+   ],
+   "w": [
+    "consensus|umumiy kelishuv",
+    "cherry-pick|faqat qulayini tanlab olmoq",
+    "emotionally charged|hissiyotga boy",
+    "partisan|bir tomonlama, partiyaviy",
+    "media literacy|media savodxonlik"
+   ]
+  },
+  {
+   "id": "dgw20261214-c1l1",
+   "level": "C1",
+   "kind": "l",
+   "t": "Reading the Past in New Ways",
+   "uz": "Oʻtmishni yangicha oʻqish",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "You've just come back from the archaeology conference, haven't you? What caught your attention?"
+    ],
+    [
+     "B",
+     "Honestly, how much the field has been reshaped by laboratory methods. A decade ago, we dated a site mainly by its layers and the style of its pottery. Now ancient DNA and improved radiocarbon techniques are rewriting timelines."
+    ],
+    [
+     "A",
+     "Any examples that stood out?"
+    ],
+    [
+     "B",
+     "A hand stencil in Indonesia that's at least sixty-seven thousand years old. That pushes back the date of the earliest known cave art considerably, and it raises questions about who made it."
+    ],
+    [
+     "A",
+     "Does that undermine the idea that art began in Europe?"
+    ],
+    [
+     "B",
+     "That idea has been weakening for a while, but this really settles it. Symbolic behaviour clearly emerged in several places."
+    ],
+    [
+     "A",
+     "I've also read that archaeologists are now identifying individuals rather than just cultures."
+    ],
+    [
+     "B",
+     "Exactly. In one study, the skeletons of Egyptian princesses showed muscle markings consistent with weapons training. That challenges long-standing assumptions about women's roles in royal households."
+    ],
+    [
+     "A",
+     "Isn't there a risk of over-interpreting a few bones?"
+    ],
+    [
+     "B",
+     "Absolutely, and several speakers made that point. A single skeleton can tell you about one life, not an entire society. The best projects combine scientific data with texts, objects and landscapes."
+    ],
+    [
+     "A",
+     "So the trowel isn't obsolete yet."
+    ],
+    [
+     "B",
+     "Far from it. Laboratories need well-excavated material. Without careful fieldwork, even the most advanced analysis is meaningless."
+    ]
+   ],
+   "q": [
+    {
+     "q": "According to B, what has changed most in archaeology?",
+     "o": [
+      "the use of laboratory methods",
+      "the number of excavations",
+      "the style of pottery",
+      "museum funding"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the princesses' skeletons suggest?",
+     "o": [
+      "They died young.",
+      "They trained with weapons.",
+      "They worked as farmers.",
+      "They travelled widely."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does B think about fieldwork?",
+     "o": [
+      "It is no longer needed.",
+      "It should be done by machines.",
+      "It remains essential.",
+      "It is too expensive."
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-c1l2",
+   "level": "C1",
+   "kind": "l",
+   "t": "Studying Abroad: Brain Drain or Brain Gain?",
+   "uz": "Chet elda oʻqish: aql oqib ketishimi yoki foydami?",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "I read that more and more young Africans now choose China for university. It made me think about our own students. So many go to Korea, Turkey or Europe."
+    ],
+    [
+     "B",
+     "It's a huge trend here too. The question is whether they ever come back."
+    ],
+    [
+     "A",
+     "Does it matter? People call it a brain drain, but I'm not convinced."
+    ],
+    [
+     "B",
+     "It matters if the brightest graduates settle abroad permanently. Countries invest in their schooling and then lose the return on that investment."
+    ],
+    [
+     "A",
+     "But many don't stay forever. The survey said most young Africans see a move as temporary, a chance to gain qualifications and experience."
+    ],
+    [
+     "B",
+     "That's the optimistic view, sometimes called brain circulation. People return with skills, contacts and sometimes the capital to start businesses."
+    ],
+    [
+     "A",
+     "And even those who stay send money home. Remittances are a lifeline for many families in our region."
+    ],
+    [
+     "B",
+     "True, although remittances don't build universities or hospitals by themselves. The real issue is whether there's something to come back to: decent salaries, research funding and a fair system of promotion."
+    ],
+    [
+     "A",
+     "So the solution isn't to stop people leaving."
+    ],
+    [
+     "B",
+     "No, it's to make returning attractive. Some governments offer scholarships on the condition that graduates work at home for a few years."
+    ],
+    [
+     "A",
+     "That seems a reasonable compromise, as long as the jobs are genuinely meaningful and the graduates aren't simply sent somewhere their skills are wasted."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What does 'brain circulation' mean in the conversation?",
+     "o": [
+      "graduates never leaving",
+      "graduates returning with new skills",
+      "students moving between universities",
+      "teachers working abroad"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is B's main concern?",
+     "o": [
+      "the cost of studying abroad",
+      "language problems",
+      "whether there are good reasons to return",
+      "students choosing China"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which compromise is mentioned?",
+     "o": [
+      "banning study abroad",
+      "higher taxes on remittances",
+      "free flights home",
+      "scholarships that require graduates to work at home"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-c1s1",
+   "level": "C1",
+   "kind": "s",
+   "t": "AI in Scientific Research",
+   "uz": "Ilmiy tadqiqotlarda sunʼiy intellekt",
+   "week": "2026-12-14",
+   "q": "Some argue that artificial intelligence will make scientists less important; others say it will simply make them more productive. Discuss both views and give your opinion.",
+   "f": [
+    "There is a growing debate about ...",
+    "Those who are optimistic claim that ...",
+    "Sceptics, however, warn that ...",
+    "On balance, I would argue that ..."
+   ],
+   "m": "There is a growing debate about the role of artificial intelligence in science, and both sides make persuasive points. Those who are optimistic claim that AI is simply the most powerful tool researchers have ever had. It can analyse millions of protein structures or telescope images in days, freeing scientists to focus on asking better questions. Sceptics, however, warn that many AI systems are black boxes: they produce answers without explaining how they reached them. Science is not only about correct predictions but about understanding, and if researchers begin to accept results they cannot interpret, the discipline could become dangerously dependent on machines. There is also a risk that everyone uses the same tools and data, which narrows the range of ideas. On balance, I would argue that AI will make good scientists more productive rather than redundant, provided that human judgement remains central. The scientists who thrive will combine technical skills with critical thinking and a willingness to question what the algorithm tells them."
+  },
+  {
+   "id": "dgw20261214-c1s2",
+   "level": "C1",
+   "kind": "s",
+   "t": "Saving Endangered Languages",
+   "uz": "Yoʻqolib borayotgan tillarni saqlash",
+   "week": "2026-12-14",
+   "q": "Every year several languages disappear. Some people say this does not matter because fewer languages make communication easier. To what extent do you agree?",
+   "f": [
+    "I strongly disagree with the view that ...",
+    "A language is far more than ...",
+    "Admittedly, ...",
+    "Governments and communities could ..."
+   ],
+   "m": "I strongly disagree with the view that the loss of languages is unimportant. A language is far more than a communication tool; it carries a community's history, humour, songs and knowledge of the local environment. When the last speakers die, that knowledge often disappears with them. In Central Asia, for instance, smaller languages in mountain regions contain words for plants and weather patterns that have no exact translation in Uzbek or Russian. Admittedly, a shared global language such as English makes trade, science and travel much easier, and I would never argue against learning it. However, millions of bilingual people show that we do not have to choose. Governments and communities could record elderly speakers, publish children's books in minority languages and allow those languages to be taught in local schools. Digital tools also help: young speakers now post songs, jokes and short videos in their grandparents' language. Protecting linguistic diversity costs relatively little, whereas losing it is irreversible."
+  },
+  {
+   "id": "dgw20261214-c2r1",
+   "level": "C2",
+   "kind": "r",
+   "t": "The Seductive Promise of De-extinction",
+   "uz": "Yoʻqolgan turlarni qayta tiklashning jozibali vaʼdasi",
+   "week": "2026-12-14",
+   "text": "Few scientific announcements capture the public imagination quite like the claim that an extinct animal might be brought back. In recent years, biotechnology companies have unveiled ambitious projects to resurrect the woolly mammoth, the thylacine and the dodo, typically by editing the genome of a living relative so that it expresses selected traits of its vanished cousin. Proponents frame de-extinction as an act of ecological restoration: mammoth-like elephants, they argue, could trample snow and maintain grasslands in the Arctic, slowing the thaw of carbon-rich permafrost. Critics are unconvinced, and their objections operate on several levels. Scientifically, an animal engineered to resemble a mammoth is not, strictly speaking, a mammoth; it is a novel hybrid whose behaviour, shaped without parents of its own kind, may bear little resemblance to that of its ancestors. Ecologically, the habitats these species once occupied have been transformed, raising awkward questions about where, and for whom, they would be released. The most persistent objection, however, is ethical and economic. Conservation budgets are finite, and every dollar spent on reviving a lost species is, arguably, a dollar not spent protecting the thousands now on the brink. There is also a subtler danger, sometimes described as moral hazard: if extinction comes to be perceived as reversible, the urgency of preventing it may erode. Defenders respond that the genetic tools developed for de-extinction are already proving useful for endangered species, for instance by restoring lost genetic diversity in small populations. The debate, in other words, is less about whether the technology works than about what kind of relationship with nature it encourages.",
+   "q": [
+    {
+     "q": "How are extinct species typically 'revived' in these projects?",
+     "o": [
+      "by cloning frozen cells directly",
+      "by editing the genome of a living relative",
+      "by breeding wild animals",
+      "by using fossil DNA alone"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does 'moral hazard' mean in this context?",
+     "o": [
+      "scientists acting dishonestly",
+      "animals becoming dangerous",
+      "people taking extinction less seriously",
+      "governments wasting money"
+     ],
+     "a": 2
+    },
+    {
+     "q": "How do defenders justify the research?",
+     "o": [
+      "It is cheap.",
+      "It creates jobs.",
+      "It is popular with tourists.",
+      "Its tools can help endangered species."
+     ],
+     "a": 3
+    }
+   ],
+   "w": [
+    "resurrect|qayta tiriltirmoq",
+    "proponent|tarafdor",
+    "finite|cheklangan",
+    "on the brink|yoqasida, arafasida",
+    "erode|susaymoq, yemirilmoq"
+   ]
+  },
+  {
+   "id": "dgw20261214-c2r2",
+   "level": "C2",
+   "kind": "r",
+   "t": "Listening to Lost Worlds",
+   "uz": "Yoʻqolgan olamlarni tinglash",
+   "week": "2026-12-14",
+   "text": "We tend to imagine the deep past in silence, as though the world only began to make noise when humans arrived. Museum displays freeze dinosaurs mid-stride, and documentaries supply soundtracks that owe more to imagination than evidence. Yet a small but inventive field, sometimes called palaeoacoustics, is attempting to reconstruct what ancient environments actually sounded like. A recent study offers a striking illustration. By examining exceptionally preserved fossils of katydid-like insects from Jurassic China, researchers measured the sound-producing structures on their wings: a ridged 'file' and the 'scraper' rubbed against it. Combining these measurements with an evolutionary tree of living relatives and a computer model that accounted for the warm, humid climate of the time, they simulated the insects' calls. The result was a chorus of clear, musical tones rather than the harsh buzzing one might have expected. Such reconstructions are inevitably provisional. Soft tissues, which shape how a sound resonates, rarely fossilise, and behaviour cannot be observed directly. Nevertheless, the approach has value beyond novelty. Sound is central to how animals find mates, avoid predators and divide up their habitats; reconstructing ancient soundscapes therefore offers a fresh way to understand how ecosystems functioned. The researchers suggest, for example, that pure-toned songs may have helped the insects evade predators that hunted by ear. There is a contemporary resonance, too. Ecologists increasingly monitor forests and reefs with microphones, using the richness of a soundscape as a measure of biodiversity. Learning how past soundscapes changed may sharpen our ability to hear, quite literally, the quieting of the living world.",
+   "q": [
+    {
+     "q": "What did the researchers measure?",
+     "o": [
+      "the insects' leg length",
+      "the size of their ears",
+      "the temperature of the rocks",
+      "sound-producing structures on the wings"
+     ],
+     "a": 3
+    },
+    {
+     "q": "Why are such reconstructions 'provisional'?",
+     "o": [
+      "The fossils are fake.",
+      "Soft tissues and behaviour cannot be fully studied.",
+      "Computers are unreliable.",
+      "The ancient climate is unknown."
+     ],
+     "a": 1
+    },
+    {
+     "q": "How do modern ecologists use soundscapes?",
+     "o": [
+      "to measure biodiversity",
+      "to scare away predators",
+      "to entertain tourists",
+      "to date fossils"
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "provisional|taxminiy, vaqtinchalik",
+    "resonate|aks-sado bermoq",
+    "evade|qochib qutulmoq",
+    "striking illustration|yorqin misol",
+    "biodiversity|biologik xilma-xillik"
+   ]
+  },
+  {
+   "id": "dgw20261214-c2l1",
+   "level": "C2",
+   "kind": "l",
+   "t": "Is Meritocracy Fair?",
+   "uz": "Meritokratiya adolatlimi?",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "I've been reading about meritocracy, and I'm starting to think the idea is more problematic than it sounds."
+    ],
+    [
+     "B",
+     "Really? Rewarding people according to talent and effort seems the fairest system imaginable."
+    ],
+    [
+     "A",
+     "In principle, yes. But merit is never measured in a vacuum. A child whose parents can afford private tutors will perform better in entrance exams, and we then call that result merit."
+    ],
+    [
+     "B",
+     "Fair enough, but the alternative, appointing people through connections, is surely worse. At least exams are transparent."
+    ],
+    [
+     "A",
+     "I'm not arguing for nepotism. My point is that a meritocracy can disguise inherited advantage as personal achievement, and that has a psychological cost."
+    ],
+    [
+     "B",
+     "In what sense?"
+    ],
+    [
+     "A",
+     "Those who succeed may conclude they deserve everything they have, while those who fail are told it's entirely their own fault. Some philosophers argue that this breeds arrogance at the top and resentment at the bottom."
+    ],
+    [
+     "B",
+     "That sounds rather pessimistic. Surely the solution is to widen opportunity, not to abandon merit altogether."
+    ],
+    [
+     "A",
+     "I'd agree with that: free preparation courses, scholarships for rural students, perhaps quotas in some cases."
+    ],
+    [
+     "B",
+     "Quotas are controversial, though. They can stigmatise the very people they're meant to help."
+    ],
+    [
+     "A",
+     "Possibly. Another idea is to value a broader range of contributions. Nurses, farmers and electricians are essential, yet we rarely describe their work as merit."
+    ],
+    [
+     "B",
+     "So you'd keep the principle but change what we count as success?"
+    ],
+    [
+     "A",
+     "Exactly, and remind the winners that luck played a larger part than they'd like to admit. A little humility at the top might do more for social cohesion than any new exam."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is A's main criticism of meritocracy?",
+     "o": [
+      "Exams are not transparent.",
+      "Merit can hide inherited advantage.",
+      "Talent does not exist.",
+      "Nepotism is fairer."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does B think about quotas?",
+     "o": [
+      "They are always effective.",
+      "They should replace exams.",
+      "They are controversial and may stigmatise people.",
+      "They are only for rural students."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does A finally suggest?",
+     "o": [
+      "abolishing exams",
+      "giving more money to winners",
+      "ending scholarships",
+      "changing what society counts as success"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-c2l2",
+   "level": "C2",
+   "kind": "l",
+   "t": "The Fifteen-Minute City",
+   "uz": "Oʻn besh daqiqalik shahar",
+   "week": "2026-12-14",
+   "script": [
+    [
+     "A",
+     "Our city council is consulting residents about the fifteen-minute city. Have you followed the debate at all?"
+    ],
+    [
+     "B",
+     "A little. The idea is that everything you need daily, such as shops, schools, clinics and parks, should be within a fifteen-minute walk or cycle ride, isn't it?"
+    ],
+    [
+     "A",
+     "That's it. Supporters say it would cut traffic and emissions and revive local neighbourhoods. Personally, I find it appealing."
+    ],
+    [
+     "B",
+     "So do I, in theory. But I was struck by how fiercely some people oppose it. Online, it's portrayed as a plan to confine residents to their districts."
+    ],
+    [
+     "A",
+     "That's a misreading, surely. Nobody is proposing to stop people travelling. It's about making car journeys optional rather than necessary."
+    ],
+    [
+     "B",
+     "Agreed, but the backlash reveals something real: people distrust planning decisions imposed from above, particularly when they involve restricting cars."
+    ],
+    [
+     "A",
+     "Fair point. Implementation matters. If low-traffic zones appear overnight without consultation, resentment is predictable."
+    ],
+    [
+     "B",
+     "There's also an equity issue. Wealthy central districts already function as fifteen-minute neighbourhoods. The outskirts, where land is cheaper, are where services are lacking."
+    ],
+    [
+     "A",
+     "So the policy could end up benefiting the areas that need it least."
+    ],
+    [
+     "B",
+     "Precisely, unless investment is deliberately directed to the periphery: new clinics, better bus links, local markets."
+    ],
+    [
+     "A",
+     "In Tashkent, the traditional mahalla almost did this naturally, with a bakery, a teahouse, a school and a mosque within walking distance."
+    ],
+    [
+     "B",
+     "That's an excellent example. Perhaps the concept is less a radical innovation than a rediscovery of how cities used to work, before planners began designing everything around the private car."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is the main aim of the fifteen-minute city?",
+     "o": [
+      "to ban cars",
+      "to put daily needs within a short walk or ride",
+      "to build more motorways",
+      "to move people to the suburbs"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What equity issue does B raise?",
+     "o": [
+      "Rich central areas already have services while the outskirts lack them.",
+      "Bus fares are too high.",
+      "Wealthy people will lose their cars.",
+      "Planners ignore rich districts."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does B conclude about the concept?",
+     "o": [
+      "It is a dangerous idea.",
+      "It only works in Europe.",
+      "It is impossible in Tashkent.",
+      "It may be a rediscovery of older city life."
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "id": "dgw20261214-c2s1",
+   "level": "C2",
+   "kind": "s",
+   "t": "Growth or the Environment?",
+   "uz": "Iqtisodiy oʻsishmi yoki atrof-muhitmi?",
+   "week": "2026-12-14",
+   "q": "Some argue that developing countries should always put economic growth before environmental protection. To what extent do you agree?",
+   "f": [
+    "This is a question on which reasonable people disagree, but ...",
+    "It would be naive to deny that ...",
+    "Nevertheless, the notion that ...",
+    "Ultimately, ..."
+   ],
+   "m": "This is a question on which reasonable people disagree, but I believe the premise itself is flawed, because it treats growth and environmental protection as rivals. It would be naive to deny that developing countries face urgent pressures. Millions of people need jobs, electricity and affordable housing, and it can seem hypocritical for wealthy nations, which industrialised with little regard for pollution, to lecture poorer ones about restraint. Nevertheless, the notion that environmental damage is a price worth paying for prosperity does not survive close examination. The shrinking of the Aral Sea is a painful example close to home: decades of water-intensive cotton production generated income in the short term but left behind dust storms, health problems and ruined fisheries, costs that far outweigh the original gains. Moreover, clean technologies are no longer a luxury. Solar power is now among the cheapest sources of electricity in sunny regions like Central Asia, and efficient irrigation saves both water and money. Ultimately, the most successful strategy is not to postpone environmental protection until a country becomes rich, but to build it into development plans from the start, so that growth today does not undermine the resources on which tomorrow's economy depends."
+  },
+  {
+   "id": "dgw20261214-c2s2",
+   "level": "C2",
+   "kind": "s",
+   "t": "How a Society Treats Its Elderly",
+   "uz": "Jamiyat keksalarga qanday munosabatda",
+   "week": "2026-12-14",
+   "q": "It is often said that the way a society treats its elderly reveals its true values. Discuss this statement with reference to your own culture and to global trends.",
+   "f": [
+    "There is considerable truth in the claim that ...",
+    "In Uzbek culture, ...",
+    "However, globalisation and urbanisation are ...",
+    "What this suggests is that ..."
+   ],
+   "m": "There is considerable truth in the claim that a society's treatment of older people exposes its priorities. Elderly citizens are usually past their most economically productive years, so how we care for them shows whether we value people for what they produce or for who they are. In Uzbek culture, respect for elders is deeply embedded. Grandparents often live with one of their children, they are consulted on major family decisions, and the mahalla committee frequently relies on the wisdom of its oldest members. However, globalisation and urbanisation are putting these traditions under strain. As young people move to cities or abroad for work, more grandparents are left alone in villages, and small city apartments make living with several generations harder. Similar trends in East Asia and Europe have produced widespread loneliness and a rapidly growing market for care homes. What this suggests is that values cannot be preserved by custom alone. If we genuinely respect the elderly, that respect must be reflected in decent pensions, accessible healthcare and community programmes, not merely in polite gestures. A society that forgets its grandparents ultimately forgets part of itself."
   }
  ]
 }
