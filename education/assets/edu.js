@@ -37,6 +37,7 @@
       .catch(function (err) {
         // server messages come as "English · O'zbekcha": show only the page language, without a trailing full stop
         var parts = String(err.message || "").split(" \u00b7 "), t = ((lang === "uz" && parts[1]) ? parts[1] : parts[0]).replace(/[.\s]+$/, "");
+        if (!err.server) t = lang === "uz" ? "internet aloqasi yo\u2018q yoki server javob bermadi" : "there is no internet connection or the server did not answer";
         if (err.server) show("err", t + "."); else show("err", f.getAttribute("data-fail").replace("{e}", t)); })
       .then(function () { btn.disabled = false; btn.textContent = f.getAttribute("data-send") + " →"; });
   });
