@@ -105,11 +105,52 @@
       .then(function(o){ if(!o.ok){ var e = new Error(o.error || "Server error"); e.status = o.status; throw e; } return o.data; });
   }
 
+  /* download with a real progress bar (the reply is about 4/3 of the file size, as base64) */
+  function apiDl(fn, args, expect, onPct){
+    var s = sess();
+    return fetch(GAS, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" }, body:JSON.stringify({ fn:fn, args:args || {}, token:(s && s.access_token) || "" }), redirect:"follow" })
+      .catch(function(){ var e = new Error("No internet connection. · Internet yo'q."); e.offline = true; throw e; })
+      .then(function(r){
+        if(!r.body || !r.body.getReader) return r.text();
+        var rd = r.body.getReader(), parts = [], got = 0, dec = new TextDecoder();
+        function pump(){ return rd.read().then(function(x){ if(x.done) return parts.join("") + dec.decode(); got += x.value.length; parts.push(dec.decode(x.value, { stream:true })); if(expect) onPct(Math.min(99, Math.round(100 * got / expect))); return pump(); }); }
+        return pump();
+      })
+      .then(function(t){ var o; try{ o = JSON.parse(t); }catch(e){ throw new Error("Download was cut off. Try again. · Yuklash uzildi."); } if(!o.ok){ var e = new Error(o.error || "Server error"); e.status = o.status; throw e; } return o.data; });
+  }
+  /* big lesson files come in pieces; a piece that fails is asked for again (3 tries), the others are kept */
+  function dlParts(info, dev, mb){
+    var n = info.parts, out = [];
+    function one(i, t){
+      return apiDl("app_get", { p_device:dev, p_part:i, p_v:info.version }, Math.round(info.size / n * 4 / 3) + 400, function(p){ var a = (i + p / 100) / n; setPct(Math.max(3, Math.round(a * 90)), mb ? (a * info.size / 1048576).toFixed(1) + " / " + mb : Math.round(a * 100) + "%"); })
+        .catch(function(e){ if(t >= 3 || (e && (e.status === 401 || /DEVICE|NEW_VERSION/.test(e.message || "")))) throw e; setPct(Math.max(3, Math.round(i / n * 90)), "Retrying… · Qayta urinilmoqda…"); return new Promise(function(r){ setTimeout(r, 1500 * t); }).then(function(){ return one(i, t + 1); }); });
+    }
+    function next(i){ if(i >= n) return out; return one(i, 1).then(function(r){ var bin = atob(r.b64), a = new Uint8Array(bin.length); for(var k = 0; k < bin.length; k++) a[k] = bin.charCodeAt(k); out.push(a); return next(i + 1); }); }
+    return Promise.resolve(next(0)).then(function(list){ setPct(92, "Unpacking… · Ochilmoqda…"); return unzip(list).then(function(html){ return finish(info, list, html); }); });
+  }
+  function finish(info, list, html){
+    setPct(97, "Saving on this phone… · Saqlanmoqda…"); var len = 0, at = 0; list.forEach(function(a){ len += a.length; }); var gz = new Uint8Array(len); list.forEach(function(a){ gz.set(a, at); at += a.length; });
+    return cachePut({ v:info.version, gz:gz }).then(function(){ keepOnPhone(); return { h:html, v:info.version }; });
+  }
+  /* send the file in 10 MB pieces, then publish them together */
+  function putApp(buf, meta, say){
+    var a = new Uint8Array(buf), P = 10485760, n = Math.max(1, Math.ceil(a.length / P)), id = Date.now().toString(36) + Math.random().toString(36).slice(2, 10);
+    function b64(u){ var bin = ""; for(var i = 0; i < u.length; i += 0x8000) bin += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(bin); }
+    if(n === 1) return api("app_put", { b64:b64(a), name:meta.name, build:meta.build });
+    function one(i, t){ say("Uploading part " + (i + 1) + " of " + n + "…"); return api("app_part", { p_upload:id, p_part:i, p_parts:n, b64:b64(a.subarray(i * P, (i + 1) * P)) })
+      .catch(function(e){ if(/Unknown call/.test(e.message || "")) throw new Error("Update the Apps Script backend to version 20 first, then publish this file."); if(t >= 3 || e.status === 401) throw e; return one(i, t + 1); }); }
+    function next(i){ return i >= n ? api("app_put", { p_upload:id, p_size:a.length, name:meta.name, build:meta.build }) : one(i, 1).then(function(){ return next(i + 1); }); }
+    return next(0);
+  }
+  function keepOnPhone(){ try{ if(navigator.storage && navigator.storage.persist) navigator.storage.persisted().then(function(p){ if(!p) navigator.storage.persist(); }); }catch(e){} }
   /* ---------- lessons cache (IndexedDB, this device only) ---------- */
   function db(){ return new Promise(function(res, rej){ var r = indexedDB.open("ikjon-portal", 1); r.onupgradeneeded = function(){ r.result.createObjectStore("app"); }; r.onsuccess = function(){ res(r.result); }; r.onerror = function(){ rej(r.error); }; }); }
-  function cacheGet(){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app").objectStore("app").get("cur"); t.onsuccess = function(){ res(t.result || null); }; t.onerror = function(){ res(null); }; }); }).catch(function(){ return null; }); }
-  function cachePut(v){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app", "readwrite"); t.objectStore("app").put(v, "cur"); t.oncomplete = res; t.onerror = res; }); }).catch(function(){}); }
-  function cacheClear(){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app", "readwrite"); t.objectStore("app").clear(); t.oncomplete = res; t.onerror = res; }); }).catch(function(){}); }
+  function cacheRaw(){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app").objectStore("app").get("cur"); t.onsuccess = function(){ res(t.result || null); }; t.onerror = function(){ res(null); }; }); }).catch(function(){ return null; }); }
+  function unzip(list){ return new Response(new Blob(list).stream().pipeThrough(new DecompressionStream("gzip"))).text(); }
+  // the lessons are kept packed (gz): browsers refuse to keep one very long text. Copies saved by the earlier page (html) still open.
+  function cacheGet(){ return cacheRaw().then(function(c){ if(!c || c.html || !c.gz) return c; return unzip([c.gz]).then(function(h){ return { v:c.v, html:h }; }, function(){ return null; }); }); }
+  function cachePut(v){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app", "readwrite"); t.objectStore("app").put(v, "cur"); t.oncomplete = res; t.onerror = res; t.onabort = res; }); }).catch(function(){}); }
+  function cacheClear(){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app", "readwrite"); t.objectStore("app").clear(); t.oncomplete = res; t.onerror = res; t.onabort = res; }); }).catch(function(){}); }
 
   /* ---------- screens ---------- */
   var busy = false, pollT = null;
@@ -145,9 +186,11 @@
     var c = document.getElementById("chk"); if(c) c.onclick = function(){ start(); };
     clearInterval(pollT); if(!blocked) pollT = setInterval(function(){ if(document.visibilityState === "visible") start(true); }, 15000);
   }
-  function showLoading(t, pct){ card.innerHTML = '<h1>' + esc(t) + '</h1><p class="sub">Getting your lessons ready… · Darslar yuklanmoqda…</p><div class="bar"><i id="bar" style="width:' + (pct || 10) + '%"></i></div>'; }
+  function showLoading(t, pct, sub){ card.innerHTML = '<h1>' + esc(t) + '</h1><p class="sub" id="lsub">' + esc(sub || "Getting your lessons ready… · Darslar yuklanmoqda…") + '</p><div class="bar"><i id="bar" style="width:' + (pct || 10) + '%"></i></div><p class="note" id="pct"></p>'; }
+  function setPct(p, txt){ var b = document.getElementById("bar"); if(b) b.style.width = p + "%"; var n = document.getElementById("pct"); if(n) n.textContent = txt || (p + "%"); }
+  var PUB = /[?&]publish=1/.test(location.search);   // learn/?publish=1: the owner can send a new file from this page
   function showOwnerPublish(msg){
-    card.innerHTML = '<h1>📦 Publish the lessons</h1><p class="sub">Nothing has been published yet. Choose the newest <b>IKJON app .html</b> file from your computer. It is kept in your private Google Drive and sent only to signed-in students on approved devices.</p>' +
+    card.innerHTML = '<h1>📦 Publish the lessons</h1><p class="sub">' + (PUB ? "" : "Nothing has been published yet. ") + 'Choose the newest <b>IKJON app .html</b> file from your computer. It is kept in your private Google Drive and sent only to signed-in students on approved devices.</p>' +
       '<input type="file" id="af" accept=".html,text/html"><button id="pub">⬆ Publish</button><button class="ghost" id="out">Sign out</button>' + (msg ? '<div class="err">' + esc(msg) + '</div>' : "");
     document.getElementById("out").onclick = signOut;
     document.getElementById("pub").onclick = function(){
@@ -158,9 +201,8 @@
         b.textContent = "Uploading " + (f.size / 1048576).toFixed(1) + " MB…";
         return new Response(f.stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();
       }).then(function(buf){
-        var a = new Uint8Array(buf), bin = ""; for(var i = 0; i < a.length; i += 0x8000) bin += String.fromCharCode.apply(null, a.subarray(i, i + 0x8000));
-        return api("app_put", { b64:btoa(bin), name:f.name, build:build });
-      }).then(function(){ start(); }).catch(function(e){ showOwnerPublish(e.message); });
+        return putApp(buf, { name:f.name, build:build }, function(t){ b.textContent = t; });
+      }).then(function(){ PUB = false; try{ history.replaceState(null, "", location.pathname + location.search.replace(/([?&])publish=1&?/, "$1").replace(/[?&]$/, "")); }catch(e){} start(); }).catch(function(e){ showOwnerPublish(e.message); });
     };
   }
   function signOut(){ ls("ikj_sess", null); ls("ikj_data", null); cacheClear().then(function(){ showLogin(); }); }
@@ -180,22 +222,26 @@
     api("ikj_device", { p_device:dev, p_label:devLabel() })
       .then(function(st){ if(st.status !== "approved"){ if(!quiet || !document.querySelector(".code")) showWait(st); throw { handled:true }; } clearInterval(pollT); return api("app_info", { p_device:dev }); })
       .then(function(info){
-        if(!info || !info.version){ throw { noApp:true }; }
+        if(!info || !info.version || PUB){ throw { noApp:true }; }
         return cacheGet().then(function(c){
           if(c && c.v === info.version && c.html) return { h:c.html, v:c.v };
-          showLoading("Downloading lessons…", 35);
-          return api("app_get", { p_device:dev }).then(function(r){
+          var mb = info.size ? (info.size / 1048576).toFixed(1) + " MB" : "";
+          showLoading("Downloading lessons…", 3, "One-time download" + (mb ? " · " + mb : "") + " — then the lessons work without internet. · Bir marta yuklanadi" + (mb ? " (" + mb + ")" : "") + ", keyin internetsiz ishlaydi.");
+          var expect = info.size ? Math.round(info.size * 4 / 3) + 400 : 0;
+          if(info.parts > 1) return dlParts(info, dev, mb);
+          var get = function(){ return apiDl("app_get", { p_device:dev }, expect, function(p){ setPct(Math.round(p * 0.9), (mb ? (p * info.size / 104857600).toFixed(1) + " / " + mb : p + "%")); }); };
+          return get().catch(function(e){ if(e && (e.status === 401 || /DEVICE/.test(e.message || ""))) throw e; setPct(3, "Retrying… · Qayta urinilmoqda…"); return get(); }).then(function(r){
+            setPct(92, "Unpacking… · Ochilmoqda…");
             var bin = atob(r.b64), a = new Uint8Array(bin.length); for(var i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
-            var bar = document.getElementById("bar"); if(bar) bar.style.width = "75%";
-            return new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
-          }).then(function(html){ return cachePut({ v:info.version, html:html }).then(function(){ return { h:html, v:info.version }; }); });
+            return unzip([a]).then(function(html){ return finish(info, [a], html); });
+          });
         });
       })
       .then(boot)
       .catch(function(e){
         if(e && e.handled) return;
         if(e && e.noApp){ var d = null; try{ d = JSON.parse(ls("ikj_data") || "null"); }catch(_){}
-          return api("ikj_session", { p_device:dev }).then(function(x){ if(x.me.role === "owner") showOwnerPublish(); else { card.innerHTML = '<h1>⏳ Almost ready</h1><p class="sub">Your account works, but IKJON hasn\'t published the lessons yet. Please try again later. · Darslar hali joylanmagan.</p><button class="ghost" id="out">Sign out</button>'; document.getElementById("out").onclick = signOut; } }).catch(function(er){ showLogin(er.message); }); }
+          return api("ikj_session", { p_device:dev }).then(function(x){ if(x.me.role === "owner") showOwnerPublish(); else if(PUB){ PUB = false; start(); } else { card.innerHTML = '<h1>⏳ Almost ready</h1><p class="sub">Your account works, but IKJON hasn\'t published the lessons yet. Please try again later. · Darslar hali joylanmagan.</p><button class="ghost" id="out">Sign out</button>'; document.getElementById("out").onclick = signOut; } }).catch(function(er){ showLogin(er.message); }); }
         if(e && e.offline){ return cacheGet().then(function(c){ if(c && c.html) boot({ h:c.html, v:c.v }); else showLogin(e.message); }); }
         if(e && e.status === 401){ ls("ikj_sess", null); ls("ikj_data", null); return showLogin("New day — enter your passcode to continue. · Yangi kun — davom etish uchun parolni kiriting.", true); }
         if(e && /DEVICE_NOT_APPROVED/.test(e.message || "")){ cacheClear(); return start(); }
