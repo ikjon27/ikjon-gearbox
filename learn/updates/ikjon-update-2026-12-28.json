@@ -1,0 +1,2347 @@
+{
+ "app": "ikjon-latest",
+ "version": 1,
+ "updated": "2026-12-28",
+ "from": "IKJON Education & Consulting Centre",
+ "items": [
+  {
+   "id": "wk20261228-r01",
+   "skill": "digest",
+   "type": "read",
+   "title": "Mosaic found where Aristotle taught Alexander the Great",
+   "url": "https://breakingnewsenglish.com/2612/261224-greek-mosaic-1.html",
+   "level": "A2",
+   "note": "Read the Level 1 text. Write 3 sentences: what did the archaeologists find, where, and how old is it?",
+   "words": [
+    "mosaic | mozaika | The old mosque has a beautiful blue mosaic.",
+    "archaeologist | arxeolog | Archaeologists work near Samarkand every summer.",
+    "ancient | qadimiy | Bukhara is an ancient city.",
+    "huge | ulkan | We saw a huge mountain from the train.",
+    "spread | tarqatmoq | The Silk Road helped spread new ideas.",
+    "culture | madaniyat | Food is an important part of our culture."
+   ],
+   "date": "24 Dec 2026",
+   "added": "2026-12-28",
+   "src": "Breaking News English"
+  },
+  {
+   "id": "wk20261228-r02",
+   "skill": "digest",
+   "type": "read",
+   "title": "Critics review first episodes of new Harry Potter series",
+   "url": "https://breakingnewsenglish.com/2612/261228-harry-potter-series-4.html",
+   "level": "B1",
+   "note": "Read the Level 4 text and find 2 good things and 1 bad thing the critics said. Useful for Part 1.1 'the best book you have read'.",
+   "words": [
+    "review | taqriz | The film got very good reviews.",
+    "adaptation | ekranlashtirish | This series is an adaptation of a famous novel.",
+    "faithful to | ...ga sodiq | The film is faithful to the book.",
+    "episode | qism | I watched two episodes last night.",
+    "critic | tanqidchi | Critics loved the new film.",
+    "attention to detail | tafsilotlarga eʼtibor | Her drawings show great attention to detail."
+   ],
+   "date": "28 Dec 2026",
+   "added": "2026-12-28",
+   "src": "Breaking News English"
+  },
+  {
+   "id": "wk20261228-r03",
+   "skill": "digest",
+   "type": "read",
+   "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+   "level": "B2",
+   "note": "Read it and list the 3 things added to the diet. Then write 3 sentences: could this work in Uzbekistan?",
+   "words": [
+    "reduce the risk of | xavfini kamaytirmoq | Walking every day reduces the risk of heart disease.",
+    "clinical trial | klinik sinov | The new medicine is still in a clinical trial.",
+    "weight management | vaznni nazorat qilish | The clinic offers weight management classes.",
+    "calorie intake | kaloriya isteʼmoli | Athletes need a high calorie intake.",
+    "lifestyle change | turmush tarzini oʻzgartirish | A small lifestyle change can make a big difference.",
+    "at scale | keng miqyosda | The programme is too expensive to run at scale."
+   ],
+   "date": "23 Dec 2026",
+   "added": "2026-12-28",
+   "src": "ScienceDaily"
+  },
+  {
+   "id": "wk20261228-r04",
+   "skill": "digest",
+   "type": "read",
+   "title": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "level": "B2",
+   "note": "Read it and explain why the chatbot was more persuasive when people thought it was a human expert. Do you trust AI answers?",
+   "words": [
+    "false belief | notoʻgʻri eʼtiqod | Many old false beliefs about health still exist.",
+    "misinformation | yolgʻon maʼlumot | Misinformation spreads fast on social media.",
+    "make informed decisions | asosli qaror qabul qilmoq | Good data helps us make informed decisions.",
+    "abandon a belief | fikridan voz kechmoq | He abandoned his belief after seeing the evidence.",
+    "credibility | ishonchlilik | The report lost credibility after the mistake.",
+    "persuasive | ishontiruvchi | Her speech was very persuasive.",
+    "deepen divisions | boʻlinishni chuqurlashtirmoq | Angry posts can deepen divisions in society."
+   ],
+   "date": "24 Dec 2026",
+   "added": "2026-12-28",
+   "src": "ScienceDaily"
+  },
+  {
+   "id": "wk20261228-r05",
+   "skill": "digest",
+   "type": "read",
+   "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+   "level": "C1",
+   "note": "Read it and summarise in 4 sentences how coastal towns are preparing. What could Uzbek cities do to prepare for earthquakes?",
+   "words": [
+    "inevitable | muqarrar | Some change is inevitable.",
+    "inundate | suv bosmoq | Heavy rain inundated the low streets.",
+    "vulnerability | zaiflik | The report shows the vulnerability of old buildings.",
+    "evacuation route | evakuatsiya yoʻli | Every school should have a clear evacuation route.",
+    "preparedness | tayyorgarlik | Disaster preparedness saves lives.",
+    "congested | tirband | The roads were congested after the match."
+   ],
+   "date": "24 Dec 2026",
+   "added": "2026-12-28",
+   "src": "ScienceDaily"
+  },
+  {
+   "id": "wk20261228-r06",
+   "skill": "digest",
+   "type": "read",
+   "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+   "level": "C1",
+   "note": "Read it and explain in 3 sentences why the new material is not ready for factories yet. Useful for Part 3 statements about technology and the environment.",
+   "words": [
+    "strip away | olib tashlamoq | The workers stripped away the old paint.",
+    "tensile strength | choʻzilishga chidamlilik | Steel has high tensile strength.",
+    "scale up | kengaytirmoq | The company plans to scale up production next year.",
+    "fundamental research | fundamental tadqiqot | Universities do a lot of fundamental research.",
+    "a competitive alternative | raqobatbardosh muqobil | Solar power is now a competitive alternative to coal.",
+    "eliminate the need for | ehtiyojni yoʻq qilmoq | Online forms eliminate the need for long queues."
+   ],
+   "date": "23 Dec 2026",
+   "added": "2026-12-28",
+   "src": "ScienceDaily"
+  },
+  {
+   "id": "wk20261228-p01",
+   "skill": "digest",
+   "type": "listen",
+   "title": "What makes a good gift? (BBC Learning English, 6 Minute English)",
+   "url": "https://podcasts.apple.com/us/podcast/what-makes-a-good-gift/id262026947?i=1000809230787",
+   "level": "B1",
+   "note": "Listen and answer: do the hosts prefer a requested gift or a surprise? Write 3 new words from the episode.",
+   "words": [
+    "surprise | kutilmagan sovgʻa | The party was a big surprise for my mum.",
+    "thoughtful | eʼtiborli | Thank you for such a thoughtful present."
+   ],
+   "date": "24 Dec 2026",
+   "added": "2026-12-28",
+   "src": "BBC Learning English"
+  },
+  {
+   "id": "wk20261228-p02",
+   "skill": "digest",
+   "type": "listen",
+   "title": "The weird science of holiday cheer (Science Quickly)",
+   "url": "https://podcasts.apple.com/us/podcast/the-weird-science-of-holiday-cheer/id189330872?i=1000809054916",
+   "level": "B2",
+   "note": "Listen and note 2 reasons why rituals bring people closer. Think of one family tradition at Navruz or New Year and explain it.",
+   "words": [
+    "ritual | marosim | Making sumalak is an old spring ritual.",
+    "bring people closer | odamlarni yaqinlashtirmoq | Shared meals bring people closer.",
+    "meaningful | mazmunli | Volunteering made my holiday more meaningful."
+   ],
+   "date": "23 Dec 2026",
+   "added": "2026-12-28",
+   "src": "Scientific American"
+  },
+  {
+   "id": "wk20261228-p03",
+   "skill": "digest",
+   "type": "listen",
+   "title": "ENCORE: The surprising science of friendship (Science Quickly)",
+   "url": "https://podcasts.apple.com/us/podcast/encore-the-surprising-science-of-friendship/id189330872?i=1000809377509",
+   "level": "C1",
+   "note": "Listen and explain the difference between close friends and a wider circle. Good preparation for Part 2 'someone you trusted'.",
+   "words": [
+    "a close-knit circle | yaqin doʻstlar davrasi | She has a close-knit circle of school friends.",
+    "loneliness | yolgʻizlik | Loneliness is common among older people.",
+    "feel connected | bogʻliqlikni his qilmoq | Video calls help me feel connected to my family."
+   ],
+   "date": "25 Dec 2026",
+   "added": "2026-12-28",
+   "src": "Scientific American"
+  },
+  {
+   "id": "wk20261228-v01",
+   "skill": "digest",
+   "type": "words",
+   "title": "Idioms and collocations from this week's news",
+   "level": "B2",
+   "note": "Learn 4 a day. Use each one in a sentence about health, technology or your family.",
+   "words": [
+    "reduce the risk of | xavfini kamaytirmoq | Regular exercise reduces the risk of illness.",
+    "make informed decisions | asosli qaror qabul qilmoq | Students need good advice to make informed decisions.",
+    "abandon a belief | eʼtiqoddan voz kechmoq | It is hard to abandon a belief you have held for years.",
+    "deepen divisions | boʻlinishni chuqurlashtirmoq | Fake news can deepen divisions between people.",
+    "lose credibility | ishonchni yoʻqotmoq | The website lost credibility after spreading rumours.",
+    "faithful to the original | asl nusxaga sodiq | The new film is faithful to the original novel.",
+    "a cash grab | faqat pul uchun qilingan ish | Critics called the sequel a cash grab.",
+    "strip away | olib tashlamoq | The new rules strip away unnecessary paperwork.",
+    "scale up | kengaytirmoq | The school wants to scale up its English programme.",
+    "a competitive alternative | raqobatbardosh muqobil | Trains are a competitive alternative to flying.",
+    "bring people closer | odamlarni yaqinlashtirmoq | Football brings people closer together.",
+    "it is only a matter of time | faqat vaqt masalasi | It is only a matter of time before prices rise."
+   ],
+   "date": "28 Dec 2026",
+   "added": "2026-12-28",
+   "src": "IKJON"
+  },
+  {
+   "id": "ml20261228-s01",
+   "exam": "multilevel",
+   "skill": "speaking",
+   "type": "mlq",
+   "part": "Part 1.1",
+   "title": "Part 1.1 (21 Dec, Tashkent): the best book you have read; would you like to be an actor?",
+   "qs": [
+    "What is the best book you have ever read? Why?",
+    "Would you like to be an actor in the future? Why or why not?"
+   ],
+   "seen": [
+    "21 Dec 2026 (Tashkent)"
+   ],
+   "note": "The candidate could not remember a third question. Prepare one book (title, author, why you liked it) and one sentence about a dream job. Related: 'favourite books' (18 Dec).",
+   "date": "21 Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "mls_p12_planetrain",
+   "exam": "multilevel",
+   "skill": "speaking",
+   "type": "mlq",
+   "part": "Part 1.2",
+   "title": "Pictures: plane vs train (a woman boarding a plane; a woman on a train with headphones)",
+   "qs": [
+    "What are the advantages of travelling by train?",
+    "Why do people choose to fly?",
+    "Which is safer, travelling by plane or by train?",
+    "Which one would you choose for a long journey? Why?"
+   ],
+   "seen": [
+    "24 Feb 2025",
+    "25 Feb 2025",
+    "Sep–Oct 2026",
+    "12 Oct 2026",
+    "Nov 2026 (pack)",
+    "17 Nov 2026 (Namangan)",
+    "18 Dec 2026 (Fergana)",
+    "21 Dec 2026 (Tashkent)"
+   ],
+   "note": "Now reported in 8 sessions — the most repeated Part 1.2 set. New on 21 Dec: 'Which is safer?' Say both are very safe, then compare comfort, speed and price (Afrosiyob train vs a flight to Urgench).",
+   "date": "21 Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "ml20261228-s02",
+   "exam": "multilevel",
+   "skill": "speaking",
+   "type": "mlq",
+   "part": "Part 2",
+   "title": "Describe an experience when you trusted someone",
+   "qs": [
+    "Who was the person and why did you trust them?",
+    "What happened?",
+    "How did this experience change your life or your idea of trust?"
+   ],
+   "seen": [
+    "21 Dec 2026 (Tashkent, wording not exact)"
+   ],
+   "note": "The candidate was not sure of the exact wording. Related to 'a time you shared a secret' and 'a time you told a lie / lost trust' — one story about trust can answer all three.",
+   "model": [
+    "I'd like to talk about a time when I trusted my older cousin, Jasur, with something very important to me.",
+    "Two years ago I wanted to change schools and study at a specialised English lyceum, but I was afraid my parents would say no, because the lyceum was far from our home. Jasur had studied there, so I asked him for advice and told him everything, including my worries about the entrance test.",
+    "He kept my plan private, helped me prepare for the test every weekend, and when I felt ready, he came with me to speak to my parents. Because he explained the benefits so calmly, my parents agreed, and I passed the test that spring.",
+    "This experience changed the way I think about trust. I learned that trusting the right person can open doors that you cannot open alone, and that real trust is built through actions, not promises. Since then I have tried to be that kind of person for my younger brother."
+   ],
+   "date": "21 Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "mls_p2_success",
+   "exam": "multilevel",
+   "skill": "speaking",
+   "type": "mlq",
+   "part": "Part 2",
+   "title": "Describe a time you achieved success / an ambitious goal you worked hard for",
+   "qs": [
+    "What was the goal or success?",
+    "How did you work towards it?",
+    "How did you feel, and how did it affect your life?"
+   ],
+   "seen": [
+    "23 Feb 2024",
+    "3 Jan 2025",
+    "24 Feb 2025",
+    "25 Feb 2025",
+    "Sep–Oct 2026",
+    "12 Oct 2026",
+    "13 Oct 2026",
+    "22 Oct 2026",
+    "Dec 2026 (Bukhara: an ambitious goal)"
+   ],
+   "note": "Reported again in December as 'an ambitious goal'. The same story also fits 'a challenge' and 'your biggest achievement', so prepare one real event in detail.",
+   "model": [
+    "I'd like to describe an ambitious goal I set for myself last year: getting a B2 certificate in English before I finished school.",
+    "At first it seemed almost impossible, because my score in the mock test was only at A2 level. I made a strict plan: one hour of vocabulary every morning, two practice essays a week, and speaking practice with a study partner every evening, even during the holidays.",
+    "There were difficult moments. Twice my mock scores went down, and I seriously thought about giving up. My teacher told me to focus on my mistakes rather than my score, and that advice kept me going.",
+    "When I finally saw my B2 result, I felt proud and relieved at the same time. The experience showed me that big goals become realistic when you break them into small daily steps, and now I use the same method for my university preparation."
+   ],
+   "date": "Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "ml20261116-s01",
+   "exam": "multilevel",
+   "skill": "speaking",
+   "type": "mlq",
+   "part": "Part 3",
+   "title": "Everyone should have a hobby",
+   "qs": [
+    "Everyone should have a hobby. Do you agree?"
+   ],
+   "seen": [
+    "3 Jan 2025",
+    "9–16 Nov 2026 (Navoiy)",
+    "16 Dec 2026"
+   ],
+   "note": "Reported again on 16 Dec 2026 (3rd time). Avoid saying only 'hobbies are fun': talk about stress, skills and social life, and accept that some people have no free time.",
+   "for": [
+    "Hobbies reduce stress and protect mental health.",
+    "They help people develop new skills and creativity.",
+    "Shared hobbies help people make friends."
+   ],
+   "against": [
+    "Many people work long hours and have no free time.",
+    "Some hobbies are expensive.",
+    "Rest and time with family can be just as valuable as a hobby."
+   ],
+   "model": [
+    "The idea that everyone should have a hobby sounds simple, but it raises an interesting question about how we use our free time.",
+    "On the one hand, hobbies are an excellent way to reduce stress. When people paint, play football or grow vegetables, they forget about work for a while, and this protects their mental health.",
+    "Moreover, hobbies teach skills. A teenager who learns to play the dutar or to code a simple game is building patience and creativity that can be useful in a future career.",
+    "On the other hand, not everyone has the time or money for a hobby. A parent working two jobs may simply need rest, and some hobbies, such as photography, require expensive equipment.",
+    "In addition, people should not feel guilty if they prefer to spend their free time with family rather than on a structured activity.",
+    "Overall, I believe a hobby is highly beneficial, so everyone should be encouraged to have one, but it should be a choice rather than an obligation."
+   ],
+   "date": "16 Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "ml20261228-s03",
+   "exam": "multilevel",
+   "skill": "speaking",
+   "type": "mlq",
+   "part": "Part 3",
+   "title": "A statement about energy (reported incompletely)",
+   "qs": [
+    "The candidate remembered a Part 3 statement about energy — whether people should try to increase their energy. The exact statement was not reported."
+   ],
+   "seen": [
+    "21 Dec 2026 (Tashkent)"
+   ],
+   "note": "The candidate said Part 3 was harder than expected. Prepare ideas for both meanings of 'energy': personal energy (sleep, sport, diet) and energy use (saving electricity, renewable energy — see the Part 3 item on renewable energy from 12 Oct).",
+   "date": "21 Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "ml20261228-w01",
+   "exam": "multilevel",
+   "skill": "writing",
+   "type": "mlq",
+   "part": "Task 1",
+   "title": "Fitness club improvements (Task 1.1 informal + Task 1.2 formal letter)",
+   "qs": [
+    "You are a member of a fitness club that plans to make improvements. Task 1.1: write an informal letter to a friend who is also a member. Task 1.2: write a formal letter to the club manager with your suggestions. (Topic as reported; the full wording was shared only as a PDF.)"
+   ],
+   "seen": [
+    "Dec 2026 (December session)"
+   ],
+   "note": "Formal letter: state why you are writing, give 2–3 concrete suggestions (longer opening hours, more equipment, a women-only hour, group classes) and finish politely. Informal letter: about 50 words, friendly tone, contractions allowed.",
+   "date": "Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "ml20261228-w02",
+   "exam": "multilevel",
+   "skill": "writing",
+   "type": "mlq",
+   "part": "Task 2",
+   "title": "Families spend less time together than in the past",
+   "qs": [
+    "Topic reported: nowadays families spend less time together. (Exact wording not published — practise it both as 'Why is this happening and what can be done?' and as 'Is this a positive or negative development?')"
+   ],
+   "seen": [
+    "Dec 2026 (December session)"
+   ],
+   "note": "Typical causes: long working hours, smartphones, children's busy schedules, family members living in different cities. Solutions: device-free meals, weekend traditions, flexible working hours.",
+   "model": [
+    "In many countries, including Uzbekistan, family members seem to spend less time together than previous generations did. This essay will explain the main reasons for this trend and suggest how it could be reversed.",
+    "The first cause is the pressure of modern working life. Many parents commute long distances or work in the evenings, so they return home tired and have little energy for conversation. In addition, some fathers and mothers work abroad for months at a time.",
+    "A second reason is technology. Even when a family sits in the same room, each person is often looking at a separate screen, which means they are physically together but mentally apart. Children's schedules are also busier, with tutoring centres and courses after school.",
+    "However, this problem can be reduced. Families could agree on simple rules, such as no phones during dinner, and keep weekly traditions like Friday plov or a Sunday walk. Employers could also offer more flexible hours so that parents can be at home when children return from school.",
+    "In conclusion, although work pressure and technology are pulling families apart, small daily habits and support from employers can help people rebuild the time they spend together."
+   ],
+   "date": "Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "ml20261228-r01",
+   "exam": "multilevel",
+   "skill": "reading",
+   "type": "mlq",
+   "part": "Part 3",
+   "title": "Matching headings: 'Talking About Feelings: Wellbeing in Our Schools'",
+   "qs": [
+    "Reading Part 3 (matching headings). Topic: student wellbeing and talking about feelings in schools."
+   ],
+   "seen": [
+    "12 Dec 2026"
+   ],
+   "note": "Topic only — no passage or answers are published. For matching headings, read the first and last sentence of each paragraph and underline the main idea before you look at the headings.",
+   "words": [
+    "wellbeing | farovonlik, ruhiy salomatlik | Schools should care about students' wellbeing.",
+    "express emotions | his-tuygʻularni ifodalamoq | Children need to learn how to express emotions.",
+    "counsellor | maslahatchi (psixolog) | The school counsellor helps students with stress.",
+    "anxiety | xavotir | Many students feel anxiety before exams.",
+    "peer support | tengdoshlar yordami | Peer support groups help shy students.",
+    "open up | ochilmoq (dardini aytmoq) | It took him a long time to open up to his teacher."
+   ],
+   "date": "12 Dec 2026",
+   "added": "2026-12-28",
+   "src": "MultiLevelRecord (Telegram, candidate reports)",
+   "srcUrl": "https://t.me/s/MultiLevelRecord"
+  },
+  {
+   "id": "ml20261228-n01",
+   "exam": "multilevel",
+   "skill": "dates",
+   "type": "date",
+   "title": "January 2027 session: today is the last day to register; pay by 29 December",
+   "when": "2026-12-29",
+   "note": "Registration on my.gov.uz closes on 28 Dec and payment is due by 29 Dec. Exams are planned for 9–22 January 2027 (English is paper-based); exact dates are announced at least 3 days before the exam. If you miss it, the February session (6–19 Feb) is open until 9 January.",
+   "url": "https://talimxabarlari.uz/85459/",
+   "date": "16 Dec 2026",
+   "added": "2026-12-28",
+   "src": "Ta'lim xabarlari (Assessment Agency announcement)"
+  },
+  {
+   "id": "ml20261228-m01",
+   "exam": "multilevel",
+   "skill": "digest",
+   "type": "read",
+   "title": "An orphaned baby elephant and her family — link to Writing Task 2 'families spend less time together'",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+   "level": "B1",
+   "note": "Read it and write 2 sentences: what can people learn from elephant families? Use one idea in your family essay introduction.",
+   "words": [
+    "reunite | qayta birlashtirmoq | The volunteers reunited the lost child with his parents.",
+    "bond | rishta, bogʻliqlik | There is a strong bond between my grandmother and me.",
+    "habitat | yashash muhiti | Cities are destroying many animals' habitat.",
+    "conservation | tabiatni muhofaza qilish | Conservation projects protect snow leopards.",
+    "reassure | tinchlantirmoq | My mother reassured me before the exam."
+   ],
+   "date": "23 Dec 2026",
+   "added": "2026-12-28",
+   "src": "ScienceDaily"
+  },
+  {
+   "id": "ml20261228-m02",
+   "exam": "multilevel",
+   "skill": "digest",
+   "type": "read",
+   "title": "Exercise reduces irregular heartbeats — link to Writing Task 1 'fitness club improvements'",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
+   "level": "B2",
+   "note": "Read it and find 3 benefits of supervised exercise. Use one of them as a reason in your formal letter to the fitness club manager.",
+   "words": [
+    "supervised | nazorat ostidagi | Beginners should do supervised training at first.",
+    "burden | yuk, ogʻirlik | Heart disease is a heavy burden on hospitals.",
+    "fitness | jismoniy tayyorgarlik | Swimming improves your fitness.",
+    "feasible | amalga oshirsa boʻladigan | A 20-minute daily walk is feasible for most people.",
+    "hospital admission | kasalxonaga yotqizish | The programme reduced hospital admissions."
+   ],
+   "date": "25 Dec 2026",
+   "added": "2026-12-28",
+   "src": "ScienceDaily"
+  },
+  {
+   "id": "ml20261228-m03",
+   "exam": "multilevel",
+   "skill": "digest",
+   "type": "read",
+   "title": "Can a chatbot change your mind? — link to Part 2 'trusting someone'",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "level": "B2",
+   "note": "Read it and answer: why did people trust a 'human expert' more than an AI? Use the word 'credibility' in your answer.",
+   "words": [
+    "credibility | ishonchlilik | A teacher's credibility comes from experience.",
+    "persuade | ishontirmoq | She persuaded me to join the course.",
+    "trust | ishonch | Trust is easy to lose and hard to rebuild.",
+    "evidence | dalil | The article gives strong evidence."
+   ],
+   "date": "24 Dec 2026",
+   "added": "2026-12-28",
+   "src": "ScienceDaily"
+  },
+  {
+   "id": "mld20261228",
+   "exam": "multilevel",
+   "skill": "digest",
+   "type": "issue",
+   "title": "Digest #10 · 28 December 2026",
+   "summary": [
+    "DEADLINES: January session (9–22 Jan) — today, 28 Dec, is the last day to register; pay by 29 Dec. February session (6–19 Feb): register until 9 Jan. No exam format change was announced this week.",
+    "Reports this week: Speaking 21 Dec (Tashkent) and 16 Dec, a Bukhara Speaking report, and late posts on the December Writing and Reading (12 Dec) papers. Channels expect December answers around 7 Jan (unofficial).",
+    "Speaking — 3 new items: Part 1.1 'the best book you have read' and 'would you like to be an actor?'; Part 2 an experience when you trusted someone; Part 3 a statement about energy (reported incompletely).",
+    "Writing — 2 new items: Task 1.1/1.2 fitness club improvements; Task 2 families spend less time together (model answer included).",
+    "Reading — 1 new topic: Part 3 matching headings, 'Wellbeing in Our Schools' (12 Dec). Listening — no topics: only answer keys were posted (not published).",
+    "Repeats: plane vs train pictures (Part 1.2, now 8 sessions, new question 'Which is safer?'), 'Everyone should have a hobby' (Part 3, 3rd time), success / an ambitious goal (Part 2, 9 reports).",
+    "Study tip: prepare one true Part 2 story about trust, a goal or a decision — these personal-experience topics come up in almost every session."
+   ],
+   "note": "If you sit the January exam, practise the plane vs train pictures and the hobby statement out loud this week: 2 points for, 2 against, then your opinion.",
+   "date": "28 Dec 2026",
+   "added": "2026-12-28"
+  }
+ ],
+ "dg": [
+  {
+   "id": "dgw20261228-a1r1",
+   "level": "A1",
+   "kind": "r",
+   "t": "Snow in Namangan",
+   "uz": "Namanganda qor",
+   "week": "2026-12-28",
+   "text": "Today it is very cold in Namangan. In the morning I open the window and see snow. The streets are white and quiet. My little sister is very happy. We put on our warm coats, hats and gloves and go outside. We make a big snowman in the garden. His nose is a carrot. Then my mother calls us. We go inside and drink hot tea with bread and honey. I love snowy days!",
+   "q": [
+    {
+     "q": "Where do the children make a snowman?",
+     "o": [
+      "in the street",
+      "in the garden",
+      "at school"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the snowman's nose?",
+     "o": [
+      "a carrot",
+      "an apple",
+      "a stone"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do they drink?",
+     "o": [
+      "juice",
+      "milk",
+      "hot tea"
+     ],
+     "a": 2
+    }
+   ],
+   "w": [
+    "snow|qor",
+    "cold|sovuq",
+    "gloves|qoʻlqop",
+    "warm|issiq"
+   ]
+  },
+  {
+   "id": "dgw20261228-a1r2",
+   "level": "A1",
+   "kind": "r",
+   "t": "My Uncle's Shop",
+   "uz": "Amakimning doʻkoni",
+   "week": "2026-12-28",
+   "text": "My uncle has a small shop in Kosonsoy. He sells fruit and vegetables. The shop opens at seven o'clock in the morning. Every Saturday I help him. I put apples and pomegranates in boxes, and I give bags to the customers. In winter people buy a lot of carrots and onions for plov. My uncle is kind and funny. At lunch we eat somsa together. After work he gives me some money and a big red apple.",
+   "q": [
+    {
+     "q": "When does the shop open?",
+     "o": [
+      "at six o'clock",
+      "at seven o'clock",
+      "at eight o'clock"
+     ],
+     "a": 1
+    },
+    {
+     "q": "When does the writer help his uncle?",
+     "o": [
+      "every Sunday",
+      "every day",
+      "every Saturday"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What do they eat at lunch?",
+     "o": [
+      "somsa",
+      "plov",
+      "soup"
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "shop|doʻkon",
+    "sell|sotmoq",
+    "customer|xaridor",
+    "kind|mehribon"
+   ]
+  },
+  {
+   "id": "dgw20261228-a1l1",
+   "level": "A1",
+   "kind": "l",
+   "t": "On the Bus to School",
+   "uz": "Maktabga avtobusda",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Good morning! Is this bus going to School Number 5?"
+    ],
+    [
+     "B",
+     "Yes, it is. Get on, please."
+    ],
+    [
+     "A",
+     "How much is the ticket?"
+    ],
+    [
+     "B",
+     "It's two thousand som."
+    ],
+    [
+     "A",
+     "Here you are. Thank you."
+    ],
+    [
+     "B",
+     "Thank you. Sit down, please. The bus is very full today."
+    ],
+    [
+     "A",
+     "How long is the journey?"
+    ],
+    [
+     "B",
+     "About fifteen minutes."
+    ],
+    [
+     "A",
+     "Can you tell me when we are there?"
+    ],
+    [
+     "B",
+     "Of course. The next stop is your school."
+    ],
+    [
+     "A",
+     "Thank you very much. Goodbye!"
+    ],
+    [
+     "B",
+     "Goodbye! Have a nice day!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "Where is the girl going?",
+     "o": [
+      "to the market",
+      "to school",
+      "to the hospital"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How much is the ticket?",
+     "o": [
+      "two thousand som",
+      "three thousand som",
+      "one thousand som"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How long is the journey?",
+     "o": [
+      "five minutes",
+      "fifty minutes",
+      "fifteen minutes"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-a1l2",
+   "level": "A1",
+   "kind": "l",
+   "t": "New Year's Eve at Home",
+   "uz": "Uyda Yangi yil kechasi",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Hi Aziz! What are you doing on New Year's Eve?"
+    ],
+    [
+     "B",
+     "I'm staying at home with my family. We have a big dinner."
+    ],
+    [
+     "A",
+     "What do you eat?"
+    ],
+    [
+     "B",
+     "My mother makes plov and salads. My grandmother makes a cake."
+    ],
+    [
+     "A",
+     "Do you watch TV?"
+    ],
+    [
+     "B",
+     "Yes, we watch the concert. At twelve o'clock we watch the fireworks from the window."
+    ],
+    [
+     "A",
+     "That sounds nice. Can I come?"
+    ],
+    [
+     "B",
+     "Yes, of course! Come at eight o'clock."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Who makes the cake?",
+     "o": [
+      "his grandmother",
+      "his mother",
+      "his sister"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What do they watch at twelve o'clock?",
+     "o": [
+      "a football match",
+      "a film",
+      "the fireworks"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What time should the friend come?",
+     "o": [
+      "at six o'clock",
+      "at eight o'clock",
+      "at seven o'clock"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-a1s1",
+   "level": "A1",
+   "kind": "s",
+   "t": "My Winter Clothes",
+   "uz": "Mening qishki kiyimlarim",
+   "week": "2026-12-28",
+   "q": "Talk about the clothes you wear in winter.",
+   "f": [
+    "In winter I wear ...",
+    "My favourite ... is/are ...",
+    "It is/They are ... and ...",
+    "When it snows, I ..."
+   ],
+   "m": "In winter I wear a long black coat and a warm hat. My favourite clothes are my red gloves. My grandmother made them for me. They are soft and warm. When it snows, I also wear big boots. I don't like cold weather, but I like my winter clothes."
+  },
+  {
+   "id": "dgw20261228-a1s2",
+   "level": "A1",
+   "kind": "s",
+   "t": "My Classroom",
+   "uz": "Mening sinfim",
+   "week": "2026-12-28",
+   "q": "Describe your classroom.",
+   "f": [
+    "My classroom is ...",
+    "There are ...",
+    "On the wall there is ...",
+    "I like my classroom because ..."
+   ],
+   "m": "My classroom is on the second floor of our school. It is big and bright. There are twenty-four desks and a large whiteboard. On the wall there is a map of Uzbekistan. I sit near the window with my best friend. I like my classroom because it is warm and clean."
+  },
+  {
+   "id": "dgw20261228-a2r1",
+   "level": "A2",
+   "kind": "r",
+   "t": "A Weekend in Chimgan",
+   "uz": "Chimyonda dam olish kunlari",
+   "week": "2026-12-28",
+   "text": "Last weekend my family went to Chimgan, in the mountains near Tashkent. We left home early on Saturday morning because the road is long. When we arrived, everything was covered with snow. My father rented skis for my brother and me. I fell down many times at first, but after an hour I could ski slowly down the small hill. My mother didn't ski. She sat in a café and drank hot chocolate. In the evening we stayed in a small hotel and ate shashlik for dinner. On Sunday the weather was sunny, so we took the cable car to the top. The view was amazing. I want to go back next winter.",
+   "q": [
+    {
+     "q": "Why did the family leave early?",
+     "o": [
+      "because the road is long",
+      "because it was snowing",
+      "because the hotel was full"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What did the mother do?",
+     "o": [
+      "She skied with the children.",
+      "She sat in a café.",
+      "She stayed at the hotel all day."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did they do on Sunday?",
+     "o": [
+      "They went home early.",
+      "They rented skis again.",
+      "They took the cable car to the top."
+     ],
+     "a": 2
+    }
+   ],
+   "w": [
+    "rent|ijaraga olmoq",
+    "fall down|yiqilmoq",
+    "cable car|osma yoʻl",
+    "view|manzara"
+   ]
+  },
+  {
+   "id": "dgw20261228-a2r2",
+   "level": "A2",
+   "kind": "r",
+   "t": "Learning to Cook Plov",
+   "uz": "Osh pishirishni oʻrganish",
+   "week": "2026-12-28",
+   "text": "Last Friday my grandfather taught me how to cook plov. He says every man in our family must know how to make it. First we went to the bazaar and bought rice, carrots, onions, meat and some raisins. At home my grandfather heated oil in a big kazan. He fried the meat and onions, then added the yellow carrots. I cut the carrots, and it took a long time! After that we added water, spices and the rice. Then we waited for about forty minutes. My plov was not perfect, because the rice was a little hard, but everyone in my family ate it and said it was delicious. Next time I will cook it alone.",
+   "q": [
+    {
+     "q": "Who taught the writer?",
+     "o": [
+      "his father",
+      "his grandfather",
+      "his uncle"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What did the writer do?",
+     "o": [
+      "He cut the carrots.",
+      "He fried the meat.",
+      "He bought the kazan."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What was the problem with his plov?",
+     "o": [
+      "It was too salty.",
+      "There was no meat.",
+      "The rice was a little hard."
+     ],
+     "a": 2
+    }
+   ],
+   "w": [
+    "heat|qizdirmoq",
+    "fry|qovurmoq",
+    "spice|ziravor",
+    "raisins|mayiz",
+    "delicious|mazali"
+   ]
+  },
+  {
+   "id": "dgw20261228-a2l1",
+   "level": "A2",
+   "kind": "l",
+   "t": "At the Doctor's",
+   "uz": "Shifokor qabulida",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Good morning. Please sit down. What's the problem?"
+    ],
+    [
+     "B",
+     "Good morning, doctor. I have a bad cold. My throat hurts and I've got a headache."
+    ],
+    [
+     "A",
+     "When did it start?"
+    ],
+    [
+     "B",
+     "Three days ago. I went to a football match in the rain."
+    ],
+    [
+     "A",
+     "Do you have a temperature?"
+    ],
+    [
+     "B",
+     "Yes, last night it was thirty-eight degrees."
+    ],
+    [
+     "A",
+     "Let me look at your throat. Yes, it's red. You need to rest at home for two days and drink a lot of warm water and tea with lemon."
+    ],
+    [
+     "B",
+     "Can I go to school tomorrow?"
+    ],
+    [
+     "A",
+     "No, stay at home tomorrow. Take this medicine three times a day after meals."
+    ],
+    [
+     "B",
+     "Thank you, doctor."
+    ],
+    [
+     "A",
+     "You're welcome. Come back on Friday if you don't feel better."
+    ]
+   ],
+   "q": [
+    {
+     "q": "When did the problem start?",
+     "o": [
+      "yesterday",
+      "three days ago",
+      "a week ago"
+     ],
+     "a": 1
+    },
+    {
+     "q": "How often should he take the medicine?",
+     "o": [
+      "three times a day",
+      "once a day",
+      "twice a day"
+     ],
+     "a": 0
+    },
+    {
+     "q": "When should he come back if he is not better?",
+     "o": [
+      "tomorrow",
+      "on Monday",
+      "on Friday"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-a2l2",
+   "level": "A2",
+   "kind": "l",
+   "t": "A Train Ticket to Bukhara",
+   "uz": "Buxoroga poyezd chiptasi",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Hello. I'd like a ticket to Bukhara, please."
+    ],
+    [
+     "B",
+     "For which day?"
+    ],
+    [
+     "A",
+     "For Thursday, the second of January."
+    ],
+    [
+     "B",
+     "There are two trains. The fast train leaves at seven thirty in the morning, and the slow train leaves at nine in the evening."
+    ],
+    [
+     "A",
+     "How long does the fast train take?"
+    ],
+    [
+     "B",
+     "About four hours."
+    ],
+    [
+     "A",
+     "And how much is it?"
+    ],
+    [
+     "B",
+     "Two hundred and ten thousand som in economy class."
+    ],
+    [
+     "A",
+     "That's fine. I'll take the morning train. Can I have a window seat?"
+    ],
+    [
+     "B",
+     "Yes. Seat number fourteen, by the window. Can I see your passport, please?"
+    ],
+    [
+     "A",
+     "Here it is."
+    ],
+    [
+     "B",
+     "Thank you. Have a good trip!"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What day does the passenger want to travel?",
+     "o": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which train does she choose?",
+     "o": [
+      "the morning train",
+      "the evening train",
+      "the night train"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What seat does she get?",
+     "o": [
+      "seat four",
+      "seat fourteen",
+      "seat forty"
+     ],
+     "a": 1
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-a2s1",
+   "level": "A2",
+   "kind": "s",
+   "t": "A Book I Enjoyed",
+   "uz": "Menga yoqqan kitob",
+   "week": "2026-12-28",
+   "q": "Talk about a book you enjoyed. What is it about, and why did you like it?",
+   "f": [
+    "The book I want to talk about is ...",
+    "It is about ...",
+    "My favourite part is when ...",
+    "I liked it because ..."
+   ],
+   "m": "The book I want to talk about is 'Shum bola' by G'afur G'ulom. I read it last summer. It is about a clever and naughty boy who has many adventures. My favourite part is when he tricks some adults at the bazaar. The story is very funny, and the language is lively. I liked it because it shows Uzbek life a long time ago. I want to read it again in English."
+  },
+  {
+   "id": "dgw20261228-a2s2",
+   "level": "A2",
+   "kind": "s",
+   "t": "My Dream Job",
+   "uz": "Orzuimdagi kasb",
+   "week": "2026-12-28",
+   "q": "What job would you like to do in the future? Why?",
+   "f": [
+    "In the future I would like to be ...",
+    "I want this job because ...",
+    "To do this job, I need to ...",
+    "I think it will be ..."
+   ],
+   "m": "In the future I would like to be a doctor. I want this job because I like helping people, and my aunt is a nurse in Namangan. She tells me interesting stories about her work. To do this job, I need to study biology and chemistry very hard. I also need to pass a difficult university exam. I think it will be a hard job, but it will be very useful."
+  },
+  {
+   "id": "dgw20261228-b1r1",
+   "level": "B1",
+   "kind": "r",
+   "t": "Dinner Without Phones",
+   "uz": "Telefonsiz kechki ovqat",
+   "week": "2026-12-28",
+   "text": "In many homes today, family members sit in the same room but look at different screens. Dilnoza, a teacher from Andijan, noticed this problem in her own family last year. \"My husband was watching football videos, my son was playing games, and I was checking messages,\" she says. \"We were together, but nobody was talking.\" So the family decided on a new rule: no phones at dinner. Everyone puts their phone in a basket near the door before the meal. At first her teenage son was angry and said the rule was unfair. However, after a few weeks he started telling funny stories about school, and dinner became longer. Dilnoza says the rule has changed more than mealtimes. \"Now we plan things together, like a visit to my parents or a walk in the park on Sunday.\" She believes that small habits like this can help families feel closer, even when everyone is busy.",
+   "q": [
+    {
+     "q": "What was the problem in Dilnoza's family?",
+     "o": [
+      "They had no time for dinner.",
+      "They were together but not talking.",
+      "Her son did not like her cooking.",
+      "Her husband worked in another city."
+     ],
+     "a": 1
+    },
+    {
+     "q": "How did her son feel about the rule at first?",
+     "o": [
+      "He was angry.",
+      "He was happy.",
+      "He did not notice it.",
+      "He suggested it."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What has changed besides mealtimes?",
+     "o": [
+      "They bought a new TV.",
+      "Her son stopped playing games completely.",
+      "The family moved to a new house.",
+      "They plan activities together."
+     ],
+     "a": 3
+    }
+   ],
+   "w": [
+    "screen|ekran",
+    "rule|qoida",
+    "unfair|adolatsiz",
+    "habit|odat",
+    "basket|savat"
+   ]
+  },
+  {
+   "id": "dgw20261228-b1r2",
+   "level": "B1",
+   "kind": "r",
+   "t": "Keeping a New Year Promise",
+   "uz": "Yangi yil vaʼdasini bajarish",
+   "week": "2026-12-28",
+   "text": "Every January, sports clubs in Tashkent and Namangan suddenly become full. Thousands of people decide that this is the year they will get fit. By March, however, many of them have stopped going. Why is it so hard to keep a new habit? Experts say one reason is that people start too fast. They plan to train every day for two hours, and after a week they are tired and sore. A better idea is to begin with short sessions, two or three times a week, and slowly add more. Another reason is that people focus only on results, such as losing five kilograms. When the scales do not change quickly, they lose motivation. Coaches suggest choosing goals you can control, for example \"I will go to the gym every Monday, Wednesday and Friday.\" Finally, training with a friend helps a lot. It is much harder to stay at home when someone is waiting for you.",
+   "q": [
+    {
+     "q": "What happens in many sports clubs by March?",
+     "o": [
+      "They close for the spring.",
+      "They become even fuller.",
+      "Many new members have stopped coming.",
+      "They change their prices."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is one mistake people make, according to experts?",
+     "o": [
+      "They start too fast.",
+      "They train with friends.",
+      "They choose cheap clubs.",
+      "They sleep too much."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What kind of goal do coaches suggest?",
+     "o": [
+      "losing five kilograms in a month",
+      "a goal you can control",
+      "training for two hours every day",
+      "winning a competition"
+     ],
+     "a": 1
+    }
+   ],
+   "w": [
+    "get fit|sport bilan chiniqmoq",
+    "sore|ogʻriyotgan",
+    "motivation|motivatsiya, ishtiyoq",
+    "coach|murabbiy",
+    "session|mashgʻulot"
+   ]
+  },
+  {
+   "id": "dgw20261228-b1l1",
+   "level": "B1",
+   "kind": "l",
+   "t": "Joining a Fitness Club",
+   "uz": "Fitnes klubiga aʼzo boʻlish",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Hello, I'd like some information about membership, please."
+    ],
+    [
+     "B",
+     "Of course. We have two options. A monthly card is three hundred thousand som, and a yearly card is two million eight hundred thousand."
+    ],
+    [
+     "A",
+     "So the yearly card is cheaper in the end?"
+    ],
+    [
+     "B",
+     "Yes, if you come regularly. It also includes free group classes, like yoga and boxing."
+    ],
+    [
+     "A",
+     "What are your opening hours?"
+    ],
+    [
+     "B",
+     "From six in the morning until eleven at night, every day except Sunday. On Sundays we close at six in the evening."
+    ],
+    [
+     "A",
+     "Is there a swimming pool?"
+    ],
+    [
+     "B",
+     "Not yet, unfortunately. We're building one now, and it should open in March."
+    ],
+    [
+     "A",
+     "I'm a complete beginner. Is that a problem?"
+    ],
+    [
+     "B",
+     "Not at all. Every new member gets two free sessions with a personal trainer, who will make a plan for you."
+    ],
+    [
+     "A",
+     "That sounds great. I'll start with a monthly card and see how it goes."
+    ],
+    [
+     "B",
+     "Good idea. Can I have your name for the form, please?"
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is included in the yearly card?",
+     "o": [
+      "a swimming pool",
+      "free group classes",
+      "a free T-shirt",
+      "free parking"
+     ],
+     "a": 1
+    },
+    {
+     "q": "When does the club close on Sundays?",
+     "o": [
+      "at six in the evening",
+      "at eleven at night",
+      "at nine in the evening",
+      "It is closed all day."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the customer decide?",
+     "o": [
+      "to buy a yearly card",
+      "to wait until March",
+      "to go to another club",
+      "to buy a monthly card"
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-b1l2",
+   "level": "B1",
+   "kind": "l",
+   "t": "Plane or Train to Khiva?",
+   "uz": "Xivaga samolyotdami yoki poyezddami?",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Have you booked your tickets to Khiva yet?"
+    ],
+    [
+     "B",
+     "Not yet. I can't decide between the plane and the train."
+    ],
+    [
+     "A",
+     "Well, the plane is much faster. It's only about an hour and a half to Urgench."
+    ],
+    [
+     "B",
+     "I know, but it's expensive, almost twice the price of the train. And you have to get to the airport two hours early."
+    ],
+    [
+     "A",
+     "That's true. How long does the train take?"
+    ],
+    [
+     "B",
+     "The fast train takes about seven hours, or you can take the night train and sleep."
+    ],
+    [
+     "A",
+     "The night train sounds fun, actually. You save money on a hotel too."
+    ],
+    [
+     "B",
+     "Exactly. But my mother says it's tiring, and we'll arrive with no energy."
+    ],
+    [
+     "A",
+     "Maybe take the train there and fly back? Then you can see the desert from the window on the way."
+    ],
+    [
+     "B",
+     "That's a clever idea. I'll check the prices this evening."
+    ]
+   ],
+   "q": [
+    {
+     "q": "How long is the flight to Urgench?",
+     "o": [
+      "about half an hour",
+      "about an hour and a half",
+      "about three hours",
+      "about seven hours"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does B's mother think about the night train?",
+     "o": [
+      "It is too expensive.",
+      "It is dangerous.",
+      "It is tiring.",
+      "It is fun."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What does A suggest?",
+     "o": [
+      "take the train there and fly back",
+      "fly both ways",
+      "take the bus",
+      "stay at home"
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-b1s1",
+   "level": "B1",
+   "kind": "s",
+   "t": "Someone You Trust",
+   "uz": "Siz ishonadigan inson",
+   "week": "2026-12-28",
+   "q": "Talk about a person you trust. Who is this person, why do you trust them, and how have they helped you?",
+   "f": [
+    "The person I trust most is ...",
+    "I trust him/her because ...",
+    "Once, he/she helped me when ...",
+    "Without this person, I ..."
+   ],
+   "m": "The person I trust most is my older sister, Madina. She is four years older than me and studies medicine in Tashkent. I trust her because she always tells me the truth, even when it is not easy to hear. She also keeps my secrets and never laughs at my problems. Once, she helped me when I failed a maths test and was afraid to tell my parents. She explained the topics again every evening for two weeks, and in the next test I got a good mark. Without her, I think I would be less confident. I hope I can help her in the same way one day."
+  },
+  {
+   "id": "dgw20261228-b1s2",
+   "level": "B1",
+   "kind": "s",
+   "t": "Winter or Summer?",
+   "uz": "Qishmi yoki yozmi?",
+   "week": "2026-12-28",
+   "q": "Which season do you prefer, winter or summer? Give reasons and examples.",
+   "f": [
+    "I prefer ... because ...",
+    "In winter, people in Uzbekistan usually ...",
+    "One disadvantage of ... is ...",
+    "All in all, ..."
+   ],
+   "m": "I prefer winter, although many people in Uzbekistan think it is too cold. In summer the temperature in Namangan can reach forty degrees, and it is difficult to study or even sleep. In winter, people usually spend more time at home with their families, eating hot soups and drinking tea. I also love the New Year holidays, when we visit relatives and give small presents. One disadvantage of winter is that the days are short and sometimes there are problems with gas or electricity. All in all, I still think winter is a cosy and happy season."
+  },
+  {
+   "id": "dgw20261228-b2r1",
+   "level": "B2",
+   "kind": "r",
+   "t": "Can a Chatbot Change Your Mind?",
+   "uz": "Chatbot fikringizni oʻzgartira oladimi?",
+   "week": "2026-12-28",
+   "text": "Most of us like to think that our beliefs are based on careful thought. In reality, we often hold opinions simply because our friends or family share them, and changing those opinions can feel almost impossible. Recently, however, researchers have started to test whether artificial intelligence can do what arguments between people rarely achieve. In several experiments, volunteers held a short text conversation with a chatbot that had been asked to challenge a mistaken belief, for example a popular myth about health. Surprisingly, a significant number of participants reported that they had changed their minds, at least partly, after only a few minutes. One explanation is that a chatbot does not become angry or impatient; it responds politely to every objection and offers evidence tailored to the person's concerns. Yet the same studies raise uncomfortable questions. If a machine can persuade people to abandon false ideas, it could just as easily persuade them to accept new ones. Much depends on who controls the system and what instructions it has been given. Experts therefore argue that people need strong media literacy: the habit of asking where information comes from, who benefits from it, and whether it can be checked elsewhere.",
+   "q": [
+    {
+     "q": "According to the text, why do people often hold their opinions?",
+     "o": [
+      "They have studied the topic carefully.",
+      "Their friends or family share them.",
+      "They read about them online.",
+      "Teachers taught them at school."
+     ],
+     "a": 1
+    },
+    {
+     "q": "Why might chatbots be persuasive?",
+     "o": [
+      "They use very simple words.",
+      "They are always correct.",
+      "They stay polite and answer every objection.",
+      "They are controlled by scientists."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What do experts recommend?",
+     "o": [
+      "developing strong media literacy",
+      "banning chatbots in schools",
+      "trusting only human experts",
+      "avoiding the internet"
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "belief|eʼtiqod, ishonch",
+    "myth|afsona, uydirma",
+    "objection|eʼtiroz",
+    "tailored to|...ga moslashtirilgan",
+    "media literacy|media savodxonlik"
+   ]
+  },
+  {
+   "id": "dgw20261228-b2r2",
+   "level": "B2",
+   "kind": "r",
+   "t": "Teaching Feelings at School",
+   "uz": "Maktabda his-tuygʻularni oʻrgatish",
+   "week": "2026-12-28",
+   "text": "For most of the twentieth century, schools had one main job: to pass on knowledge. Today, however, a growing number of education systems believe that students also need to learn how to understand and manage their emotions. Lessons in so-called \"social and emotional learning\" teach children to recognise stress, resolve conflicts peacefully and ask for help when they need it. Supporters point to research suggesting that such programmes can reduce bullying and improve concentration. A student who is anxious about problems at home, they argue, cannot focus on algebra, no matter how good the teacher is. Some schools have introduced short daily \"check-ins\", in which pupils rate their mood on a simple scale so that teachers can notice who might be struggling. Critics are less enthusiastic. They worry that already crowded timetables leave little room for extra subjects, and that teachers are not trained psychologists. Others feel that discussing emotions is mainly the responsibility of families, not the state. Perhaps the most realistic approach lies somewhere in between: rather than adding a separate subject, schools can build emotional skills into existing lessons, for example through group projects, literature discussions and sport.",
+   "q": [
+    {
+     "q": "What is the main aim of social and emotional learning?",
+     "o": [
+      "to replace maths lessons",
+      "to help students understand and manage emotions",
+      "to train teachers as psychologists",
+      "to give students more homework"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is a 'check-in'?",
+     "o": [
+      "a short daily rating of pupils' mood",
+      "a test at the end of term",
+      "a meeting with parents",
+      "a visit to a psychologist"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does the writer suggest at the end?",
+     "o": [
+      "Families should teach all emotional skills.",
+      "Schools should add a new separate subject.",
+      "Emotional skills should be part of existing lessons.",
+      "Schools should stop group projects."
+     ],
+     "a": 2
+    }
+   ],
+   "w": [
+    "manage emotions|his-tuygʻularni boshqarmoq",
+    "resolve conflicts|nizolarni hal qilmoq",
+    "bullying|tazyiq, zoʻravonlik",
+    "timetable|dars jadvali",
+    "struggle|qiynalmoq"
+   ]
+  },
+  {
+   "id": "dgw20261228-b2l1",
+   "level": "B2",
+   "kind": "l",
+   "t": "Are We Ready for an Earthquake?",
+   "uz": "Zilzilaga tayyormizmi?",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Did you hear that our school is having an earthquake drill next week?"
+    ],
+    [
+     "B",
+     "Yes, the head teacher mentioned it. Honestly, I think these drills are a bit of a waste of time."
+    ],
+    [
+     "A",
+     "Really? Tashkent was almost destroyed by an earthquake in 1966, and the whole region is still seismically active."
+    ],
+    [
+     "B",
+     "I know, but nothing serious has happened for years. People just laugh and walk outside slowly."
+    ],
+    [
+     "A",
+     "That's exactly why we need to practise. Experts say most injuries happen because people panic, not because buildings collapse immediately."
+    ],
+    [
+     "B",
+     "So what are we supposed to do?"
+    ],
+    [
+     "A",
+     "Drop to the floor, take cover under a strong desk and hold on until the shaking stops. Then leave the building calmly using the evacuation route."
+    ],
+    [
+     "B",
+     "What about at home? My family has never talked about it."
+    ],
+    [
+     "A",
+     "You should. Agree on a meeting point outside, keep a torch and some water in an emergency bag, and make sure heavy shelves are fixed to the wall."
+    ],
+    [
+     "B",
+     "I suppose that's not very expensive or difficult."
+    ],
+    [
+     "A",
+     "Not at all. Preparedness is mostly about habits, not money."
+    ],
+    [
+     "B",
+     "All right, you've convinced me. I'll take the drill seriously this time."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is B's opinion at the start?",
+     "o": [
+      "Drills are a waste of time.",
+      "Drills are too dangerous.",
+      "Drills should happen every day.",
+      "Drills are only for teachers."
+     ],
+     "a": 0
+    },
+    {
+     "q": "According to experts, why do most injuries happen?",
+     "o": [
+      "Buildings are too old.",
+      "People panic.",
+      "There are no hospitals nearby.",
+      "Desks are not strong enough."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does A recommend for the home?",
+     "o": [
+      "moving to a new flat",
+      "buying expensive equipment",
+      "agreeing on a meeting point and preparing an emergency bag",
+      "sleeping outside"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-b2l2",
+   "level": "B2",
+   "kind": "l",
+   "t": "Why Traditions Matter",
+   "uz": "Nega anʼanalar muhim",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "I was reading about why people repeat the same holiday traditions every year. Apparently, there's a whole science behind it."
+    ],
+    [
+     "B",
+     "What do you mean? Isn't it just habit?"
+    ],
+    [
+     "A",
+     "Partly, but anthropologists say rituals actually bring people closer. When a family does something together in the same way every year, it creates a shared identity."
+    ],
+    [
+     "B",
+     "Like making sumalak at Navruz. My grandmother insists that everyone stirs the pot, even the little kids."
+    ],
+    [
+     "A",
+     "Exactly. Taking turns, staying up all night, singing — it's a bit tiring, but that's part of the point. Shared effort makes the experience feel meaningful."
+    ],
+    [
+     "B",
+     "I never thought of it that way. I just thought it was fun."
+    ],
+    [
+     "A",
+     "Fun is important too. But researchers also found that rituals reduce anxiety. When life feels uncertain, a familiar routine gives people a sense of control."
+    ],
+    [
+     "B",
+     "That makes sense. After my grandfather died, keeping his traditions made us feel he was still with us."
+    ],
+    [
+     "A",
+     "That's a really good example. Some psychologists even recommend that new families invent their own small traditions."
+    ],
+    [
+     "B",
+     "Maybe I'll suggest one for New Year — everyone writes one wish, and we read them together next December."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What do anthropologists say about rituals?",
+     "o": [
+      "They bring people closer.",
+      "They are only for children.",
+      "They are disappearing quickly.",
+      "They are a waste of money."
+     ],
+     "a": 0
+    },
+    {
+     "q": "Why does B's grandmother want everyone to stir the pot?",
+     "o": [
+      "It cooks faster.",
+      "It is part of a shared effort.",
+      "The pot is very heavy.",
+      "It is a competition."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What tradition does B want to start?",
+     "o": [
+      "making sumalak at New Year",
+      "visiting relatives every week",
+      "writing wishes and reading them a year later",
+      "singing all night"
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-b2s1",
+   "level": "B2",
+   "kind": "s",
+   "t": "Should Schools Teach Emotional Skills?",
+   "uz": "Maktablar hissiy koʻnikmalarni oʻrgatishi kerakmi?",
+   "week": "2026-12-28",
+   "q": "Some people think schools should teach students how to manage stress and emotions. Do you agree? Give arguments for and against.",
+   "f": [
+    "There are strong arguments in favour of ...",
+    "On the other hand, critics argue that ...",
+    "A good example of this is ...",
+    "On balance, I believe ..."
+   ],
+   "m": "There are strong arguments in favour of teaching emotional skills at school. Many teenagers feel serious stress before exams, and if they do not know how to deal with it, their results and health can suffer. A good example of this is the period before university entrance tests, when some students hardly sleep. Lessons on breathing techniques, time management and asking for help could make a real difference. On the other hand, critics argue that the timetable is already overloaded and that teachers are not psychologists. They also believe that families should be responsible for emotional education. On balance, I believe schools should play a role, but not through a separate subject. Instead, trained counsellors and short sessions within existing lessons could support students without adding extra pressure."
+  },
+  {
+   "id": "dgw20261228-b2s2",
+   "level": "B2",
+   "kind": "s",
+   "t": "Living Near Your Parents",
+   "uz": "Ota-onaga yaqin yashash",
+   "week": "2026-12-28",
+   "q": "Is it better for adult children to live near their parents, or to move to another city for work? Discuss both sides.",
+   "f": [
+    "In Uzbek culture, ...",
+    "The main advantage of living nearby is ...",
+    "However, moving away can ...",
+    "Personally, I would ..."
+   ],
+   "m": "In Uzbek culture, it is traditional for at least one son to stay with his parents, and many families still follow this custom. The main advantage of living nearby is mutual support: grandparents can help with childcare, and adult children can look after their parents when they become older or ill. It also means that families can celebrate holidays and share everyday meals. However, moving away can open up far better opportunities. Salaries in Tashkent or abroad are often much higher than in small towns, and some careers are simply not available at home. Personally, I would like to study and work in a big city for several years to gain experience, and then return closer to my family, perhaps by starting a business in my hometown."
+  },
+  {
+   "id": "dgw20261228-c1r1",
+   "level": "C1",
+   "kind": "r",
+   "t": "Seeing Through Wood",
+   "uz": "Shaffof yogʻoch",
+   "week": "2026-12-28",
+   "text": "For centuries, wood has been one of humanity's most versatile materials, yet it has always had obvious limitations. It burns, it rots, and, of course, you cannot see through it. Over the past decade, however, materials scientists have been quietly reinventing it. By chemically removing lignin, the substance that gives wood its brown colour and rigidity, and filling the remaining cellulose framework with other compounds, laboratories have produced sheets of wood that are almost as clear as glass. The appeal is easy to understand. Transparent wood is lighter than glass, far less likely to shatter, and a better insulator, which means that windows made from it could help buildings retain heat in winter and stay cooler in summer. Because it is derived from fast-growing trees, it could also reduce our dependence on energy-intensive materials such as glass, plastic and aluminium, whose production generates substantial carbon emissions. Nevertheless, enthusiasm should be tempered by realism. Most processes still rely on harsh chemicals, and many have only been demonstrated on samples a few centimetres wide. Scaling them up to produce affordable, durable panels for real buildings will require years of further research and investment. There are also questions about how such materials can be recycled at the end of their life. Even so, the research illustrates a broader shift in engineering: instead of extracting ever more minerals from the ground, scientists are increasingly asking how renewable biological materials can be redesigned to meet modern demands.",
+   "q": [
+    {
+     "q": "What is lignin responsible for?",
+     "o": [
+      "wood's transparency",
+      "wood's brown colour and rigidity",
+      "wood's ability to burn",
+      "wood's light weight"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Which is NOT mentioned as an advantage of transparent wood?",
+     "o": [
+      "It is lighter than glass.",
+      "It is a better insulator.",
+      "It is cheaper than plastic.",
+      "It is less likely to shatter."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What broader trend does the final part of the text describe?",
+     "o": [
+      "redesigning renewable biological materials",
+      "mining more minerals",
+      "returning to traditional building methods",
+      "replacing all glass with plastic"
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "versatile|koʻp qirrali",
+    "rigidity|qattiqlik",
+    "insulator|izolyator",
+    "temper|yumshatmoq, cheklamoq",
+    "extract|qazib olmoq"
+   ]
+  },
+  {
+   "id": "dgw20261228-c1r2",
+   "level": "C1",
+   "kind": "r",
+   "t": "Preventing Diabetes: Diet Is Not Enough",
+   "uz": "Diabetning oldini olish: faqat parhez yetarli emas",
+   "week": "2026-12-28",
+   "text": "Type 2 diabetes is often described as a disease of modern lifestyles, and Central Asia is no exception. As diets have shifted towards white bread, sugary drinks and fried food, and as more people work at desks rather than in fields, doctors across the region have reported a steady rise in cases. The good news is that the condition is, to a large extent, preventable. For years, public health campaigns have focused primarily on what people eat. Traditional diets rich in vegetables and pulses have been promoted as protective, and there is solid evidence for their benefits. Recent large-scale trials, however, suggest that food alone may not be sufficient. When healthy eating is combined with a moderate reduction in calories, regular physical activity and professional support, the risk of developing diabetes falls considerably further than with diet changes in isolation. This finding has important implications for policy. Telling people to \"eat better\" is relatively cheap; providing access to nutritionists, safe places to exercise and long-term follow-up is not. Critics also point out that healthy food is often more expensive than processed alternatives, which places low-income families at a disadvantage. Ultimately, preventing diabetes may depend less on individual willpower than on whether cities, workplaces and schools make the healthy choice the easy one, through affordable fresh produce, well-lit parks and opportunities for daily movement.",
+   "q": [
+    {
+     "q": "Why have diabetes cases risen in the region, according to the text?",
+     "o": [
+      "Doctors test more people than before.",
+      "Diets and working habits have changed.",
+      "People eat too many vegetables.",
+      "The population has become younger."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What do recent trials suggest?",
+     "o": [
+      "Diet alone is enough to prevent diabetes.",
+      "Exercise is more important than diet.",
+      "Combining diet, fewer calories, activity and support works better.",
+      "Professional support has no effect."
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the writer's main conclusion?",
+     "o": [
+      "Prevention depends largely on making healthy choices easy.",
+      "Individuals simply need more willpower.",
+      "Processed food should be banned.",
+      "Nutritionists are too expensive to be useful."
+     ],
+     "a": 0
+    }
+   ],
+   "w": [
+    "preventable|oldini olsa boʻladigan",
+    "pulses|dukkaklilar",
+    "in isolation|alohida holda",
+    "implications|oqibatlar, taʼsir",
+    "willpower|iroda kuchi"
+   ]
+  },
+  {
+   "id": "dgw20261228-c1l1",
+   "level": "C1",
+   "kind": "l",
+   "t": "How Many Friends Do We Need?",
+   "uz": "Bizga nechta doʻst kerak?",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "I listened to a fascinating podcast about friendship yesterday. Did you know researchers are trying to work out the ideal number of friends?"
+    ],
+    [
+     "B",
+     "That sounds a bit absurd. Surely it depends on the person."
+    ],
+    [
+     "A",
+     "That's actually their conclusion. Some people thrive with one or two very close friends, while others need a wide circle of acquaintances to feel connected."
+    ],
+    [
+     "B",
+     "I'm definitely the first type. Big groups exhaust me."
+    ],
+    [
+     "A",
+     "Same here. But the interesting part was that most people seem to need a mix of both. Close friends provide emotional support, whereas casual acquaintances give you new information and a sense of belonging to a community."
+    ],
+    [
+     "B",
+     "Like the neighbours you chat to at the bazaar but would never tell a secret to."
+    ],
+    [
+     "A",
+     "Exactly. And apparently loneliness isn't really about the number of people you know. It's the gap between the relationships you have and the ones you want."
+    ],
+    [
+     "B",
+     "So someone with hundreds of followers online could still feel lonely."
+    ],
+    [
+     "A",
+     "Very much so. The researcher suggested thinking about your own friendship style instead of comparing yourself with others."
+    ],
+    [
+     "B",
+     "That's reassuring, actually. I always felt slightly guilty for not being more sociable."
+    ],
+    [
+     "A",
+     "Well, according to the research, there's no single right way to be a friend. What matters is that the relationships you do have are reliable and mutual."
+    ],
+    [
+     "B",
+     "Mutual meaning both people put in effort?"
+    ],
+    [
+     "A",
+     "Right. A friendship where only one person ever calls tends not to last."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is the researchers' conclusion about the ideal number of friends?",
+     "o": [
+      "Everyone needs at least ten friends.",
+      "It depends on the person.",
+      "Two friends is the ideal number.",
+      "Online friends count more."
+     ],
+     "a": 1
+    },
+    {
+     "q": "According to A, what is loneliness really about?",
+     "o": [
+      "the gap between the relationships you have and want",
+      "living alone",
+      "having few followers online",
+      "not having a family"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What does 'mutual' mean in this conversation?",
+     "o": [
+      "Friends live near each other.",
+      "Friends share the same hobbies.",
+      "Friends are the same age.",
+      "Both people put in effort."
+     ],
+     "a": 3
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-c1l2",
+   "level": "C1",
+   "kind": "l",
+   "t": "Cutting Energy Use at Home",
+   "uz": "Uyda energiyani tejash",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Our electricity bill was much higher this month. My father says we have to start saving energy."
+    ],
+    [
+     "B",
+     "Ours too. Winter's always the worst, with heaters running all day and everyone at home in the evenings."
+    ],
+    [
+     "A",
+     "The trouble is, I'm not sure which changes actually make a difference. Switching off lights seems almost symbolic."
+    ],
+    [
+     "B",
+     "Lighting is quite a small part, especially if you already use LED bulbs. Heating is where most of the energy goes."
+    ],
+    [
+     "A",
+     "So what would you suggest?"
+    ],
+    [
+     "B",
+     "Insulation, first of all. A lot of heat escapes through old windows and gaps under doors. Even cheap draught excluders or thick curtains can reduce losses noticeably."
+    ],
+    [
+     "A",
+     "That's easy enough. What about appliances?"
+    ],
+    [
+     "B",
+     "Old fridges are notoriously inefficient. And people underestimate standby power: televisions and chargers left plugged in all night."
+    ],
+    [
+     "A",
+     "I'm guilty of that. I leave my laptop charging constantly."
+    ],
+    [
+     "B",
+     "Most of us do. Another idea is shifting heavy usage, like the washing machine, to times when demand is lower, if your tariff rewards that."
+    ],
+    [
+     "A",
+     "Do you think individuals can really make an impact, though? Isn't it the government's job to build renewable power stations?"
+    ],
+    [
+     "B",
+     "Both matter. Large-scale renewable energy is essential, but if millions of households waste less, the country needs fewer new power stations in the first place."
+    ],
+    [
+     "A",
+     "Fair point. I'll start with the curtains and the chargers, then, and see whether next month's bill is any lower."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Where does most household energy go in winter, according to B?",
+     "o": [
+      "lighting",
+      "heating",
+      "cooking",
+      "washing machines"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is 'standby power'?",
+     "o": [
+      "energy used by devices left plugged in",
+      "energy from solar panels",
+      "energy used for heating water",
+      "energy lost through windows"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is B's view on who should save energy?",
+     "o": [
+      "Only the government is responsible.",
+      "Only individuals can make an impact.",
+      "Both individuals and large-scale renewables matter.",
+      "Saving energy makes no difference."
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-c1s1",
+   "level": "C1",
+   "kind": "s",
+   "t": "Preparing for Disasters That May Never Come",
+   "uz": "Kelmasligi mumkin boʻlgan ofatlarga tayyorgarlik",
+   "week": "2026-12-28",
+   "q": "Governments should spend more money preparing for natural disasters, even if nothing has happened for many years. Do you agree? Give arguments on both sides and your opinion.",
+   "f": [
+    "It could be argued that ...",
+    "Those who disagree would point out that ...",
+    "A case in point is ...",
+    "Weighing up both sides, I am convinced that ..."
+   ],
+   "m": "It could be argued that spending money on disasters that may never happen is a poor use of limited budgets. Those who disagree with greater spending would point out that hospitals, schools and roads need investment right now, and voters rarely reward politicians for preventing something invisible. However, the cost of being unprepared is far higher. A case in point is the 1966 Tashkent earthquake, which destroyed a large part of the city; experts warn that the region remains seismically active. Strengthening old buildings, training rescue teams and running regular drills are relatively cheap compared with rebuilding entire neighbourhoods. Moreover, preparedness saves lives in the first critical hours, when outside help has not yet arrived and ordinary people must rescue each other. Weighing up both sides, I am convinced that governments should invest steadily in preparedness, but they should combine it with public education, because a well-informed population is the most effective protection of all."
+  },
+  {
+   "id": "dgw20261228-c1s2",
+   "level": "C1",
+   "kind": "s",
+   "t": "Why Families Spend Less Time Together",
+   "uz": "Nega oilalar birga kamroq vaqt oʻtkazmoqda",
+   "week": "2026-12-28",
+   "q": "Families today spend less time together than in the past. What are the causes, and is this a serious problem?",
+   "f": [
+    "There are several reasons for this trend. Firstly, ...",
+    "Another contributing factor is ...",
+    "Some would argue that this is not necessarily negative, since ...",
+    "In my view, the real issue is ..."
+   ],
+   "m": "There are several reasons for this trend. Firstly, economic pressure means that many parents work long hours, and in Uzbekistan a significant number travel abroad for seasonal work, sometimes for months. Another contributing factor is technology: even when everyone is at home, each person may be absorbed in a separate screen. Children's timetables have also become busier, with tutoring centres and courses filling their evenings. Some would argue that this is not necessarily negative, since parents who work hard are investing in their children's future, and teenagers need independence. In my view, however, the real issue is not the quantity of time but its quality. Twenty minutes of genuine conversation over dinner may be worth more than a whole evening in front of the television. Therefore, families should protect small daily rituals, such as eating together or a weekly visit to grandparents, and employers could help by offering more flexible working hours."
+  },
+  {
+   "id": "dgw20261228-c2r1",
+   "level": "C2",
+   "kind": "r",
+   "t": "The Economics of Trust",
+   "uz": "Ishonch iqtisodiyoti",
+   "week": "2026-12-28",
+   "text": "Economists have long recognised that trust is a form of capital, even though it never appears on a balance sheet. In societies where people can rely on strangers to honour agreements, transactions are cheaper and faster: contracts can be shorter, fewer lawyers are needed, and businesses are more willing to invest. Where trust is scarce, by contrast, every exchange is surrounded by costly precautions, and economic activity tends to remain confined to family networks. What is less well understood is how trust is built, and how quickly it can be squandered. Surveys across many countries suggest that confidence in institutions, from parliaments to the press, has been eroding for decades. Commentators frequently blame social media, which rewards outrage and allows misinformation to circulate with unprecedented speed. Yet the decline began well before the internet, which implies deeper causes, such as widening inequality and a perception that elites play by different rules. Paradoxically, people who distrust institutions do not necessarily become sceptical in general. Instead, they often transfer their confidence to alternative sources: charismatic influencers, close-knit online communities or, increasingly, conversational AI systems that seem neutral and endlessly patient. This shift raises a troubling possibility: credibility may be awarded less on the basis of accuracy than on the basis of tone and familiarity. Rebuilding trust, therefore, is unlikely to be achieved through fact-checking alone. It requires institutions that are transparent about their mistakes, consistent in applying rules, and visibly responsive to ordinary citizens. Trust, in other words, is earned through conduct, not demanded through communication.",
+   "q": [
+    {
+     "q": "Why does the writer call trust 'a form of capital'?",
+     "o": [
+      "It can be bought and sold.",
+      "It makes economic exchanges cheaper and faster.",
+      "It appears on company balance sheets.",
+      "It is mainly found in families."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does the writer suggest about the decline in trust?",
+     "o": [
+      "It started only with social media.",
+      "It has now stopped.",
+      "It has deeper causes than the internet.",
+      "It affects only parliaments."
+     ],
+     "a": 2
+    },
+    {
+     "q": "According to the text, how can trust be rebuilt?",
+     "o": [
+      "mainly through fact-checking",
+      "through better advertising",
+      "by limiting social media",
+      "through transparent and consistent conduct"
+     ],
+     "a": 3
+    }
+   ],
+   "w": [
+    "squander|isrof qilmoq, boy bermoq",
+    "erode|yemirilmoq, susaymoq",
+    "unprecedented|misli koʻrilmagan",
+    "paradoxically|gʻalati tarzda, paradoksal ravishda",
+    "conduct|xatti-harakat, faoliyat"
+   ]
+  },
+  {
+   "id": "dgw20261228-c2r2",
+   "level": "C2",
+   "kind": "r",
+   "t": "Remaking the Classics",
+   "uz": "Klassik asarlarni qayta yaratish",
+   "week": "2026-12-28",
+   "text": "Every few years, a beloved novel returns to our screens in a new form, and the reaction is almost always divided. Devoted readers scrutinise each casting decision, while critics debate whether yet another adaptation is a creative necessity or simply a cash grab. The controversy reveals something important about how cultures relate to their stories. Defenders of frequent adaptation argue that every generation deserves to encounter classic narratives in a language and visual style that speaks to it. A film made forty years ago may feel slow or dated to teenagers raised on streaming platforms, and a fresh version can lead them back to the original text. Moreover, longer formats such as multi-season television series allow writers to include subplots and minor characters that earlier, shorter films were forced to cut, making them arguably more faithful to the source material. Sceptics, however, contend that the entertainment industry's reliance on familiar titles reflects commercial caution rather than artistic ambition. When studios invest enormous budgets in proven stories, original projects by unknown writers struggle to find funding, and cultural diversity suffers. There is also a risk that the latest adaptation becomes the definitive version in the public imagination, overshadowing the book itself. Uzbek literature offers an interesting test case. Works by Abdulla Qodiriy or Cho'lpon have been adapted for stage and screen, yet many young people know them chiefly from school syllabuses. A carefully made modern series could revive interest, provided that it respects the spirit of the original rather than merely exploiting its name.",
+   "q": [
+    {
+     "q": "According to defenders, what is one benefit of longer TV series?",
+     "o": [
+      "They can include subplots that films had to cut.",
+      "They are cheaper to produce.",
+      "They attract famous actors.",
+      "They replace the need to read the book."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is one concern of sceptics?",
+     "o": [
+      "Adaptations are too faithful to the books.",
+      "Original projects struggle to find funding.",
+      "Teenagers do not watch television.",
+      "Books are becoming too expensive."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What condition does the writer give for a modern Uzbek series?",
+     "o": [
+      "It must be filmed abroad.",
+      "It must use only young actors.",
+      "It should respect the spirit of the original.",
+      "It should change the ending."
+     ],
+     "a": 2
+    }
+   ],
+   "w": [
+    "scrutinise|sinchiklab tekshirmoq",
+    "adaptation|ekranlashtirish, moslashtirish",
+    "overshadow|soya solmoq",
+    "exploit|oʻz manfaatiga foydalanmoq",
+    "definitive|yakuniy, mukammal"
+   ]
+  },
+  {
+   "id": "dgw20261228-c2l1",
+   "level": "C2",
+   "kind": "l",
+   "t": "Who Owns the Past?",
+   "uz": "Oʻtmish kimga tegishli?",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Did you see the news about that huge mosaic found in northern Greece, at the school where Aristotle supposedly taught Alexander?"
+    ],
+    [
+     "B",
+     "I did. It's extraordinary, but I couldn't help wondering how much of the excitement is about archaeology and how much is about national pride."
+    ],
+    [
+     "A",
+     "That's a rather cynical way of looking at it."
+    ],
+    [
+     "B",
+     "Perhaps, but heritage is never politically neutral. Governments love discoveries that support a particular version of history, because they strengthen national identity and, frankly, attract tourists."
+    ],
+    [
+     "A",
+     "Surely that's true everywhere, including here. Samarkand and Bukhara are central to how Uzbekistan presents itself to the world."
+    ],
+    [
+     "B",
+     "Absolutely, and I'm not saying that's wrong. Tourism funds conservation, and pride in one's heritage can be healthy. My concern is when the narrative becomes more important than the evidence."
+    ],
+    [
+     "A",
+     "Could you give an example?"
+    ],
+    [
+     "B",
+     "Well, archaeologists sometimes face pressure to interpret ambiguous findings in a way that flatters the present-day nation, even though ancient peoples didn't think in terms of modern borders at all."
+    ],
+    [
+     "A",
+     "The Silk Road is a good illustration of that, I suppose. Those cities were multilingual, multi-religious trading hubs."
+    ],
+    [
+     "B",
+     "Exactly. Their real legacy is exchange and mixture, not purity. Ironically, that's a far more interesting story to tell visitors."
+    ],
+    [
+     "A",
+     "So you'd like museums to emphasise connections rather than ownership?"
+    ],
+    [
+     "B",
+     "Precisely. And to involve local communities, not just experts and officials. People who live near a site often have knowledge and memories that never appear in official reports."
+    ],
+    [
+     "A",
+     "There's also the question of who actually profits from heritage tourism."
+    ],
+    [
+     "B",
+     "Indeed. If local residents see no benefit, they have little reason to protect the site."
+    ]
+   ],
+   "q": [
+    {
+     "q": "What is B's first concern about the mosaic discovery?",
+     "o": [
+      "It may be a fake.",
+      "The excitement may be partly about national pride.",
+      "It will be damaged by tourists.",
+      "It is not really very old."
+     ],
+     "a": 1
+    },
+    {
+     "q": "According to B, what was the real legacy of Silk Road cities?",
+     "o": [
+      "military power",
+      "religious purity",
+      "exchange and mixture",
+      "modern borders"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Why does B think local residents should benefit from tourism?",
+     "o": [
+      "Otherwise they have little reason to protect the site.",
+      "They own the land legally.",
+      "They are the best tour guides.",
+      "They pay for the museums."
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-c2l2",
+   "level": "C2",
+   "kind": "l",
+   "t": "Should Electricity Cost More at Peak Times?",
+   "uz": "Elektr energiyasi eng band soatlarda qimmatroq boʻlishi kerakmi?",
+   "week": "2026-12-28",
+   "script": [
+    [
+     "A",
+     "Have you heard the proposal to introduce time-of-use electricity pricing, with higher rates in the evening peak and cheaper ones at night?"
+    ],
+    [
+     "B",
+     "I have, and I'm rather torn. In principle it makes perfect economic sense."
+    ],
+    [
+     "A",
+     "Because it spreads demand more evenly?"
+    ],
+    [
+     "B",
+     "Yes. If people run washing machines overnight, the grid doesn't need to build expensive extra capacity just to cope with a few peak hours. Countries that have tried it have seen noticeable reductions in peak load."
+    ],
+    [
+     "A",
+     "But who actually benefits? Wealthier households with smart appliances and flexible jobs can shift their consumption easily. A family that cooks dinner at seven because that's when everyone gets home from work can't."
+    ],
+    [
+     "B",
+     "That's precisely my reservation. Unless it's carefully designed, the policy risks being regressive, penalising exactly those with the least room to adapt."
+    ],
+    [
+     "A",
+     "Could you protect them somehow?"
+    ],
+    [
+     "B",
+     "There are options: a guaranteed low-price allowance for basic needs, or making the scheme voluntary at first so people can compare bills before committing."
+    ],
+    [
+     "A",
+     "Voluntary schemes tend to attract only those who'd gain anyway, though."
+    ],
+    [
+     "B",
+     "True, which is why transparency matters. People need clear, comprehensible information, not a bill full of technical jargon."
+    ],
+    [
+     "A",
+     "And realistically, behaviour change takes time. Habits around meals and family routines are deeply ingrained."
+    ],
+    [
+     "B",
+     "Absolutely. I'd argue the policy works best alongside investment in insulation and efficient appliances, so that households consume less overall, not merely at different times."
+    ],
+    [
+     "A",
+     "So, a useful tool, but not a solution on its own. Policymakers should be honest about that from the start."
+    ],
+    [
+     "B",
+     "That's a fair summary."
+    ]
+   ],
+   "q": [
+    {
+     "q": "Why does time-of-use pricing make economic sense, according to B?",
+     "o": [
+      "It makes electricity free at night.",
+      "It reduces the need to build extra capacity for peak hours.",
+      "It increases government income.",
+      "It encourages people to use more energy."
+     ],
+     "a": 1
+    },
+    {
+     "q": "What does 'regressive' mean in this context?",
+     "o": [
+      "It harms those with the least ability to adapt.",
+      "It reduces pollution.",
+      "It returns prices to old levels.",
+      "It benefits poorer families most."
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the speakers' final conclusion?",
+     "o": [
+      "The policy should be rejected completely.",
+      "The policy should be compulsory immediately.",
+      "It is useful but not enough on its own.",
+      "Only insulation matters."
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "dgw20261228-c2s1",
+   "level": "C2",
+   "kind": "s",
+   "t": "Who Do We Trust Now?",
+   "uz": "Endi kimga ishonamiz?",
+   "week": "2026-12-28",
+   "q": "Many people now trust influencers and AI chatbots more than doctors, scientists or journalists. Why might this be happening, and what are the consequences?",
+   "f": [
+    "This phenomenon can be attributed to ...",
+    "What makes this particularly concerning is ...",
+    "It would be simplistic, however, to ...",
+    "Ultimately, rebuilding trust will require ..."
+   ],
+   "m": "This phenomenon can be attributed to several overlapping factors. Experts often communicate in cautious, technical language, whereas influencers speak informally and appear to share their followers' everyday concerns, which creates a sense of intimacy. Chatbots, meanwhile, are available at any hour and never seem impatient, so people may perceive them as neutral advisers. What makes this particularly concerning is that credibility is increasingly awarded on the basis of tone rather than accuracy. A confident influencer recommending an untested diet can reach millions within hours, while a careful correction from a doctor attracts little attention. It would be simplistic, however, to blame ordinary people for this shift. Institutions have sometimes made mistakes and been reluctant to admit them, which understandably damages confidence. Ultimately, rebuilding trust will require experts to communicate more openly and accessibly, schools to teach critical evaluation of sources, and platforms to take responsibility for what their algorithms promote. In the long run, a society in which nobody knows whom to believe becomes easier to manipulate and harder to govern. Trust cannot be ordered; it has to be earned again."
+  },
+  {
+   "id": "dgw20261228-c2s2",
+   "level": "C2",
+   "kind": "s",
+   "t": "Screen Adaptations and Reading",
+   "uz": "Ekranlashtirish va kitob oʻqish",
+   "week": "2026-12-28",
+   "q": "Some people say film and TV adaptations encourage young people to read classic books, while others think they replace reading altogether. Discuss both views and give your opinion.",
+   "f": [
+    "Proponents of adaptations maintain that ...",
+    "Conversely, there is a legitimate concern that ...",
+    "From my own experience, ...",
+    "All things considered, I would contend that ..."
+   ],
+   "m": "Proponents of adaptations maintain that a well-made series can act as a gateway to literature. A teenager who enjoys a screen version of a historical novel may become curious about the details the director omitted and pick up the book itself. Adaptations can also make demanding texts more accessible by visualising unfamiliar settings, such as nineteenth-century Tashkent. Conversely, there is a legitimate concern that, for many viewers, the adaptation becomes a substitute rather than an introduction. Watching a story requires far less concentration than reading it, and the director's interpretation can quietly replace the reader's own imagination. From my own experience, the effect depends heavily on guidance. When our literature teacher showed us an extract from a film of 'O'tkan kunlar' and then asked us to compare it with the novel, the whole class became interested in the differences. All things considered, I would contend that adaptations encourage reading only when they are treated as a starting point for discussion, not as the final word on a work. Teachers and parents, therefore, have a crucial role in turning passive viewers into curious readers."
+  }
+ ]
+}
