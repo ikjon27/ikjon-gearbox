@@ -105,32 +105,43 @@
       .then(function(o){ if(!o.ok){ var e = new Error(o.error || "Server error"); e.status = o.status; throw e; } return o.data; });
   }
 
+  var STALL = 90000; try{ var sq = +new URLSearchParams(location.search).get("stall"); if(sq && /^http:\/\/localhost/.test(GAS)) STALL = sq; }catch(e){}
   /* download with a real progress bar (the reply is about 4/3 of the file size, as base64) */
   function apiDl(fn, args, expect, onPct){
-    var s = sess();
-    return fetch(GAS, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" }, body:JSON.stringify({ fn:fn, args:args || {}, token:(s && s.access_token) || "" }), redirect:"follow" })
+    var s = sess(), ctl = window.AbortController ? new AbortController() : null, wd = null;
+    function alive(){ clearTimeout(wd); if(ctl) wd = setTimeout(function(){ ctl.abort(); }, STALL); }   // nothing arrives for 90 seconds: stop and ask again
+    alive();
+    return fetch(GAS, { signal:ctl ? ctl.signal : undefined, method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" }, body:JSON.stringify({ fn:fn, args:args || {}, token:(s && s.access_token) || "" }), redirect:"follow" })
       .catch(function(){ var e = new Error("No internet connection. · Internet yo'q."); e.offline = true; throw e; })
       .then(function(r){
         if(!r.body || !r.body.getReader) return r.text();
         var rd = r.body.getReader(), parts = [], got = 0, dec = new TextDecoder();
-        function pump(){ return rd.read().then(function(x){ if(x.done) return parts.join("") + dec.decode(); got += x.value.length; parts.push(dec.decode(x.value, { stream:true })); if(expect) onPct(Math.min(99, Math.round(100 * got / expect))); return pump(); }); }
+        function pump(){ return rd.read().then(function(x){ alive(); if(x.done) return parts.join("") + dec.decode(); got += x.value.length; parts.push(dec.decode(x.value, { stream:true })); if(expect) onPct(Math.min(99, Math.round(100 * got / expect))); return pump(); }); }
         return pump();
       })
-      .then(function(t){ var o; try{ o = JSON.parse(t); }catch(e){ throw new Error("Download was cut off. Try again. · Yuklash uzildi."); } if(!o.ok){ var e = new Error(o.error || "Server error"); e.status = o.status; throw e; } return o.data; });
+      .then(function(t){ var o; try{ o = JSON.parse(t); }catch(e){ throw new Error("Download was cut off. Try again. · Yuklash uzildi."); } if(!o.ok){ var e = new Error(o.error || "Server error"); e.status = o.status; throw e; } return o.data; }).then(function(v){ clearTimeout(wd); return v; }, function(e){ clearTimeout(wd); throw e; });
   }
   /* big lesson files come in pieces; a piece that fails is asked for again (3 tries), the others are kept */
-  function dlParts(info, dev, mb){
-    var n = info.parts, out = [];
+  function dlParts(info, dev, mb, D){
+    var n = info.parts, out = [], K = function(i){ return "p:" + info.version + ":" + i; };
     function one(i, t){
-      return apiDl("app_get", { p_device:dev, p_part:i, p_v:info.version }, Math.round(info.size / n * 4 / 3) + 400, function(p){ var a = (i + p / 100) / n; setPct(Math.max(3, Math.round(a * 90)), mb ? (a * info.size / 1048576).toFixed(1) + " / " + mb : Math.round(a * 100) + "%"); })
-        .catch(function(e){ if(t >= 3 || (e && (e.status === 401 || /DEVICE|NEW_VERSION/.test(e.message || "")))) throw e; setPct(Math.max(3, Math.round(i / n * 90)), "Retrying… · Qayta urinilmoqda…"); return new Promise(function(r){ setTimeout(r, 1500 * t); }).then(function(){ return one(i, t + 1); }); });
+      if(D.off) return Promise.reject({ handled:true });
+      return apiDl("app_get", { p_device:dev, p_part:i, p_v:info.version }, Math.round(info.size / n * 4 / 3) + 400, function(p){ if(D.off) return; var a = (i + p / 100) / n; setPct(Math.max(3, Math.round(a * 90)), mb ? (a * info.size / 1048576).toFixed(1) + " / " + mb : Math.round(a * 100) + "%"); })
+        .catch(function(e){ if(D.off) throw { handled:true }; if(t >= 3 || (e && (e.status === 401 || /DEVICE|NEW_VERSION/.test(e.message || "")))) throw e; setPct(Math.max(3, Math.round(i / n * 90)), "Retrying… · Qayta urinilmoqda…"); return new Promise(function(r){ setTimeout(r, 1500 * t); }).then(function(){ return one(i, t + 1); }); });
     }
-    function next(i){ if(i >= n) return out; return one(i, 1).then(function(r){ var bin = atob(r.b64), a = new Uint8Array(bin.length); for(var k = 0; k < bin.length; k++) a[k] = bin.charCodeAt(k); out.push(a); return next(i + 1); }); }
-    return Promise.resolve(next(0)).then(function(list){ setPct(92, "Unpacking… · Ochilmoqda…"); return unzip(list).then(function(html){ return finish(info, list, html); }); });
+    function next(i){ if(i >= n) return out;
+      return idbGet(K(i)).then(function(had){
+        if(had && had.length){ out.push(had); return next(i + 1); }   // this piece came earlier (the phone was closed or the internet stopped)
+        return one(i, 1).then(function(r){ var bin = atob(r.b64), a = new Uint8Array(bin.length); for(var k = 0; k < bin.length; k++) a[k] = bin.charCodeAt(k); out.push(a); return cachePut(a, K(i)).then(function(){ return next(i + 1); }); });
+      }); }
+    return partsDrop(info.version).then(function(){ return next(0); }).then(function(list){ if(D.off) throw { handled:true }; setPct(92, "Unpacking… · Ochilmoqda…");
+      return unzip(list).catch(function(){ return partsDrop().then(function(){ throw new Error("The download was damaged. Try again. · Yuklash buzildi, qayta urinib ko'ring."); }); }).then(function(html){ return finish(info, list, html); }); });
   }
   function finish(info, list, html){
     setPct(97, "Saving on this phone… · Saqlanmoqda…"); var len = 0, at = 0; list.forEach(function(a){ len += a.length; }); var gz = new Uint8Array(len); list.forEach(function(a){ gz.set(a, at); at += a.length; });
-    return cachePut({ v:info.version, gz:gz }).then(function(){ keepOnPhone(); return { h:html, v:info.version }; });
+    var rec = { v:info.version, gz:gz };
+    return partsDrop().then(function(){ return cachePut(rec); }).then(function(ok){ return ok ? ok : cacheClear().then(function(){ return cachePut(rec); }); })
+      .then(function(){ keepOnPhone(); return { h:html, v:info.version }; });
   }
   /* send the file in 10 MB pieces, then publish them together */
   function putApp(buf, meta, say){
@@ -145,11 +156,13 @@
   function keepOnPhone(){ try{ if(navigator.storage && navigator.storage.persist) navigator.storage.persisted().then(function(p){ if(!p) navigator.storage.persist(); }); }catch(e){} }
   /* ---------- lessons cache (IndexedDB, this device only) ---------- */
   function db(){ return new Promise(function(res, rej){ var r = indexedDB.open("ikjon-portal", 1); r.onupgradeneeded = function(){ r.result.createObjectStore("app"); }; r.onsuccess = function(){ res(r.result); }; r.onerror = function(){ rej(r.error); }; }); }
-  function cacheRaw(){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app").objectStore("app").get("cur"); t.onsuccess = function(){ res(t.result || null); }; t.onerror = function(){ res(null); }; }); }).catch(function(){ return null; }); }
+  function cacheRaw(){ return idbGet("cur"); }
+  function partsDrop(keep){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app", "readwrite"), st = t.objectStore("app"), q = st.getAllKeys(); q.onsuccess = function(){ q.result.forEach(function(k){ if(/^p:/.test(k) && !(keep && k.indexOf("p:" + keep + ":") === 0)) st.delete(k); }); }; t.oncomplete = res; t.onerror = res; t.onabort = res; }); }).catch(function(){}); }
+  function idbGet(key){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app").objectStore("app").get(key); t.onsuccess = function(){ res(t.result || null); }; t.onerror = function(){ res(null); }; }); }).catch(function(){ return null; }); }
   function unzip(list){ return new Response(new Blob(list).stream().pipeThrough(new DecompressionStream("gzip"))).text(); }
   // the lessons are kept packed (gz): browsers refuse to keep one very long text. Copies saved by the earlier page (html) still open.
   function cacheGet(){ return cacheRaw().then(function(c){ if(!c || c.html || !c.gz) return c; return unzip([c.gz]).then(function(h){ return { v:c.v, html:h }; }, function(){ return null; }); }); }
-  function cachePut(v){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app", "readwrite"); t.objectStore("app").put(v, "cur"); t.oncomplete = res; t.onerror = res; t.onabort = res; }); }).catch(function(){}); }
+  function cachePut(v, key){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app", "readwrite"); t.objectStore("app").put(v, key || "cur"); t.oncomplete = function(){ res(true); }; t.onerror = t.onabort = function(){ res(false); }; }); }).catch(function(){ return false; }); }
   function cacheClear(){ return db().then(function(d){ return new Promise(function(res){ var t = d.transaction("app", "readwrite"); t.objectStore("app").clear(); t.oncomplete = res; t.onerror = res; t.onabort = res; }); }).catch(function(){}); }
 
   /* ---------- screens ---------- */
@@ -186,6 +199,13 @@
     var c = document.getElementById("chk"); if(c) c.onclick = function(){ start(); };
     clearInterval(pollT); if(!blocked) pollT = setInterval(function(){ if(document.visibilityState === "visible") start(true); }, 15000);
   }
+  function showRetry(msg, dl){
+    clearInterval(pollT);
+    card.innerHTML = '<h1>' + (dl ? "⏸ Download stopped · Yuklash to'xtadi" : "🔄 Let's try again · Qayta urinib ko'ramiz") + '</h1><p class="sub">' + (dl ? "You are still signed in. What has arrived is saved, so it will go on from the same place. Good Wi-Fi helps. · Siz tizimdasiz. Yuklangan qismi saqlandi, o'sha joyidan davom etadi. Yaxshi Wi-Fi yordam beradi." : "You are still signed in. Your account is fine. · Siz tizimdasiz, hisobingiz joyida.") + '</p>' +
+      (msg ? '<div class="info">' + esc(msg) + '</div>' : "") + '<button id="again">' + (dl ? "Continue · Davom ettirish" : "Try again · Qayta urinish") + '</button><button class="ghost" id="out">Sign out · Chiqish</button>';
+    document.getElementById("again").onclick = function(){ start(); }; document.getElementById("out").onclick = signOut;
+  }
+  function openSaved(){ return cacheGet().then(function(c){ return c && c.html ? { h:c.html, v:c.v } : null; }); }
   function showLoading(t, pct, sub){ card.innerHTML = '<h1>' + esc(t) + '</h1><p class="sub" id="lsub">' + esc(sub || "Getting your lessons ready… · Darslar yuklanmoqda…") + '</p><div class="bar"><i id="bar" style="width:' + (pct || 10) + '%"></i></div><p class="note" id="pct"></p>'; }
   function setPct(p, txt){ var b = document.getElementById("bar"); if(b) b.style.width = p + "%"; var n = document.getElementById("pct"); if(n) n.textContent = txt || (p + "%"); }
   var PUB = /[?&]publish=1/.test(location.search);   // learn/?publish=1: the owner can send a new file from this page
@@ -223,29 +243,47 @@
       .then(function(st){ if(st.status !== "approved"){ if(!quiet || !document.querySelector(".code")) showWait(st); throw { handled:true }; } clearInterval(pollT); return api("app_info", { p_device:dev }); })
       .then(function(info){
         if(!info || !info.version || PUB){ throw { noApp:true }; }
-        return cacheGet().then(function(c){
-          if(c && c.v === info.version && c.html) return { h:c.html, v:c.v };
+        return cacheRaw().then(function(c){
+          var have = !!(c && (c.html || c.gz)), same = have && c.v === info.version; c = null;
+          return same ? openSaved().then(function(o){ return o || fresh(false); }) : fresh(have);
+        });
+        function fresh(have){
+          var D = { off:false };   // off: the student opened the saved lessons instead of waiting
           var mb = info.size ? (info.size / 1048576).toFixed(1) + " MB" : "";
           showLoading("Downloading lessons…", 3, "One-time download" + (mb ? " · " + mb : "") + " — then the lessons work without internet. · Bir marta yuklanadi" + (mb ? " (" + mb + ")" : "") + ", keyin internetsiz ishlaydi.");
-          var expect = info.size ? Math.round(info.size * 4 / 3) + 400 : 0;
-          if(info.parts > 1) return dlParts(info, dev, mb);
-          var get = function(){ return apiDl("app_get", { p_device:dev }, expect, function(p){ setPct(Math.round(p * 0.9), (mb ? (p * info.size / 104857600).toFixed(1) + " / " + mb : p + "%")); }); };
+          return new Promise(function(done, fail){
+            if(have){   // yesterday's lessons are still on this phone: never lock the student out because of an update
+              var b = document.createElement("button"); b.className = "ghost"; b.id = "old"; b.textContent = "Open my saved lessons now · Saqlangan darslarni ochish"; card.appendChild(b);
+              b.onclick = function(){ D.off = true; openSaved().then(function(o){ if(o) done(o); else start(); }); };
+            }
+            load(D).then(function(o){ if(!D.off) done(o); }, function(e){
+              if(D.off || (e && e.handled)) return;
+              if(e && /NEW_VERSION/.test(e.message || "")) return start();
+              if(e && (e.status === 401 || /DEVICE_NOT_APPROVED/.test(e.message || ""))) return fail(e);
+              D.off = true; (have ? openSaved() : Promise.resolve(null)).then(function(o){ if(o) done(o); else showRetry(e && e.message, true); });
+            });
+          });
+        }
+        function load(D){
+          var mb = info.size ? (info.size / 1048576).toFixed(1) + " MB" : "", expect = info.size ? Math.round(info.size * 4 / 3) + 400 : 0;
+          if(info.parts > 1) return dlParts(info, dev, mb, D);
+          var get = function(){ return apiDl("app_get", { p_device:dev }, expect, function(p){ if(!D.off) setPct(Math.round(p * 0.9), (mb ? (p * info.size / 104857600).toFixed(1) + " / " + mb : p + "%")); }); };
           return get().catch(function(e){ if(e && (e.status === 401 || /DEVICE/.test(e.message || ""))) throw e; setPct(3, "Retrying… · Qayta urinilmoqda…"); return get(); }).then(function(r){
             setPct(92, "Unpacking… · Ochilmoqda…");
             var bin = atob(r.b64), a = new Uint8Array(bin.length); for(var i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
             return unzip([a]).then(function(html){ return finish(info, [a], html); });
           });
-        });
+        }
       })
       .then(boot)
       .catch(function(e){
         if(e && e.handled) return;
         if(e && e.noApp){ var d = null; try{ d = JSON.parse(ls("ikj_data") || "null"); }catch(_){}
           return api("ikj_session", { p_device:dev }).then(function(x){ if(x.me.role === "owner") showOwnerPublish(); else if(PUB){ PUB = false; start(); } else { card.innerHTML = '<h1>⏳ Almost ready</h1><p class="sub">Your account works, but IKJON hasn\'t published the lessons yet. Please try again later. · Darslar hali joylanmagan.</p><button class="ghost" id="out">Sign out</button>'; document.getElementById("out").onclick = signOut; } }).catch(function(er){ showLogin(er.message); }); }
-        if(e && e.offline){ return cacheGet().then(function(c){ if(c && c.html) boot({ h:c.html, v:c.v }); else showLogin(e.message); }); }
+        if(e && e.offline){ return cacheGet().then(function(c){ if(c && c.html) boot({ h:c.html, v:c.v }); else showRetry(e.message); }); }
         if(e && e.status === 401){ ls("ikj_sess", null); ls("ikj_data", null); return showLogin("New day — enter your passcode to continue. · Yangi kun — davom etish uchun parolni kiriting.", true); }
         if(e && /DEVICE_NOT_APPROVED/.test(e.message || "")){ cacheClear(); return start(); }
-        showLogin(e && e.message || String(e));
+        showRetry(e && e.message || String(e));
       });
   }
   function boot(o){
