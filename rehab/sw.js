@@ -1,5 +1,5 @@
-/* IKJON Joint Rehab service worker — works fully offline after first visit. Bump VERSION on every update. */
-const VERSION="ikjon-v1.17.0";
+/* IKJON Full Rehab service worker — works fully offline after first visit. Bump VERSION on every update. */
+const VERSION="ikjon-v2.0.0";
 const FILES=[
 "./",
 "index.html",

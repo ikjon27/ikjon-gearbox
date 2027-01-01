@@ -1,7 +1,7 @@
 {
-  "name": "IKJON Joint Rehab",
+  "name": "IKJON Full Rehab",
   "short_name": "IKJON",
-  "description": "Free, research-based recovery plans for 24 common sports injuries — knee, ankle, back, shoulder and more — with an injury checker, daily joint-health programmes and 113 guided exercises. Private: no account, no tracking.",
+  "description": "Free, research-based recovery plans for 31 common joint and sports injuries — knee, ankle, back, shoulder and more — with an injury checker, daily joint-health programmes and 118 animated exercises. Private: no account, no tracking.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
