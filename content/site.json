@@ -126,8 +126,8 @@
       },
       "points": [
         {
-          "en": "Joint Rehab — recovery plans for 28 injuries",
-          "uz": "Joint Rehab — 28 ta jarohat uchun tiklanish rejalari"
+          "en": "Full Rehab — recovery plans for 31 injuries",
+          "uz": "Full Rehab — 31 ta jarohat uchun tiklanish rejalari"
         },
         {
           "en": "Injury guides in English, Uzbek and Russian",
@@ -383,8 +383,8 @@
         "link": "/sport/"
       },
       {
-        "en": "Joint Rehab",
-        "uz": "Joint Rehab",
+        "en": "Full Rehab",
+        "uz": "Full Rehab",
         "link": "/rehab/"
       },
       {
@@ -473,8 +473,8 @@
             "link": "/sport/"
           },
           {
-            "en": "Joint Rehab",
-            "uz": "Joint Rehab",
+            "en": "Full Rehab",
+            "uz": "Full Rehab",
             "link": "/rehab/"
           },
           {
@@ -569,8 +569,8 @@
     "apps": [
       {
         "name": {
-          "en": "IKJON Joint Rehab",
-          "uz": "IKJON Joint Rehab"
+          "en": "IKJON Full Rehab",
+          "uz": "IKJON Full Rehab"
         },
         "text": {
           "en": "Step-by-step recovery plans after a sports injury, with exercises matched to how severe it is.",
@@ -578,8 +578,8 @@
         },
         "points": [
           {
-            "en": "28 injuries, including 5 types of groin pain",
-            "uz": "28 ta jarohat, shu jumladan chov og'rig'ining 5 turi"
+            "en": "31 injuries, including 5 types of groin pain",
+            "uz": "31 ta jarohat, shu jumladan chov og'rig'ining 5 turi"
           },
           {
             "en": "Illustrations showing the injured area",
@@ -591,8 +591,8 @@
           }
         ],
         "button": {
-          "en": "Open Joint Rehab",
-          "uz": "Joint Rehab'ni ochish",
+          "en": "Open Full Rehab",
+          "uz": "Full Rehab'ni ochish",
           "link": "/rehab/"
         },
         "image": "/brand/covers/rehab.jpg"
