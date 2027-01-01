@@ -1,10 +1,11 @@
 /* IKJON Full Rehab service worker — works fully offline after first visit. Bump VERSION on every update. */
-const VERSION="ikjon-v2.0.0";
+const VERSION="ikjon-v2.1.0";
 const FILES=[
 "./",
 "index.html",
 "privacy.html",
 "terms.html",
+"../assets/lang.js",
 "manifest.webmanifest",
 "icons/apple-touch-icon.png",
 "icons/favicon-48.png",

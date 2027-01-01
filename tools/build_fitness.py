@@ -217,6 +217,7 @@ SHELL = f"""<!doctype html>
 {APP}
 </script>
 <script>if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost")){{addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{{}}))}}</script>
+<script src="/assets/lang.js" data-own="en,uz,ru" data-app></script>
 </body>
 </html>
 """

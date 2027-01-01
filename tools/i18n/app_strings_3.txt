@@ -1,0 +1,337 @@
+Daily programme | Kundalik dastur | Ежедневная программа
+Adults need muscle-strengthening work at least # days a week and # minutes of moderate activity. This plan covers both in #–# minutes a day. | Kattalarga haftasiga kamida # kun mushak kuchaytirish va # daqiqa o‘rtacha faollik kerak. Bu reja ikkalasini kuniga #–# daqiqada qamraydi. | Взрослым нужны силовые занятия минимум # дня в неделю и # минут умеренной активности. Этот план даёт и то и другое за #–# минут в день.
+Set up your plan | Rejangizni sozlang | Настройте план
+Length | Uzunligi | Длительность
+Level | Daraja | Уровень
+Beginner | Boshlovchi | Новичок
+Regular | O‘rtacha | Средний
+Active | Faol | Активный
+Beginner: new to exercise or returning after a long break. Regular: active #–# days a week. Active: trains most days. Reps and holds grow every week; sets increase from week #. | Boshlovchi: yangi yoki uzoq tanaffusdan keyin. O‘rtacha: haftasiga #–# kun faol. Faol: deyarli har kuni shug‘ullanadi. Takrorlar va ushlab turish har hafta oshadi; setlar #-haftadan ko‘payadi. | Новичок: впервые или после долгого перерыва. Средний: активен #–# дня в неделю. Активный: тренируется почти каждый день. Повторы и удержания растут каждую неделю, подходы — с #-й недели.
+Start plan | Rejani boshlash | Начать план
+Your week | Haftangiz | Ваша неделя
+The plan repeats this #-day rhythm and gets harder each week. | Reja shu # kunlik tartibni takrorlaydi va har hafta qiyinlashadi. | План повторяет этот #-дневный ритм и усложняется каждую неделю.
+Full-body strength A | Butun tana kuchi A | Сила всего тела A
+Full-body strength B | Butun tana kuchi B | Сила всего тела B
+Mobility & core | Harakatchanlik va korpus | Подвижность и корпус
+Heart & balance | Yurak va muvozanat | Сердце и баланс
+Active cardio | Faol kardio | Активное кардио
+Rest & walk | Dam olish va yurish | Отдых и ходьба
+Strong hips, quads and calves plus good balance and landing technique protect the knees and ankles. Programmes like FIFA #+ cut lower-limb injuries substantially. | Kuchli son, son oldi va boldir, yaxshi muvozanat va to‘g‘ri qo‘nish tizza va to‘piqni himoya qiladi. FIFA #+ kabi dasturlar oyoq jarohatlarini sezilarli kamaytiradi. | Сильные бёдра и икры, хороший баланс и техника приземления защищают колени и голеностоп. Программы вроде FIFA #+ заметно снижают травмы ног.
+Leg strength | Oyoq kuchi | Сила ног
+Mobility & balance | Harakatchanlik va muvozanat | Подвижность и баланс
+Landing & agility | Qo‘nish va chaqqonlik | Приземление и ловкость
+Today | Bugun | Сегодня
+← Today | ← Bugun | ← Сегодня
+Day # of # | #-kun / # | День # из #
+Day # | #-kun | День #
+Day #, done | #-kun, bajarildi | День #, выполнен
+Mobility & balance day | Harakatchanlik va muvozanat kuni | День подвижности и баланса
+Strength day | Kuch kuni | День силы
+Conditioning day | Chidamlilik kuni | День выносливости
+Conditioning | Chidamlilik | Выносливость
+Recovery day | Tiklanish kuni | День восстановления
+Recovery | Tiklanish | Восстановление
+Start session | Mashg‘ulotni boshlash | Начать занятие
+Open plan | Rejani ochish | Открыть план
+New: train your healthy side too (optional) | Yangi: sog‘lom tomonni ham mashq qildiring (ixtiyoriy) | Новое: тренируйте и здоровую сторону (по желанию)
+In one-sided exercises, add # sets on your healthy left side. It may help your injured side keep a little strength. It does not replace your plan or speed up healing. After surgery, ask your surgeon or physio first. | Bir tomonlama mashqlarda sog‘lom chap tomonga # set qo‘shing. Bu jarohatlangan tomonga kuchni biroz saqlashga yordam berishi mumkin. U rejangiz o‘rnini bosmaydi va tuzalishni tezlashtirmaydi. Operatsiyadan keyin avval jarroh yoki fizioterapevtdan so‘rang. | В односторонних упражнениях добавьте # подхода на здоровую левую сторону. Это может помочь травмированной стороне сохранить немного силы. План это не заменяет и заживление не ускоряет. После операции сначала спросите хирурга или физиотерапевта.
+In one-sided exercises, add # sets on your healthy right side. It may help your injured side keep a little strength. It does not replace your plan or speed up healing. After surgery, ask your surgeon or physio first. | Bir tomonlama mashqlarda sog‘lom o‘ng tomonga # set qo‘shing. Bu jarohatlangan tomonga kuchni biroz saqlashga yordam berishi mumkin. U rejangiz o‘rnini bosmaydi va tuzalishni tezlashtirmaydi. Operatsiyadan keyin avval jarroh yoki fizioterapevtdan so‘rang. | В односторонних упражнениях добавьте # подхода на здоровую правую сторону. Это может помочь травмированной стороне сохранить немного силы. План это не заменяет и заживление не ускоряет. После операции сначала спросите хирурга или физиотерапевта.
+Why train the healthy side? | Nega sog‘lom tomonni mashq qildirish kerak? | Зачем тренировать здоровую сторону?
+Training one arm or leg also makes the other one a little stronger. Scientists call this | Bitta qo‘l yoki oyoqni mashq qildirish ikkinchisini ham biroz kuchaytiradi. Olimlar buni | Тренировка одной руки или ноги немного укрепляет и другую. Учёные называют это
+cross-education | cross-education deydi | перекрёстным обучением
+. In small studies, people who trained their healthy limb lost less strength in the injured one, for example while it was in a cast or after ACL surgery. | . Kichik tadqiqotlarda sog‘lom tomonini mashq qildirganlar jarohatlangan tomonda kamroq kuch yo‘qotgan, masalan, gipsda yoki ACL operatsiyasidan keyin. | . В небольших исследованиях те, кто тренировал здоровую конечность, меньше теряли силу в травмированной, например в гипсе или после операции на ПКС.
+What it can and can't do: | Nimaga yordam beradi, nimaga yo‘q: | Что это даёт и чего не даёт:
+it may help your injured side keep a little strength. It does not replace your rehab plan and does not make healing faster. | jarohatlangan tomonga kuchni biroz saqlashga yordam berishi mumkin. Tiklanish rejasi o‘rnini bosmaydi va tuzalishni tezlashtirmaydi. | может помочь травмированной стороне сохранить немного силы. Не заменяет план и не ускоряет заживление.
+Safety: | Xavfsizlik: | Безопасность:
+after surgery, ask your surgeon or physiotherapist first. Stop if your injured side hurts more. | operatsiyadan keyin avval jarroh yoki fizioterapevtdan so‘rang. Jarohatlangan tomon ko‘proq og‘risa, to‘xtang. | после операции сначала спросите хирурга или физиотерапевта. Остановитесь, если травмированная сторона болит сильнее.
+Turn on | Yoqish | Включить
+No thanks | Yo‘q, rahmat | Нет, спасибо
+You can change this any time in Privacy & settings. | Buni istalgan vaqtda Maxfiylik va sozlamalarda o‘zgartirasiz. | Это можно изменить в любое время в разделе «Конфиденциальность и настройки».
+Ready for the next step? | Keyingi qadamga tayyormisiz? | Готовы к следующему шагу?
+You reached the end of “{a}”. A {n}-second check decides if you move on or stay a little longer. | “{a}” bosqichi oxiriga yetdingiz. {n} soniyalik tekshiruv keyingi bosqichga o‘tish yoki biroz qolishni hal qiladi. | Вы дошли до конца этапа «{a}». Проверка на {n} секунд решит, идти дальше или ещё задержаться.
+Do the check | Tekshirish | Пройти проверку
+See summary | Xulosani ko‘rish | Смотреть итог
+# of # days done | # / # kun bajarildi | Выполнено # из # дней
+~# min today | bugun ~# daq | сегодня ~# мин
+~# min | ~# daq | ~# мин
+this week # of # | bu hafta # / # | на этой неделе # из #
+Started {d} | Boshlandi: {d} | Начало: {d}
+# days completed | # kun bajarildi | выполнено дней: #
+Finished | Tugadi | Завершено
+{a} (days {b}–{c}) | {a} ({b}–{c}-kunlar) | {a} (дни {b}–{c})
+Calendar | Kalendar | Календарь
+Previous # weeks | Oldingi # hafta | Предыдущие # недели
+Next # weeks | Keyingi # hafta | Следующие # недели
+Wk # | #-h | Нед. #
+Tap a day to see its workout. Orange ring = today, ✓ = done, stripes = recovery day. | Mashqlarni ko‘rish uchun kunni bosing. To‘q sariq halqa = bugun, ✓ = bajarildi, chiziqlar = tiklanish kuni. | Нажмите на день, чтобы увидеть тренировку. Оранжевое кольцо — сегодня, ✓ — выполнено, полоски — день восстановления.
+easier first weeks of phase | bosqichning yengilroq birinchi haftalari | более лёгкие первые недели этапа
+Rate pain after the session | Mashg‘ulotdan keyin og‘riqni baholang | Оцените боль после занятия
+Check the knee/joint the next morning — pain should settle | Ertasi kuni ertalab tizza/bo‘g‘imni tekshiring — og‘riq bosilishi kerak | Проверьте колено или сустав на следующее утро — боль должна утихнуть
+Keep the injured area moving through the day | Kun davomida jarohatlangan joyni harakatlantirib turing | Двигайте травмированной частью в течение дня
+Ice #–# min if swollen | Shishsa, #–# daqiqa muz qo‘ying | Лёд #–# мин, если есть отёк
+Check swelling and pain (#–#) this morning | Bugun ertalab shish va og‘riqni (#–#) tekshiring | Проверьте утром отёк и боль (#–#)
+Gentle walk only — no hard training | Faqat yengil yurish — og‘ir mashq yo‘q | Только спокойная ходьба, без тяжёлых тренировок
+Sleep #–# hours | #–# soat uxlang | Спите #–# часов
+Mark day done | Kun bajarildi deb belgilash | Отметить день выполненным
+Mark not done | Belgini olib tashlash | Снять отметку
+Do again | Yana bajarish | Повторить
+Progress rule: | O‘sish qoidasi: | Правило прогресса:
+move on to the next phase only when its goals are met and pain stays green or amber. If pain is red, repeat the last week. | maqsadlar bajarilib, og‘riq yashil yoki sariqda bo‘lsagina keyingi bosqichga o‘ting. Og‘riq qizil bo‘lsa, oxirgi haftani takrorlang. | переходите дальше, только когда цели достигнуты и боль зелёная или жёлтая. Если красная — повторите последнюю неделю.
+Stop or change plan | Rejani to‘xtatish yoki o‘zgartirish | Остановить или сменить план
+sessions | mashg‘ulot | занятий
+this week | bu hafta | на этой неделе
+avg pain (last #) | o‘rtacha og‘riq (oxirgi #) | средняя боль (последние #)
+Pain after each session | Har mashg‘ulotdan keyingi og‘riq | Боль после каждого занятия
+Chart range | Grafik oralig‘i | Период графика
+Last # | Oxirgi # | Последние #
+Last # days | Oxirgi # kun | Последние # дней
+Pain score trend, last # sessions | Og‘riq o‘zgarishi, oxirgi # mashg‘ulot | Динамика боли, последние # занятий
+start # | boshida # | в начале #
+Start vs now: | Boshida va hozir: | В начале и сейчас:
+average of your first # sessions | birinchi # mashg‘ulot o‘rtachasi | среднее первых # занятий
+→ last # sessions | → oxirgi # mashg‘ulot | → последние # занятия
+. About the same as when you started. Pain often changes slowly — look at the trend over several weeks. | . Boshlagandagi bilan deyarli bir xil. Og‘riq ko‘pincha sekin o‘zgaradi — bir necha haftalik o‘zgarishga qarang. | . Примерно как в начале. Боль часто меняется медленно — смотрите на динамику за несколько недель.
+A #-minute check every # weeks shows how you are improving — in numbers, not just pain. The first check is your starting point. | Har {2} haftada {1} daqiqalik tekshiruv yaxshilanishni faqat og‘riqda emas, raqamlarda ko‘rsatadi. Birinchi tekshiruv — boshlang‘ich nuqta. | Проверка на {1} минуты каждые {2} недели показывает улучшение в цифрах, а не только по боли. Первая проверка — ваша отправная точка.
+Set my starting point | Boshlang‘ich nuqtani belgilash | Задать отправную точку
+These checks show your own progress. They are not a medical test and do not clear you for sport or work — ask your physio or doctor. | Bu tekshiruvlar o‘z natijangizni ko‘rsatadi. Ular tibbiy sinov emas va sport yoki ishga ruxsat bermaydi — fizioterapevt yoki shifokordan so‘rang. | Эти проверки показывают ваш прогресс. Это не медицинский тест и не допуск к спорту или работе — спросите физиотерапевта или врача.
+🎯 This week | 🎯 Bu hafta | 🎯 Эта неделя
+# of # sessions this week | Bu hafta # / # mashg‘ulot | # из # занятий на этой неделе
+# of # sessions | # / # mashg‘ulot | # из # занятий
+(+# extra) — weekly goal reached. Well done. | (+# qo‘shimcha) — haftalik maqsad bajarildi. Barakalla. | (+# сверх) — цель недели достигнута. Отлично.
+# week in a row on target | # hafta ketma-ket maqsadda | недель подряд с целью: #
+# weeks in a row on target | # hafta ketma-ket maqsadda | недель подряд с целью: #
+This week: # logged, average pain #/#. Last week: # logged, average pain #/#. Your average pain is | Bu hafta: # ta yozuv, o‘rtacha og‘riq #/#. O‘tgan hafta: # ta yozuv, o‘rtacha og‘riq #/#. O‘rtacha og‘rig‘ingiz | Эта неделя: записей #, средняя боль #/#. Прошлая: записей #, средняя боль #/#. Ваша средняя боль
+lower | pastroq | ниже,
+higher | yuqoriroq | выше,
+than last week. | (o‘tgan haftaga nisbatan). | чем на прошлой неделе.
+Rest and recovery days are part of the plan — they never break your goal. A bad-day gentle session counts too. Missing a session is fine; just do the next one. | Dam olish va tiklanish kunlari — rejaning bir qismi, ular maqsadni buzmaydi. Yomon kundagi yengil mashg‘ulot ham hisobga olinadi. Bitta mashg‘ulotni o‘tkazib yuborish mumkin, keyingisini bajaring. | Дни отдыха и восстановления — часть плана и не портят цель. Мягкое занятие в плохой день тоже считается. Пропустили — ничего страшного, сделайте следующее.
+Weekly goal: | Haftalik maqsad: | Цель на неделю:
+Weekly goal | Haftalik maqsad | Цель на неделю
+Your plan has # session days a week. #–# is a good start; follow your physio if they gave you a number. | Rejangizda haftasiga # mashg‘ulot kuni bor. #–# yaxshi boshlanish; fizioterapevt aniq son aytgan bo‘lsa, unga amal qiling. | В плане # дней занятий в неделю. Для начала хватит #–#; если физиотерапевт назвал число, следуйте ему.
+Achievements | Yutuqlar | Достижения
+First session | Birinchi mashg‘ulot | Первое занятие
+Log your first session | Birinchi mashg‘ulotni yozing | Запишите первое занятие
+Goal reached | Maqsad bajarildi | Цель достигнута
+Reach your weekly goal | Haftalik maqsadga yeting | Достигните цели недели
+# steady weeks | # barqaror hafta | # стабильные недели
+Reach your goal # weeks in a row | Maqsadga # hafta ketma-ket yeting | Достигайте цели # недели подряд
+Green zone | Yashil zona | Зелёная зона
+# sessions with pain #–# | Og‘riq {2}–{3} bo‘lgan {1} mashg‘ulot | # занятий с болью #–#
+# sessions | # mashg‘ulot | # занятий
+Log # sessions | # mashg‘ulotni yozing | Запишите # занятий
+Next phase | Keyingi bosqich | Следующий этап
+Reach phase # of a plan | Rejaning #-bosqichiga yeting | Дойдите до этапа # плана
+Plan finished | Reja tugadi | План завершён
+Complete the last day of a plan | Rejaning oxirgi kunini bajaring | Выполните последний день плана
+Achievements reward steady, sensible work — never pushing through pain. | Yutuqlar barqaror, oqilona mehnat uchun — og‘riqni yengib o‘tish uchun emas. | Достижения — за ровную, разумную работу, а не за занятия через боль.
+Clear history | Tarixni tozalash | Очистить историю
+Yes, delete all | Ha, hammasini o‘chirish | Да, удалить всё
+Keep | Qoldirish | Оставить
+# short checks | # ta qisqa tekshiruv | Коротких проверок: #
+# short check | # ta qisqa tekshiruv | Короткая проверка: #
+about #–# minutes. Do them the same way each time, so you can compare. | taxminan #–# daqiqa. Solishtirish uchun har safar bir xil bajaring. | около #–# минут. Делайте одинаково каждый раз, чтобы сравнивать.
+Before you start | Boshlashdan oldin | Перед началом
+Is your pain | Og‘rig‘ingiz | Ваша боль
+right now #/# or less | hozir #/# yoki kamroqmi | сейчас #/# или меньше
+Stop any check if pain goes above #/# or feels sharp. | Og‘riq #/# dan oshsa yoki keskin bo‘lsa, tekshiruvni to‘xtating. | Прекратите проверку, если боль выше #/# или резкая.
+For balance, stand next to a wall or a sturdy chair. | Muvozanat uchun devor yoki mustahkam stul yonida turing. | Для баланса встаньте у стены или устойчивого стула.
+Yes, pain is # or less | Ha, og‘riq # yoki kamroq | Да, боль # или меньше
+No, it's higher | Yo‘q, yuqoriroq | Нет, сильнее
+Flare-ups are common during recovery. They often settle within a few days. On a bad day, swap your planned session for gentle movement instead of pushing through. | Tiklanishda og‘riq qaytalanishi tez-tez uchraydi. Ko‘pincha bir necha kunda bosiladi. Yomon kuni o‘zingizni majburlamay, mashg‘ulotni yengil harakatga almashtiring. | Обострения при восстановлении случаются часто и обычно проходят за несколько дней. В плохой день замените занятие мягким движением, не терпите через силу.
+#. Is anything new and worrying? | #. Yangi va xavotirli narsa bormi? | #. Появилось что-то новое и тревожное?
+Tick any that are new today. These are warning signs that need a doctor, not exercise. | Bugun yangi paydo bo‘lganlarini belgilang. Bular mashq emas, shifokor kerak bo‘lgan xavf belgilari. | Отметьте, что появилось сегодня. Это тревожные признаки: нужен врач, а не упражнения.
+Cannot take # steps or put any weight on it | # qadam tashlay olmaslik yoki umuman tayana olmaslik | Не могу сделать # шага или опереться
+Obvious deformity, or the joint looks out of place | Aniq shakl o‘zgarishi yoki bo‘g‘im joyidan chiqqandek | Явная деформация или сустав выглядит смещённым
+Numbness, tingling, or a cold, pale limb | Uvushish, sanchish yoki sovuq, oqargan qo‘l-oyoq | Онемение, покалывание или холодная, бледная конечность
+Fever, or the joint is hot, red and very swollen | Isitma yoki bo‘g‘im issiq, qizil va juda shishgan | Температура, или сустав горячий, красный и сильно отёк
+Severe pain at night or at rest that never eases | Kechasi yoki dam olganda hech bosilmaydigan kuchli og‘riq | Сильная боль ночью или в покое, которая не стихает
+Thigh is large, hard and swelling after a hit | Zarbadan keyin son kattalashgan, qattiq va shishib bormoqda | После удара бедро большое, твёрдое и отекает
+Night sweats or weight loss you can't explain | Kechasi terlash yoki sababsiz ozish | Ночная потливость или необъяснимая потеря веса
+A new change in how you walk or keep your balance | Yurish yoki muvozanatda yangi o‘zgarish | Новые изменения походки или равновесия
+Pain that gets worse every day instead of better | Yaxshilanish o‘rniga har kuni kuchayadigan og‘riq | Боль с каждым днём сильнее, а не слабее
+Knee locked — cannot straighten it fully | Tizza qulflangan — to‘liq yozib bo‘lmaydi | Колено заклинило — не разгибается полностью
+#. How bad is the pain right now? | #. Hozir og‘riq qanchalik kuchli? | #. Насколько сильна боль сейчас?
+# = none, # = worst. | # = yo‘q, # = eng kuchli. | # — нет, # — самая сильная.
+Pain today | Bugungi og‘riq | Боль сегодня
+What helps on a bad day | Yomon kuni nima yordam beradi | Что помогает в плохой день
+Take | Oling: | Делайте
+shorter, more frequent rests | qisqaroq va tez-tez dam | короткие и частые паузы
+rather than pushing through. | — o‘zingizni majburlamang. | — не терпите через силу.
+Keep moving gently | Yengil harakatni davom ettiring | Продолжайте мягко двигаться
+— a short walk or easy stretches. Lying down for long spells does not help, and more than # days in bed is not advised. | — qisqa yurish yoki yengil cho‘zilish. Uzoq yotish yordam bermaydi, # kundan ortiq yotish tavsiya etilmaydi. | — короткая прогулка или лёгкая растяжка. Долгое лежание не помогает; больше # дней в постели не рекомендуется.
+Use | Yordam beradi: | Используйте
+or relaxation to ease muscle tension. | yoki mushak tarangligini kamaytirish uchun bo‘shashish. | или расслабление, чтобы снять напряжение мышц.
+Build back up gradually | Asta-sekin qayting | Возвращайтесь постепенно
+. The app does this for you over your next # sessions. | . Ilova buni keyingi # mashg‘ulotda o‘zi qiladi. | . Приложение сделает это за вас в следующие # занятия.
+If it is | Agar | Если
+no better after about a week | taxminan bir haftada yaxshilanmasa | за неделю не стало лучше
+, keeps coming back, or something new appears, see a doctor or physiotherapist. | , qaytalanaversa yoki yangi narsa paydo bo‘lsa, shifokor yoki fizioterapevtga boring. | , боль возвращается или появилось что-то новое, обратитесь к врачу или физиотерапевту.
+Based on NHS advice: | NHS maslahatlari asosida: | По рекомендациям NHS:
+Cambridge University Hospitals | Cambridge University Hospitals | Cambridge University Hospitals
+Mersey Care | Mersey Care | Mersey Care
+; warning signs: | ; xavf belgilari: | ; тревожные признаки:
+Chartered Society of Physiotherapy | Chartered Society of Physiotherapy | Chartered Society of Physiotherapy
+. General guidance, not a diagnosis. | . Umumiy maslahat, tashxis emas. | . Общие рекомендации, не диагноз.
+From “{a}” to “{b}” | “{a}” → “{b}” | От «{a}» к «{b}»
+Finish “{a}” | “{a}” bosqichini yakunlash | Завершить «{a}»
+Finish the plan | Rejani yakunlash | Завершить план
+Healing does not follow a calendar. Tick what you can do today — try it gently first if you are not sure. | Tuzalish kalendarga qaramaydi. Bugun qila oladiganlaringizni belgilang — ishonchingiz komil bo‘lmasa, avval yumshoq sinab ko‘ring. | Заживление не идёт по календарю. Отметьте, что можете сегодня; если не уверены, сначала мягко попробуйте.
+# of # ticked. | # / # belgilandi. | Отмечено # из #.
+Move to the next phase | Keyingi bosqichga o‘tish | Перейти к следующему этапу
+Not yet — stay here # more days | Hali emas — yana # kun qolish | Ещё нет — остаться на # дня
+Why a check and not a date? | Nega sana emas, tekshiruv? | Почему проверка, а не дата?
+Current sports-injury guidelines advise moving on when pain, movement and strength are ready, not after a fixed number of days. People heal at different speeds. | Zamonaviy qo‘llanmalar belgilangan kunlardan keyin emas, og‘riq, harakat va kuch tayyor bo‘lganda o‘tishni maslahat beradi. Odamlar turli tezlikda tuzaladi. | Современные руководства советуют переходить, когда готовы боль, движение и сила, а не через заданное число дней. Все восстанавливаются с разной скоростью.
+Has your physio already cleared you? | Fizioterapevt allaqachon ruxsat berdimi? | Физиотерапевт уже разрешил?
+Skip this check | Tekshiruvni o‘tkazib yuborish | Пропустить проверку
+← End session | ← Mashg‘ulotni tugatish | ← Закончить занятие
+Set # of # | #-set / # | Подход # из #
+reps | takror | повторов
+Set done | Set bajarildi | Подход выполнен
+Skip exercise | Mashqni o‘tkazish | Пропустить упражнение
+Rest — next: set # | Dam — keyingi: #-set | Отдых — дальше подход #
+Rest — next: {a} | Dam — keyingi: {a} | Отдых — дальше: {a}
+Skip rest | Damni o‘tkazish | Пропустить отдых
+Start timer | Taymerni boshlash | Запустить таймер
+Pause | Pauza | Пауза
+Right side (injured) | O‘ng tomon (jarohatlangan) | Правая сторона (травма)
+Left side (injured) | Chap tomon (jarohatlangan) | Левая сторона (травма)
+Right side (healthy) | O‘ng tomon (sog‘lom) | Правая сторона (здоровая)
+Left side (healthy) | Chap tomon (sog‘lom) | Левая сторона (здоровая)
+Right side | O‘ng tomon | Правая сторона
+Left side | Chap tomon | Левая сторона
+R | O‘ | П
+L | Ch | Л
+Session complete | Mashg‘ulot tugadi | Занятие завершено
+Well done! | Barakalla! | Отлично!
+How much pain did you feel during this session? (# = none, # = worst) | Shu mashg‘ulotda qancha og‘riq sezdingiz? (# = yo‘q, # = eng kuchli) | Насколько сильной была боль? (# — нет, # — самая сильная)
+Pain score | Og‘riq bali | Оценка боли
+No pain | Og‘riq yo‘q | Нет боли
+Worst | Eng kuchli | Сильнейшая
+How hard was the session? | Mashg‘ulot qanchalik qiyin bo‘ldi? | Насколько тяжёлым было занятие?
+(optional) | (ixtiyoriy) | (по желанию)
+Difficulty | Qiyinlik | Сложность
+Too easy | Juda oson | Слишком легко
+About right | Yaxshi | В самый раз
+Too hard | Juda qiyin | Слишком тяжело
+Notes (swelling, what felt hard) | Izoh (shish, nima qiyin bo‘ldi) | Заметки (отёк, что было трудно)
+Save & complete day # | Saqlash va #-kunni yakunlash | Сохранить и завершить день #
+{a} — finished! | {a} — tugadi! | {a} — завершён!
+Great work. Start a maintenance plan to keep your joints strong. | Ajoyib. Bo‘g‘imlarni kuchli saqlash uchun qo‘llab-quvvatlash rejasini boshlang. | Отличная работа. Начните поддерживающий план, чтобы суставы оставались сильными.
+Do any of these apply? | Bulardan birortasi bormi? | Есть ли что-то из этого?
+These are warning signs that need a doctor first. | Bular avval shifokor kerak bo‘lgan xavf belgilari. | Это тревожные признаки: сначала нужен врач.
+How did it start? | Qanday boshlandi? | Как это началось?
+Suddenly — during a twist, sprint, kick or landing | To‘satdan — burilish, sprint, zarba yoki qo‘nishda | Внезапно — при повороте, спринте, ударе или приземлении
+From a hit, tackle or fall | Zarba, to‘qnashuv yoki yiqilishdan | От удара, столкновения или падения
+Slowly, over days or weeks | Sekin, kunlar yoki haftalar davomida | Медленно, за дни или недели
+Not sure | Bilmayman | Не уверен(а)
+Your age | Yoshingiz | Ваш возраст
+Under # | # dan kichik | До #
+Over # | # dan katta | Старше #
+What do you notice? Tick all that apply. | Nimalarni sezyapsiz? Mosini belgilang. | Что вы замечаете? Отметьте всё подходящее.
+Tick what you notice to see plans to look at. | Rejalarni ko‘rish uchun sezganlaringizni belgilang. | Отметьте, что замечаете, чтобы увидеть планы.
+Heard or felt a 'pop' at the moment of injury | Jarohat paytida «qirs» etgan ovoz yoki his | В момент травмы услышали или почувствовали «хлопок»
+Swelled up within a few hours | Bir necha soatda shishdi | Отекло за несколько часов
+Knee gives way when turning or changing direction | Burilganda tizza bo‘shashib ketadi | Колено подкашивается при повороте
+Catching, clicking or locking | Ilinish, qirsillash yoki qulflanish | Цепляет, щёлкает или заклинивает
+Pain on the outer side of the knee | Tizzaning tashqi tomonida og‘riq | Боль с наружной стороны колена
+Pain around or behind the kneecap | Tizza qopqog‘i atrofida yoki orqasida og‘riq | Боль вокруг или за коленной чашечкой
+Pain just below the kneecap | Tizza qopqog‘idan sal pastda og‘riq | Боль чуть ниже коленной чашечки
+Pain on stairs or squatting | Zinada yoki cho‘kkalaganda og‘riq | Боль на лестнице или при приседании
+Outer knee pain starting at the same point in every run | Har yugurishda bir xil nuqtada boshlanadigan tashqi tizza og‘rig‘i | Боль снаружи колена в одной и той же точке каждой пробежки
+Stiff after rest, eases within # min; grinding | Damdan keyin qotadi, # daqiqada bo‘shashadi; qirsillash | Скованность после покоя, проходит за # мин; хруст
+Pain when twisting or squatting deep | Burilganda yoki chuqur cho‘kkalaganda og‘riq | Боль при скручивании или глубоком приседе
+Pain when jumping or landing | Sakraganda yoki qo‘nganda og‘riq | Боль при прыжке или приземлении
+Knee was pushed inward or hit on the outside | Tizza ichkariga itarilgan yoki tashqaridan zarba olgan | Колено ушло внутрь или удар пришёлся снаружи
+Plans to look at | Ko‘rib chiqiladigan rejalar | Планы для просмотра
+Suggested plan | Taklif etilgan reja | Предложенный план
+Suggested because you ticked: {a} | Siz belgilaganlaringizga ko‘ra: {a} | Предложено, потому что вы отметили: {a}
+Open plan & check the signs | Rejani ochib, belgilarni tekshirish | Открыть план и сверить признаки
+{a} plan | {a} — reja | {a} — план
+Remember: | Eslab qoling: | Помните:
+suggestions are based only on what you ticked, and different problems can feel alike. A doctor or physio can tell you what the problem is and how serious it is — which decides the right plan and its length. | takliflar faqat belgilaganlaringizga asoslangan, turli muammolar bir xil sezilishi mumkin. Muammo nima va qanchalik og‘irligini shifokor yoki fizioterapevt aytadi — to‘g‘ri reja va uzunligi shunga bog‘liq. | предложения основаны только на ваших отметках, а разные проблемы ощущаются похоже. Что это и насколько серьёзно, скажет врач или физиотерапевт — от этого зависят план и его длина.
+Felt like being kicked in the back of the heel and cannot stand on tiptoe | Tovon orqasiga tepilgandek bo‘ldi va oyoq uchida tura olmayman | Будто ударили сзади по пятке, и не могу встать на носок
+Ankle rolled inward | To‘piq ichkariga qayrildi | Стопа подвернулась внутрь
+Swelling or bruising on the outer ankle | Tashqi to‘piqda shish yoki ko‘karish | Отёк или синяк на наружной лодыжке
+Pain #–# cm above the heel at the back | Tovondan #–# sm yuqorida, orqada og‘riq | Боль сзади на #–# см выше пятки
+Tendon stiff in the morning, better once warm | Pay ertalab qotgan, qizigach yaxshilanadi | Сухожилие тугое утром, легче после разогрева
+Thickening or lump on the tendon | Payda qalinlashish yoki do‘mboq | Утолщение или узелок на сухожилии
+Pain when pressing the bony knob of the ankle | To‘piq suyagini bosganda og‘riq | Боль при нажатии на костный выступ лодыжки
+When to get checked for a broken bone | Suyak singanini qachon tekshirtirish kerak | Когда проверить, нет ли перелома
+See a doctor (who may order an X-ray) if you | Shifokorga boring (rentgen buyurishi mumkin), agar siz | Обратитесь к врачу (возможно, сделают рентген), если вы
+could not take # steps | # qadam tashlay olmagan bo‘lsangiz | не смогли сделать # шага
+right after the injury or in the clinic, | jarohatdan keyin darhol yoki klinikada, | сразу после травмы или в клинике,
+or | yoki | или
+if pressing on any of these hurts: the back edge or tip of either ankle bone, the bone on the outer edge of the midfoot (#th metatarsal base), or the bone on the inner midfoot (navicular). This follows the Ottawa ankle rules that doctors use. | bularni bosish og‘ritsa: to‘piq suyaklaridan birining orqa cheti yoki uchi, oyoq o‘rtasining tashqi chetidagi suyak (#-kaft suyagi asosi) yoki ichki o‘rtasidagi suyak (qayiqsimon suyak). Bu shifokorlar ishlatadigan Ottava qoidalariga asoslangan. | если больно нажимать на: задний край или кончик любой лодыжки, кость на наружном крае середины стопы (основание #-й плюсневой) или кость на внутренней стороне (ладьевидная). Это Оттавские правила, которыми пользуются врачи.
+Sharp heel pain on the first steps in the morning | Ertalabki birinchi qadamlarda tovonda keskin og‘riq | Острая боль в пятке при первых шагах утром
+Pain under the heel | Tovon ostida og‘riq | Боль под пяткой
+Pain along the arch | Oyoq gumbazi bo‘ylab og‘riq | Боль вдоль свода стопы
+Pain when pressing the bone on the outer edge of the foot | Oyoqning tashqi chetidagi suyakni bosganda og‘riq | Боль при нажатии на кость по наружному краю стопы
+One small spot on the bone is very painful to touch | Suyakdagi bitta kichik joy tekkanda juda og‘riydi | Одна маленькая точка на кости очень болезненна
+Calf is hot, red and swollen (especially after travel or surgery) | Boldir issiq, qizil va shishgan (ayniqsa safar yoki operatsiyadan keyin) | Икра горячая, красная и отёкшая (особенно после поездки или операции)
+Pain along the inner edge of the shin bone (over # cm) | Boldir suyagining ichki cheti bo‘ylab og‘riq (# sm dan uzun) | Боль вдоль внутреннего края голени (больше # см)
+Sudden pull or sharp pain in the calf | Boldirda to‘satdan tortilish yoki keskin og‘riq | Внезапное натяжение или резкая боль в икре
+Calf pain when rising onto tiptoe | Oyoq uchiga ko‘tarilganda boldir og‘rig‘i | Боль в икре при подъёме на носки
+Bruising in the calf | Boldirda ko‘karish | Синяк на икре
+Calf tightening up gradually while running | Yugurganda boldir asta taranglashadi | Икра постепенно «забивается» при беге
+Sudden pain at the back of the thigh while sprinting | Sprintda son orqasida to‘satdan og‘riq | Внезапная боль сзади бедра при спринте
+Pain at the back of the thigh during a split or high kick | Shpagat yoki baland tepishda son orqasida og‘riq | Боль сзади бедра при шпагате или высоком махе
+Sudden pain in the front of the thigh while kicking | Tepganda son oldida to‘satdan og‘riq | Внезапная боль спереди бедра при ударе
+Front thigh pain while sprinting | Sprintda son oldida og‘riq | Боль спереди бедра при спринте
+Pain lifting the knee against resistance | Qarshilikka qarshi tizza ko‘targanda og‘riq | Боль при подъёме колена с сопротивлением
+Bruising on the thigh | Sonda ko‘karish | Синяк на бедре
+A lump in the groin that gets bigger when you cough | Chovda yo‘talganda kattalashadigan do‘mboq | Выпуклость в паху, которая растёт при кашле
+Teenager with a limp and hip or knee pain | Oqsayotgan, soni yoki tizzasi og‘riyotgan o‘smir | Подросток хромает, болит бедро или колено
+Pain when kicking | Tepganda og‘riq | Боль при ударе
+Pain changing direction | Yo‘nalish o‘zgartirganda og‘riq | Боль при смене направления
+Pain at the front of the hip when lifting the knee (stairs, sprinting) | Tizza ko‘targanda son oldida og‘riq (zina, sprint) | Боль спереди бедра при подъёме колена (лестница, спринт)
+Pain in the lower belly or groin crease, worse with sit-ups or coughing | Qorin pastida yoki chov burmasida og‘riq, press yoki yo‘talda kuchayadi | Боль внизу живота или в паховой складке, хуже при прессе или кашле
+Deep hip pain with clicking or catching, worse in deep squats or long sitting | Sonda chuqur og‘riq, qirsillash yoki ilinish; chuqur cho‘kkalash yoki uzoq o‘tirishda kuchayadi | Глубокая боль в бедре со щелчками, хуже в глубоком приседе или при долгом сидении
+Hip stiff after rest; hard to put on socks | Damdan keyin son qotadi; paypoq kiyish qiyin | Бедро скованно после покоя; трудно надеть носки
+Numbness around the groin or buttocks, or new problems controlling bladder or bowel | Chov yoki dumba atrofida uvushish, siydik yoki ichakni nazorat qilishda yangi muammo | Онемение в паху или ягодицах, новые проблемы с контролем мочи или стула
+Weakness in the legs that is getting worse | Oyoqlarda kuchayib borayotgan zaiflik | Нарастающая слабость в ногах
+Chest pain with breathlessness or sweating | Nafas qisishi yoki terlash bilan ko‘krak og‘rig‘i | Боль в груди с одышкой или потливостью
+Worse after sitting | O‘tirgandan keyin yomonroq | Хуже после сидения
+Pain bending forward or lifting | Oldinga egilganda yoki ko‘targanda og‘riq | Боль при наклоне вперёд или подъёме тяжести
+Pain spreading into the buttock or down the leg | Dumbaga yoki oyoqqa tarqaladigan og‘riq | Боль отдаёт в ягодицу или ногу
+Stiff in the morning | Ertalab qotish | Скованность утром
+Tingling or numbness in the leg or foot | Oyoqda sanchish yoki uvushish | Покалывание или онемение в ноге или стопе
+Pain worse when coughing or sneezing | Yo‘talganda yoki aksirganda og‘riq kuchayadi | Боль сильнее при кашле или чихании
+Pain bending backwards or twisting (kicking, bowling, gymnastics) | Orqaga egilganda yoki burilganda og‘riq (tepish, otish, gimnastika) | Боль при прогибе назад или скручивании (удар, подача, гимнастика)
+Pain on one side of the low back | Belning bir tomonida og‘riq | Боль с одной стороны поясницы
+Ache between the shoulder blades (upper back) | Kuraklar orasida og‘riq (yuqori bel) | Ноющая боль между лопатками (верх спины)
+Dizziness, double vision, or trouble speaking or swallowing | Bosh aylanishi, ikkita ko‘rinish, gapirish yoki yutishda qiyinchilik | Головокружение, двоение в глазах, трудно говорить или глотать
+Weakness or numbness spreading down an arm | Qo‘l bo‘ylab tarqalayotgan zaiflik yoki uvushish | Слабость или онемение, отдающие в руку
+Worse after phone or desk time | Telefon yoki stol ishidan keyin yomonroq | Хуже после телефона или работы за столом
+Headache from the base of the skull | Bosh suyagi tubidan boshlanadigan bosh og‘rig‘i | Головная боль от основания черепа
+Pain turning the head | Boshni burganda og‘riq | Боль при повороте головы
+Pain lying on that shoulder | O‘sha yelkada yotganda og‘riq | Боль, когда лежишь на этом плече
+Painful arc when lifting the arm sideways | Qo‘lni yonga ko‘targanda ma’lum oraliqda og‘riq | Боль на части дуги при подъёме руки в сторону
+Shoulder 'went out' or slipped | Yelka «chiqib ketdi» yoki sirg‘aldi | Плечо «выскочило» или сместилось
+Fear or pain with the arm up and back (throwing) | Qo‘l yuqori va orqada bo‘lganda qo‘rquv yoki og‘riq (uloqtirish) | Страх или боль, когда рука вверху и сзади (бросок)
+Shoulder aches at night | Yelka kechasi og‘riydi | Плечо ноет ночью
+Very stiff — the arm will not turn outwards, even with help | Juda qotgan — qo‘l yordam bilan ham tashqariga burilmaydi | Очень туго — рука не поворачивается наружу даже с помощью
+Pain playing racket sports or using tools | Raketkali sport yoki asbob ishlatganda og‘riq | Боль при игре с ракеткой или работе инструментом
+See a doctor or go to hospital first. | Avval shifokorga yoki kasalxonaga boring. | Сначала обратитесь к врачу или в больницу.
+One or more warning signs means this needs a proper medical check (and possibly an X-ray or scan) before you start any exercise plan. | Bitta yoki undan ko‘p xavf belgisi — mashqdan oldin to‘liq tibbiy tekshiruv (balki rentgen yoki skaner) kerak degani. | Один или несколько тревожных признаков означают, что до любых упражнений нужно обследование (возможно, рентген или снимок).
+Please see a doctor before starting any of these plans. | Bu rejalarning birini boshlashdan oldin shifokorga boring. | Перед началом любого из этих планов обратитесь к врачу.
+Everyday life, over-#s, ex-athletes | Kundalik hayot, # yoshdan kattalar, sobiq sportchilar | Повседневная жизнь, старше # лет, бывшие спортсмены
+XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX | XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX | XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+Session complete. | Mashg‘ulot tugadi. | Занятие завершено.
+Now your left side. | Endi chap tomon. | Теперь левая сторона.
+Now your right side. | Endi o‘ng tomon. | Теперь правая сторона.
+Rest. | Dam oling. | Отдых.
+Left side. | Chap tomon. | Левая сторона.
+Right side. | O‘ng tomon. | Правая сторона.
+# sets of | # set: | Подходов: #.
+# repetitions. | # marta. | # повторений.
+# seconds. | # soniya. | # секунд.
+# minutes. | # daqiqa. | # минут.
+Move slowly and stop if pain gets sharp. | Sekin harakat qiling, og‘riq keskinlashsa to‘xtang. | Двигайтесь медленно и остановитесь, если боль станет резкой.
+e.g. Going down stairs | masalan, zinadan tushish | например, спуск по лестнице
+e.g. knee felt stable, a little ache on step-downs | masalan, tizza mustahkam, zinadan tushganda biroz og‘riq | например, колено стабильно, немного ноет при спуске
+See a doctor or physiotherapist if it is no better after about a week, keeps coming back, or something new appears. | Taxminan bir haftada yaxshilanmasa, qaytalanaversa yoki yangi narsa paydo bo‘lsa, shifokor yoki fizioterapevtga boring. | Обратитесь к врачу или физиотерапевту, если за неделю не стало лучше, боль возвращается или появилось что-то новое.
+My flare-up plan (IKJON Full Rehab) | Yomon kun rejam (IKJON Full Rehab) | Мой план на обострение (IKJON Full Rehab)
+Your data as text | Ma’lumotlaringiz matn sifatida | Ваши данные в виде текста
+e.g. a short walk, a warm shower, the breathing timer, one easy stretch | masalan, qisqa yurish, iliq dush, nafas taymeri, bitta yengil cho‘zilish | например, короткая прогулка, тёплый душ, дыхательный таймер, одна лёгкая растяжка
+e.g. my physio, a family member, my coach or teacher | masalan, fizioterapevtim, oila a’zosi, murabbiyim yoki o‘qituvchim | например, мой физиотерапевт, близкий человек, тренер или учитель
+e.g. no running or heavy lifting; shorter sessions; back to normal over 3 sessions | masalan, yugurish va og‘ir ko‘tarish yo‘q; qisqaroq mashg‘ulot; 3 mashg‘ulotda odatdagiga qaytish | например, без бега и тяжестей; занятия короче; к норме за 3 занятия

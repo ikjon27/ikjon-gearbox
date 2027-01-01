@@ -156,7 +156,7 @@
 
   if (typeof document !== "undefined") {
     var data = null, lang = "en", page = document.body.getAttribute("data-page") || "home";
-    try { if (localStorage.getItem("ikjon-lang") === "uz") lang = "uz"; } catch (e) {}
+    try { var saved = localStorage.getItem("ikjon-lang"); if (saved ? saved === "uz" : /^uz/i.test(navigator.language || "")) lang = "uz"; } catch (e) {}
     function bind() {
       var le = document.getElementById("lang-en"), lu = document.getElementById("lang-uz");
       if (le) le.onclick = function () { setLang("en"); };
@@ -174,7 +174,9 @@
       document.getElementById("ftr").innerHTML = renderFooter(data, lang);
       document.documentElement.lang = lang;
       bind();
+      if (window.IKLANG) IKLANG.mount();
     }
+    addEventListener("ikjon-set-lang", function (e) { if (e.detail !== lang && (e.detail === "en" || e.detail === "uz")) setLang(e.detail); });
     function setLang(l) { lang = l; try { localStorage.setItem("ikjon-lang", l); } catch (e) {} paint(); }
     // Show the built-in copy immediately, then load the latest saved content.
     try { data = JSON.parse(document.getElementById("site-data").textContent); } catch (e) {}

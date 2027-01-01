@@ -297,7 +297,7 @@ def page(L, title, desc, slug, body, ld, img=None):
 <p>{u['f_edu']}</p>{trans}
 <p>{u['f_copy']}</p></footer>
 <script src="/assets/share.js" defer></script>
-</body></html>
+<script src="/assets/lang.js" data-button=".langs" defer></script></body></html>
 """
 
 GROIN5 = [("groin", "Adductor-related"), ("hipflexor", "Iliopsoas-related"), ("inguinal", "Inguinal-related"), ("pubic", "Pubic-related"), ("hiprelated", "Hip-related")]

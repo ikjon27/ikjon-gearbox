@@ -220,7 +220,7 @@ def layout(L, title, desc, canon, alts, body, ld, img=None, index=True):
 <footer><p><a href="{lbase('ex', L)}">{u['lib']}</a> · <a href="{lbase('plans', L)}">{u['plans']}</a> · <a href="{G.base(L)}">{G.UI[L]['f_all']}</a> · <a href="{ABOUT[L]}">{e(u['ab_h1'])}</a></p>
 <p>{G.UI[L]['f_edu']}</p><p>{G.UI[L]['f_copy']}</p></footer>
 <script src="/assets/share.js" defer></script>
-</body></html>
+<script src="/assets/lang.js" data-button=".langs" defer></script></body></html>
 """
 
 def crumbs(L, items):
