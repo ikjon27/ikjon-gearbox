@@ -370,12 +370,12 @@ nav.tabs button.active{ color:var(--teal); }
 .phtoggle{ position:absolute; right:8px; top:8px; z-index:3; border:none; background:rgba(255,255,255,0.92); color:#12324D; font-weight:bold; font-size:.7rem; padding:5px 10px; border-radius:999px; box-shadow:0 2px 6px rgba(0,0,0,.2); }
 .pstage .pbadge{ z-index:3; }
 /* 3D player */
-.is3d{ aspect-ratio:4/3; }
-.s3{ position:absolute; inset:0; z-index:2; animation:s3in .35s ease; } @keyframes s3in{ from{ opacity:0; } }
-.s3c{ position:absolute; inset:0; width:100% !important; height:100% !important; cursor:grab; }
-.s3cap{ position:absolute; left:8px; right:8px; bottom:46px; text-align:center; pointer-events:none; } .s3cap span{ display:inline-block; background:rgba(12,30,46,.82); color:#fff; font-size:.78rem; line-height:1.3; font-weight:bold; padding:5px 11px; border-radius:12px; } .s3cap span:empty{ display:none; }
+.is3d{ aspect-ratio:10/9; } .is3d > canvas{ height:calc(100% - 78px) !important; } .stage.is3d, .pstage.is3d{ background:#12324D; }
+.s3{ position:absolute; inset:0; z-index:2; background:#12324D; animation:s3in .35s ease; } @keyframes s3in{ from{ opacity:0; } }
+.s3c{ position:absolute; inset:0; width:100% !important; height:100% !important; cursor:grab; } .s3 .s3c{ height:calc(100% - 78px) !important; }
+.s3cap{ position:absolute; left:8px; right:8px; bottom:44px; height:34px; display:flex; align-items:center; justify-content:center; text-align:center; pointer-events:none; } .s3cap span{ color:#fff; font-size:.8rem; line-height:1.2; font-weight:bold; } .s3cap span:empty{ display:none; }
 .s3v{ position:absolute; left:8px; right:8px; bottom:8px; display:flex; gap:6px; justify-content:center; }
-.s3v button{ flex:1; max-width:96px; min-height:32px; border:none; border-radius:999px; background:rgba(255,255,255,.9); color:#12324D; font-weight:bold; font-size:.72rem; padding:0 4px; } .s3v button.on{ background:#12324D; color:#fff; }
+.s3v button{ flex:1; max-width:96px; min-height:32px; border:none; border-radius:999px; background:rgba(255,255,255,.9); color:#12324D; font-weight:bold; font-size:.72rem; padding:0 4px; } .s3v button.on{ background:var(--teal); color:#fff; }
 .s3wait{ position:absolute; left:50%; top:10px; transform:translateX(-50%); z-index:3; background:rgba(12,30,46,.82); color:#fff; font-size:.7rem; font-weight:bold; padding:5px 11px; border-radius:999px; white-space:nowrap; }
 .pstage.is3d .pbadge{ bottom:auto; top:10px; } .pstage.is3d .s3wait{ top:auto; bottom:10px; }
 .cel3{ position:relative; width:100%; max-width:340px; aspect-ratio:4/3; margin:0 auto 12px; border-radius:16px; overflow:hidden; }
@@ -1704,6 +1704,12 @@ T.forEach(([en, uz, ru])=>{ I18N.uz[en] = uz; I18N.ru[en] = ru; });
 (function(){ const T = [["Loading 3D…", "3D yuklanmoqda…", "Загрузка 3D…"],
 ["Side", "Yon", "Сбоку"],
 ["Front", "Old", "Спереди"],
+["Cut & Turn", "Keskin burilish", "Рывок с поворотом"],
+["Change direction at a right angle without losing speed.", "Tezlikni yo'qotmasdan to'g'ri burchak ostida yo'nalishni o'zgartiring.", "Меняйте направление под прямым углом, не теряя скорости."],
+["6 cuts per set, 3 to each side", "Har setda 6 burilish, har tomonga 3 tadan", "6 поворотов за подход, по 3 в каждую сторону"],
+["Run to the cone", "Konusgacha yuguring", "Бегите к конусу"],
+["Lower your hips, push off the outside foot", "Tosni tushiring, tashqi oyoq bilan itariling", "Опустите таз, толчок внешней ногой"],
+["Short, fast steps out of the turn", "Burilishdan qisqa, tez qadamlar bilan chiqing", "Выходите из поворота короткими быстрыми шагами"],
 ["Close-up", "Yaqin", "Ближе"],
 ["Watch the ball all the way into your hands.", "To'pni qo'lingizga tushguncha kuzating.", "Следите за мячом до самых рук."],
 ["Keep both feet on the ground until the ball has left your hands.", "To'p qo'lingizdan chiqquncha ikkala oyoq yerda tursin.", "Держите обе ноги на земле, пока мяч не покинет руки."],
@@ -5634,7 +5640,7 @@ $("buildBtn").onclick = ()=>{
 function open3dLib(){
   currentSkill = "__3d"; state.settings.demo3d = true; saveState();
   const items = EX3_NEW.concat(Object.keys(EX3).filter(n=> !EX3_NEW.some(x=>x.n===n)).map(exByName).filter(Boolean)).map(ex=> mainItem(ex, dose(ex, {}))); thumbJobs = [];
-  $("view-skill").innerHTML = `<div class="pagehead art"><img src="coach3d/t/shot_b.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div class="ov"><button class="back" id="skBack">${L("← Skills")}</button><div><h2>⚽ ${L("3D moves")}</h2><p>${esc(L("Watch from any side. Slow it down. Copy it."))}</p></div></div></div>
+  $("view-skill").innerHTML = `<div class="pagehead art"><img src="coach3d/t/shot_a.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div class="ov"><button class="back" id="skBack">${L("← Skills")}</button><div><h2>⚽ ${L("3D moves")}</h2><p>${esc(L("Watch from any side. Slow it down. Copy it."))}</p></div></div></div>
     <div class="label">${L("Exercises · tap to watch the 1-minute demo")}</div><div class="exlist" id="skList">${items.map((it,i)=>exRow(it, i, {eq:true})).join("")}</div>
     <p class="hint mt12">${esc(L("Some of the running and shooting movement comes from mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)."))}</p>`;
   $("skBack").onclick = ()=> switchTab("skills");
@@ -5646,7 +5652,7 @@ function renderSkills(){
   const { count } = categoryMinutes(30);
   $("skillGrid").innerHTML = CATEGORIES.map(c=>`<button class="scard" data-c="${c.id}"><div class="art">${pic(c.id)}</div><div class="sc"><b>${c.icon} ${L(c.name)}</b><span>${count[c.id] ? L("{0} done this month", count[c.id]) : L("{0} exercises", EXERCISES[c.id].length)}</span></div></button>`).join("");
   $("skillGrid").innerHTML += `<button class="scard fit" data-fit="1"><div class="art">${pic("fit-int")}</div><div class="sc"><b>💪 ${L("Athlete Body")}</b><span>${L("{0} exercises · strength to mobility", FIT.length)}</span></div></button>`;
-  if(has3d()) $("skillGrid").innerHTML += `<button class="scard" data-three="1"><div class="art"><img src="coach3d/t/shot_b.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div><div class="sc"><b>⚽ ${L("3D moves")}</b><span>${L("{0} moves · turn the camera", Object.keys(EX3).length)}</span></div></button>`;
+  if(has3d()) $("skillGrid").innerHTML += `<button class="scard" data-three="1"><div class="art"><img src="coach3d/t/shot_a.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div><div class="sc"><b>⚽ ${L("3D moves")}</b><span>${L("{0} moves · turn the camera", Object.keys(EX3).length)}</span></div></button>`;
   $("skillGrid").innerHTML += `<button class="scard home" data-home="1"><div class="art">${pic("home-mastery")}</div><div class="sc"><b>🏠 ${L("At home")}</b><span>${L("{0} drills · ball only", homeDrills().length)}</span></div></button>`;
   $("skillGrid").querySelectorAll(".scard").forEach(b=> b.onclick = ()=>{ if(b.dataset.three){ open3dLib(); } else if(b.dataset.home){ returnTab = "skills"; openHomeLib(); } else if(b.dataset.fit){ returnTab = "skills"; openFitLib(); } else openSkill(b.dataset.c); });
 }
@@ -5997,18 +6003,19 @@ function photoMode(){ return state.settings.demoMode !== "anim"; }
    ============================================================ */
 const EX3 = { "Wall Passes":["pass"], "One-Touch Wall Passing":["onetouch"], "Weak-Foot Passing":["pass",1], "Pass Through Gates":["pass_r"], "Long Driven Passing":["long"],
   "Close Control Dribbling":["dribble"], "Weak-Foot Dribbling":["dribble",1], "Ball-Carrying Speed Run":["carry"],
-  "Instep Power Shots":["shot_b"], "First-Time Finishing":["first"], "Weak-Foot Shooting":["shot_d"],
+  "Instep Power Shots":["shot_a"], "First-Time Finishing":["first"], "Weak-Foot Shooting":["shot_d"],
   "First Touch Out of the Air":["air"], "Thigh & Chest Control":["thigh"], "Sole Rolls Control":["sole"],
-  "180° / 360° Turns":["turn"], "Deceleration Drill":["stop"], "10m Sprints":["sprint"], "Flying 20m Sprint":["sprint"],
+  "Deceleration Drill":["stop"], "10m Sprints":["sprint"], "Flying 20m Sprint":["sprint"],
   "Fast Toe Taps":["toetaps"], "Light Ball Touches":["toetaps"], "Inside-Inside Touches":["inside"], "V-Cuts":["vcut"], "Scissors & Stepovers":["step_r"],
-  "Defensive Stance & Jockeying":["def_b"], "1v1 Containing":["def_a"], "Jog & Skips":["jog"], "Juggling — Feet":["jug_a"],
-  "Penalty Kick":["pen_a"], "Throw-In":["throw"], "Goalkeeper: High Save":["gk_high"], "Goalkeeper: Low Save":["gk_low"] };
+  "Defensive Stance & Jockeying":["def_a"], "1v1 Containing":["def_a"], "Jog & Skips":["jog"], "Juggling — Feet":["jug_a"],
+  "Cut & Turn":["turn"], "Penalty Kick":["pen_b"], "Throw-In":["throw"], "Goalkeeper: High Save":["gk_high"], "Goalkeeper: Low Save":["gk_low"] };
 /* extra moves that are only in the 3D library (they do not change the 30-day programs) */
 const EX3_NEW = [["Penalty Kick","shooting","Same run-up, same spot, every time.","5 kicks per set, pick your corner first",["Choose your corner before you walk back","Same calm run-up every time","Plant beside the ball, strike through the middle"]],
   ["Throw-In","passing","A legal throw that reaches your teammate.","8 throws per set, both feet on the ground",["Both hands behind the ball","Bring the ball back behind your head","Throw over your head, both feet on the ground"]],
   ["Goalkeeper: High Save","defending","Reach the high ball and tip it over.","6 saves per set, soft throws from a partner",["Set position: knees soft, hands ready","Push off the foot nearest the ball","Strong hands, tip it over the bar"]],
-  ["Goalkeeper: Low Save","defending","Get your body behind the low ball.","6 saves per set, soft throws from a partner",["Small steps, stay low","Body behind the ball","Hold it tight to your chest"]]]
-  .map(([n, cat, d, target, steps])=> Object.assign(E(n, d, ["ball"], "3x40/40", target, steps, { s:"side", t:"jog" }), { catId:cat }, /^Goal/.test(n) ? { cue:"Watch the ball all the way into your hands." } : n === "Throw-In" ? { cue:"Keep both feet on the ground until the ball has left your hands." } : {}));
+  ["Goalkeeper: Low Save","defending","Get your body behind the low ball.","6 saves per set, soft throws from a partner",["Small steps, stay low","Body behind the ball","Hold it tight to your chest"]],
+  ["Cut & Turn","agility","Change direction at a right angle without losing speed.","6 cuts per set, 3 to each side",["Run to the cone","Lower your hips, push off the outside foot","Short, fast steps out of the turn"], "cones"]]
+  .map(([n, cat, d, target, steps, eq])=> Object.assign(E(n, d, [eq || "ball"], "3x40/40", target, steps, { s:"side", t:"jog" }), { catId:cat }, /^Goal/.test(n) ? { cue:"Watch the ball all the way into your hands." } : n === "Throw-In" ? { cue:"Keep both feet on the ground until the ball has left your hands." } : {}));
 let no3d = false;
 const has3d = (()=>{ let r; return ()=>{ if(r === undefined){ try{ const c = document.createElement("canvas"), g = c.getContext("webgl2"); r = !!g && !!window.Worker; if(g){ const x = g.getExtension("WEBGL_lose_context"); if(x) x.loseContext(); } }catch(e){ r = false; } } return r && !no3d; }; })();
 function use3d(ex){ return !!EX3[ex.n] && state.settings.demo3d !== false && has3d(); }
@@ -6341,7 +6348,7 @@ function finishPlayer(){
     ${r.done ? "" : `<button class="btn light block mt8" id="pDiscard">${L("Discard")}</button>`}</div>`;
   if($("pShare")) $("pShare").onclick = ()=> shareWorkout(r, pl.sess);
   if(r.done && window.IK3D && load3d.p && !no3d && state.settings.demo3d !== false && !matchMedia("(prefers-reduced-motion: reduce)").matches) load3d().then(async st=>{
-    const big = document.querySelector("#pBody .summary .big"); if(!big) return; await st.set(["cel_a","cel_b","cel_c"][new Date().getDate() % 3]); if(!big.isConnected) return;
+    const big = document.querySelector("#pBody .summary .big"); if(!big) return; await st.set("cel_a"); if(!big.isConnected) return;
     st.link = null; st.flip = false; if(st.mir) st.mirror(false); st.playing = true; st.speed = 1; const d = document.createElement("div"); d.className = "cel3"; d.appendChild(st.el); big.replaceWith(d); st.size(); }).catch(()=>{});
   document.querySelectorAll("#pRpe button").forEach(b=> b.onclick = ()=>{ pl.rpe = +b.dataset.r; document.querySelectorAll("#pRpe button").forEach(x=>x.classList.toggle("on", x===b)); });
   $("pSave").onclick = saveAndClose;
