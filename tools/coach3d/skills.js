@@ -5,6 +5,7 @@ import * as THREE from "three";
 import { solve, fk, BI } from "./coach3d.js";
 import { FLOOR, ready as readyFloor } from "./floor.js";
 import "./rehab.js";
+import "./gym.js";
 readyFloor();
 const mix=(a,b,k)=>typeof a==="number"?a+(b-a)*k:a.map((v,i)=>v+(b[i]-v)*k), ease=k=>k*k*(3-2*k);
 /* key frames [[time, value, "l"?], …] from 0 to 1 ("l" = steady speed into this key) */
