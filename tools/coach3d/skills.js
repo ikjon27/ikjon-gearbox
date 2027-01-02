@@ -57,8 +57,13 @@ export function bake(sk,fps=60){
 function roll(sk){let q=new THREE.Quaternion();const a=new THREE.Vector3(),d=new THREE.Vector3();sk.frames.forEach((f,i)=>{if(i&&f.ball){d.copy(f.ball).sub(sk.frames[i-1].ball);const l=Math.hypot(d.x,d.z);if(l>1e-5)q=new THREE.Quaternion().setFromAxisAngle(a.set(d.z/l,0,-d.x/l),Math.min(l,.06)/R).multiply(q)}f.bq=q});return sk}
 /* recorded clips */
 const SHOT=h=>[[0,"Run up at an angle"],[h-.14,"Plant the foot beside the ball"],[h-.01,"Laces through the middle"],[h+.1,"Follow through, land balanced"]];
-const CAPS={sprint:[[0,"Drive the knees, swing the arms from the shoulder"]],jog:[[0,"Relaxed shoulders, light steps"]],stop:[[0,"Run in"],[.3,"Short steps, hips low"],[.6,"Stop balanced, ready to go again"]],turn:[[0,"Run in"],[.4,"Lower the hips, push off the outside foot"],[.72,"Drive out of the turn"]]};
+const CAPS={sprint:[[0,"Drive the knees, swing the arms from the shoulder"]],jog:[[0,"Relaxed shoulders, light steps"]],stop:[[0,"Run in"],[.3,"Short steps, hips low"],[.6,"Stop balanced, ready to go again"]],pass_r:[[0,"Step beside the ball"],[.3,"Inside of the foot, ankle locked"],[.45,"Follow through to the target"]],shot_d:SHOT(.48),pen_a:SHOT(.5),pen_b:SHOT(.495),
+ jug_a:[[0,"Ankle locked, toes slightly up"],[.45,"Change feet, same soft touch"]],jug_b:[[0,"Ankle locked, toes slightly up"],[.5,"Change feet"]],jug_c:[[0,"Ankle locked, toes slightly up"],[.5,"Change feet"]],
+ step_r:[[0,"Small push to start"],[.14,"Circle with the right foot"],[.36,"Circle with the left foot"],[.54,"Go! Outside of the right foot"]],throw:[[0,"Both hands behind the ball"],[.3,"Ball goes back behind the head"],[.42,"Throw over the head, both feet down"]],
+ gk_high:[[0,"Set position: hands ready"],[.3,"Push off the near foot"],[.47,"Strong hands, tip it over"]],gk_low:[[0,"Set position: hands ready"],[.25,"Small steps, stay low"],[.53,"Body behind the ball, hold it tight"]],
+ def_a:[[0,"Low, side-on, on your toes"],[.68,"Ball in reach: step in"]],def_b:[[0,"Low, side-on, on your toes"],[.45,"Match every move"]],cel_a:[[0,"Knee slide"]],cel_b:[[0,"Arms to the crowd"]],cel_c:[[0,"Jump and punch the air"]],
+ turn:[[0,"Run in"],[.4,"Lower the hips, push off the outside foot"],[.72,"Drive out of the turn"]]};
 export function recorded(m,key){const n=m.f.length-1,frames=m.f.map((r,i)=>{const q=[];for(let k=3;k<r.length;k+=4)q.push(new THREE.Quaternion(r[k],r[k+1],r[k+2],r[k+3]).normalize());let ball=null;
-  if(m.hit!=null){const t=(i-m.hit)/m.fps;ball=t<0?new THREE.Vector3(0,R,0):new THREE.Vector3(m.dir[0]*t,Math.max(R,R+m.dir[1]*t-4.9*t*t),m.dir[2]*t)}
-  return{pel:new THREE.Vector3(r[0],r[1],r[2]),q,ball,fade:1}});
- return roll({...m,n,cyc:n/m.fps,frames,hits:m.hit!=null?[[m.hit/n,"R"]]:[],caps:m.hit!=null?SHOT(m.hit/n):CAPS[key]})}
+  if(m.b)ball=new THREE.Vector3(...m.b[i]);else if(m.hit!=null){const t=(i-m.hit)/m.fps;ball=t<0?new THREE.Vector3(0,R,0):new THREE.Vector3(m.dir[0]*t,Math.max(R,R+m.dir[1]*t-4.9*t*t),m.dir[2]*t)}
+  return{pel:new THREE.Vector3(r[0],r[1],r[2]),q,ball,fade:m.b?Math.min(1,(m.f.length-1-i)/5,(i+1)/4):1}});
+ return roll({...m,f:undefined,b:undefined,n,cyc:n/m.fps,frames,hits:m.hits||(m.hit!=null?[[m.hit/n,"R"]]:[]),caps:m.hit!=null?SHOT(m.hit/n):CAPS[key]})}

@@ -25,7 +25,7 @@ header{background:var(--navy);color:#fff}header .w{display:flex;align-items:cent
 .pane h2{font-size:34px}.pane .src{color:#b9d3df;margin:4px 0 12px}.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.top .row button{background:var(--mid);color:#fff;border-color:#3b6484;padding:6px 12px}.top .row button[aria-pressed=true]{background:#fff;color:var(--navy);border-color:#fff}
 #vote button{flex:1 1 90px;font-size:17px;min-height:52px}#vote button[aria-pressed=true]{background:var(--lime);color:var(--navy);border-color:var(--lime)}#note{width:100%;min-height:48px;border-radius:10px;border:0;padding:11px 12px;font-size:16px;color:var(--ink);background:#fff}#saved{min-height:24px;color:var(--lime);font-weight:600;margin:4px 0 6px}
 </style>
-<header><div class="w"><h1>Football demo hub</h1><div id="prog" aria-live="polite">0 of 11 chosen</div></div></header>
+<header><div class="w"><h1>Football demo hub</h1><div id="prog" aria-live="polite">0 of 18 chosen</div></div></header>
 <div class="top"><div class="w">
  <div id="stage"><div id="load">Building the player…</div><div class="vers" id="vers"></div><div id="cap"><span id="capt"></span></div></div>
  <div class="pane"><h2 id="nm"></h2><p class="src" id="src"></p>
@@ -37,30 +37,36 @@ header{background:var(--navy);color:#fff}header .w{display:flex;align-items:cent
 <style>
 .list{padding:26px 0 34px}.list h2{font-size:30px;margin-bottom:4px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin:14px 0 0}.g button{text-align:start;padding:12px;display:grid;gap:4px;align-content:start;min-height:92px;border-width:2px}.g button[aria-current=true]{border-color:var(--teal);background:#e9f6f9}.g b{font-size:17px;line-height:1.2}.g small{color:var(--mut);font-size:14px;font-weight:400}.g .st{font-size:14px;font-weight:700}.g .yes{color:#0a6a43}.g .almost{color:#9a4a00}.g .no{color:#a3261d}
 </style>
-<section class="list"><div class="w"><h2>11 moves to judge</h2><p>Tap a move, turn the player with your finger, then choose. Your choices are saved, so Claude can read them and put the winners in the app.</p><div class="g" id="g"></div></div></section>
+<section class="list"><div class="w"><h2>18 moves to judge</h2><p>Tap a move, turn the player with your finger, then choose. Your choices are saved, so Claude can read them and put the winners in the app.</p><div class="g" id="g"></div></div></section>
 <style>
 .src2{background:var(--lime);padding:34px 0}.src2 h2{font-size:30px;margin-bottom:14px}.src2 ul{list-style:none;margin:0;padding:0;display:grid;gap:0}.src2 li{padding:16px 0;border-top:2px solid var(--navy);display:grid;gap:4px}@media(min-width:800px){.src2 li{grid-template-columns:1.1fr 2fr 1fr;gap:24px}}.src2 h3{font-size:23px}.src2 p{margin:0}.src2 .tagx{font-weight:700}
 .next{padding:34px 0 44px}.next h2{font-size:30px;margin-bottom:12px}.next ol{margin:0;padding-left:22px;max-width:66ch}.next li{margin-bottom:8px}.cr{color:var(--mut);font-size:14px;margin-top:22px}
 </style>
 <section class="src2"><div class="w"><h2>Best sources I found</h2><ul>
-<li><h3>Anderson Rohr football pack</h3><p>21 recorded clips: dribbling, juggling, side-foot and power kicks, penalties, goalkeeper saves, defending. <a href="https://andersonrohr.gumroad.com/l/mocap_pack5" target="_blank" rel="noopener">Open on Gumroad ↗</a></p><p class="tagx">Free, commercial use allowed. Get this one next.</p></li>
+<li><h3>Anderson Rohr football pack</h3><p>Your download. 14 of its 21 clips are in this hub: juggling, stepovers, passing, shooting, penalties, throw-in, keeper saves, defending, celebrations. <a href="https://andersonrohr.gumroad.com/l/mocap_pack5" target="_blank" rel="noopener">Open on Gumroad ↗</a></p><p class="tagx">Free, commercial use allowed. In use here.</p></li>
 <li><h3>Carnegie Mellon motion library</h3><p>Real players recorded in a lab: kicks, runs, stops and turns. Seven versions in this hub use it. Its list shows no dribbling.</p><p class="tagx">Free, commercial use allowed. In use here.</p></li>
 <li><h3>CGTrader Soccer Animations</h3><p>More than 400 clips: passing, receiving, turning, shooting, defending, goalkeeping. Dribbling is not mentioned. <a href="https://www.cgtrader.com/3d-models/scripts-plugins/animation/soccer-animations" target="_blank" rel="noopener">Open ↗</a></p><p class="tagx">$500. Only if the free pack is not enough.</p></li>
 <li><h3>Mixamo (Adobe)</h3><p>Free body animations with some football moves. Needs an Adobe account.</p><p class="tagx">Free in apps. Backup choice.</p></li>
 <li><h3>MOTI Soccer</h3><p>A 3D football training app built on motion capture. The player can be seen from any angle. Our quality target, not a source to copy. <a href="https://apps.apple.com/us/app/moti-soccer/id1223436986" target="_blank" rel="noopener">Open ↗</a></p><p class="tagx">Compare with this.</p></li>
 </ul></div></section>
-<section class="next"><div class="w"><h2>After you choose</h2><ol><li>Claude reads your choices and fixes every “Almost”.</li><li>Winners replace the old demos in the football app, in English, Uzbek and Russian.</li><li>The other 43 ball drills get the same 3D player, one group at a time.</li></ol>
-<p class="cr">Moves marked “written by Claude” follow coaching steps and need a coach's eye. Recorded moves use data from mocap.cs.cmu.edu, created with funding from NSF EIA-0196217; the ball was added by us.</p></div></section>
+<section class="next"><div class="w"><h2>After you choose</h2><ol><li>Claude reads your choices and fixes every “Almost”.</li><li>Winners replace the old demos in the football app, in English, Uzbek and Russian.</li><li>The other ball drills get the same 3D player, one group at a time.</li></ol>
+<p class="cr">Moves marked “written by Claude” follow coaching steps and need a coach's eye. Recorded moves use data from mocap.cs.cmu.edu, created with funding from NSF EIA-0196217, and the free mocap pack by Anderson Rohr. We added the ball.</p></div></section>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
 <script type="module">
 const $=i=>document.getElementById(i),el=(t,p={},x)=>{const e=document.createElement(t);for(const k in p)k==="on"?e.onclick=p[k]:e.setAttribute(k,p[k]);if(x!=null)e.textContent=x;return e};
-const MADE_="Written by Claude from coaching steps",REC="Recorded from a real player";
-const S=[["toetaps","Fast toe taps","Ball mastery"],["inside","Inside-inside touches","Ball mastery"],["sole","Sole rolls","Ball mastery"],["vcut","V-cuts","Ball mastery"],["stepover","Stepovers","Dribbling"],["pass","Wall pass","Passing"],["thigh","Thigh control","First touch"],["shot","Power shot","Shooting",[["shot_a","Shot A"],["shot_b","Shot B"],["shot_c","Shot C"]]],["sprint","Running","Speed",[["sprint","Run"],["jog","Jog"]]],["stop","Sudden stop","Agility",[["stop","New 3D"]]],["turn","Cut and turn","Agility",[["turn","New 3D"]]]];
+const MADE_="Written by Claude from coaching steps";
+const PACK="Recorded from a real player (Anderson Rohr pack)",LAB="Recorded from a real player (Carnegie Mellon)";
+/* [id, name, group, versions [file, label], has a clip of the app's demo] */
+const S=[["juggle","Juggling","Ball mastery",[["jug_a","Take A"],["jug_b","Take B"],["jug_c","Take C"]],0],["toetaps","Fast toe taps","Ball mastery"],["inside","Inside-inside touches","Ball mastery"],["sole","Sole rolls","Ball mastery"],["vcut","V-cuts","Ball mastery"],
+["stepover","Stepovers","Dribbling",[["step_r","Real player"],["stepover","Written"]]],["pass","Passing (inside of the foot)","Passing",[["pass_r","Real player"],["pass","Wall pass"]]],["thigh","Thigh control","First touch"],
+["shot","Power shot","Shooting",[["shot_a","Shot A"],["shot_b","Shot B"],["shot_c","Shot C"],["shot_d","Left foot"]]],["penalty","Penalty","Shooting",[["pen_a","Take A"],["pen_b","Take B"]],0],["throwin","Throw-in","Passing",[["throw","New 3D"]],0],
+["gkhigh","Keeper: high save","Goalkeeper",[["gk_high","New 3D"]],0],["gklow","Keeper: low save","Goalkeeper",[["gk_low","New 3D"]],0],["jockey","Defending stance","Defending",[["def_a","Take A"],["def_b","Take B"]]],
+["sprint","Running","Speed",[["sprint","Run"],["jog","Jog"]]],["stop","Sudden stop","Agility",[["stop","New 3D"]]],["turn","Cut and turn","Agility",[["turn","New 3D"]]],["celebrate","Goal celebrations","Rewards",[["cel_a","Knee slide"],["cel_b","Arms up"],["cel_c","Jump"]],0]];
 const CAMS=[["side","Side"],["front","Front"],["feet","Feet"],["back","Behind"],["top","Top"]],SP=[[1,"1×"],[.5,"½×"],[.25,"¼×"]];
 const LABEL={yes:"✓ Use this",almost:"Almost",no:"No"};
 let picks={},cur=S[0],ver=null,stage=null,db=null,fail=false;
 const LS="ikjon-demo-hub";try{picks=JSON.parse(localStorage.getItem(LS))||{}}catch{}
-const vers=s=>[...(s[3]||[[s[0],"New 3D"]]),["now","In the app now"]];
+const vers=s=>[...(s[3]||[[s[0],"New 3D"]]),...(s[4]===0?[]:[["now","In the app now"]])];
 const vname=(s,v)=>(vers(s).find(x=>x[0]===v)||[])[1]||v;
 /* drawing */
 function grid(){const g=$("g");g.textContent="";let n=0;for(const s of S){const p=picks[s[0]],b=el("button",{on:()=>open(s,true),...(s===cur?{"aria-current":"true"}:{})});b.append(el("b",{},s[1]),el("small",{},s[2]));if(p?.v){b.append(el("span",{class:"st "+p.v},LABEL[p.v]+": "+vname(s,p.ver)));if(p.v==="yes")n++}g.append(b)}$("prog").textContent=`${n} of ${S.length} chosen`}
@@ -71,7 +77,7 @@ function prefs(o){try{localStorage.setItem(LS+"-p",JSON.stringify(o))}catch{}}
 function open(s,scroll){cur=s;const p=picks[s[0]];show(p?.ver&&vers(s).some(v=>v[0]===p.ver)?p.ver:vers(s)[0][0]);$("nm").textContent=s[1];grid();if(scroll)document.querySelector("header").scrollIntoView({behavior:"smooth"})}
 async function show(v){ver=v;const now=v==="now",st=$("stage");st.querySelector("video")?.remove();$("ctl").hidden=now;$("cap").hidden=now;
  const b=$("vers");b.textContent="";for(const[k,t]of vers(cur))b.append(el("button",{"aria-pressed":String(k===v),on:()=>show(k)},t));
- $("src").textContent=now?"The 2D demo players see in the app today":/^(shot|sprint|jog|stop|turn)/.test(v)?REC:MADE_;
+ $("src").textContent=now?"The 2D demo players see in the app today":/^(shot_[abc]|sprint|jog|stop|turn)$/.test(v)?LAB:/_|^throw$/.test(v)?PACK:MADE_;
  const p=picks[cur[0]];for(const x of $("vote").children)x.setAttribute("aria-pressed",String(p?.ver===v&&p?.v===x.dataset.v));$("note").value=p?.note||"";$("saved").textContent="";
  if(now){const m=el("video",{src:`now/${cur[0]}.mp4`,loop:"",muted:"",autoplay:"",playsinline:""});m.muted=true;st.insertBefore(m,$("vers"));m.play?.().catch(()=>{});if(stage)stage.off=true;return}
  if(stage){stage.off=false;await stage.set(v);controls()}else if(fail)$("src").textContent="This phone could not start 3D. You can still judge the app version."}
