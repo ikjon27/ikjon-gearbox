@@ -123,6 +123,23 @@ Object.assign(MADE,{
     R:F(t,[[0,[-.16,G,.04,-6,0]],[.22,[-.16,G,.04,-6,4]],[.34,[-.27,.11,.26,-8,0]],[.42,[-.255,.055,.3,-10,0]],[.52,[-.2,.07,.46,-10,0]],[.62,[-.17,.1,.28,-8,6]],[.72,[-.16,G,.04,-6,0]],[1,[-.16,G,.04,-6,0]]]),
     la:[K(t,[[0,0],[.42,-10],[.55,16],[1,0]]),40,40],ra:[K(t,[[0,0],[.42,14],[.55,-14],[1,0]]),42,40],ball:[b[0],R,b[1]],fade:t>.94?(1-t)/.06:t<.05?t/.05:1}}},
 });
+/* full turn with the ball: sole, spin, other sole, push out */
+MADE.spin={name:"360° Turn",cyc:2.3,view:"front",adv:1.4,caps:[[0,"Sole on the ball, drag it back"],[.28,"Spin your body round the ball"],[.5,"Other sole takes it on"],[.72,"Push it forward and go"]],hits:[[.12,"R"],[.5,"L"],[.94,"R"]],
+  f:t=>{const b=K(t,[[0,[-.05,.42]],[.12,[-.05,.46]],[.3,[-.02,.34]],[.48,[.03,.52]],[.68,[.05,.92],1],[1,[-.05,1.82],1]]);
+   const r=t>=.12&&t<.3?toe([b[0],T,b[1]+K(t,[[.12,.02],[.3,-.02]])],K(t,[[.12,-4],[.3,50]]),K(t,[[.12,8],[.3,0]])):F(t,t<.12?[[0,[-.13,G,-.12,-6,20]],[.06,[-.1,.3,.2,-4,16]],[.12,[-.05,T,.48,-4,8]]]:[[.3,[-.02,T,.32,50,0]],[.37,[.2,.24,.42,110,10]],[.44,[.38,G,.52,158,0]],[.66,[.38,G,.52,215,10]],[.75,[.12,.17,.72,300,16]],[.84,[-.14,G,1.1,352,0]],[.94,[-.13,.05,1.24,354,24]],[1,[-.13,G,1.28,354,20]]]);
+   const l=t>=.5&&t<.68?toe([b[0],T,b[1]+K(t,[[.5,.0],[.68,.0]])],K(t,[[.5,206],[.68,290]]),2):F(t,t<.5?[[0,[.13,G,.1,6,0]],[.04,[.13,G+.02,.1,6,14]],[.1,[.24,G,.34,8,0]],[.33,[.26,G,.34,62,12]],[.41,[.2,.24,.42,140,14]],[.5,[.03,T,.55,206,2]]]:[[.68,[.05,T,.92,290,2]],[.76,[.14,.16,1.02,335,8]],[.84,[.15,G,1.06,364,0]],[.9,[.15,G+.02,1.08,364,20]],[.96,[.14,.09,1.35,366,10]],[1,[.13,G,1.5,366,0]]]);
+   return{p:[K(t,[[0,0],[.15,.09],[.46,.25],[.66,.24],[.84,.02],[1,0]]),K(t,[[0,.885],[.25,.86],[.5,.87],[.8,.86],[1,.885]]),K(t,[[0,0],[.15,.18],[.46,.46],[.66,.68],[.84,1.08],[1,1.4]])],yaw:K(t,[[0,0],[.16,4],[.48,180],[.68,270],[.84,356],[1,360]]),lean:11,twist:K(t,[[0,0],[.2,18],[.6,14],[.86,0],[1,0]]),look:[K(t,[[0,0],[.3,24],[.6,24],[.85,0],[1,0]]),16],L:l,R:r,la:[K(t,[[0,10],[.5,-14],[1,10]]),44,55],ra:[K(t,[[0,-10],[.5,-14],[1,-10]]),44,55],ball:[b[0],R,b[1]]}}};
+/* shielding: side-on, arm out, ball on the far foot */
+MADE.shield={name:"Control Under Pressure",cyc:3,view:"front",dummy:[.78,-.1],caps:[[0,"Low and side-on, arm out"],[.3,"Roll the ball away from pressure"],[.62,"Keep it on the far foot"]],hits:[[.06,"R"],[.56,"R"]],
+  f:t=>{const b=K(t,[[0,[-.2,.3]],[.1,[-.2,.3]],[.45,[-.46,.24]],[.6,[-.46,.24]],[.95,[-.2,.3]],[1,[-.2,.3]]]),d=K(t,[[0,0],[.1,0],[.45,-.14],[.6,-.14],[.95,0],[1,0]]);
+   return{p:[d+.02,.82+.01*Math.cos(t*4*Math.PI),0],yaw:-24,lean:16,side:K(t,[[0,-7],[.45,-10],[1,-7]]),look:[K(t,[[0,30],[.12,30],[.3,-16],[.5,-16],[.66,36],[.86,36],[1,30]]),14],L:F(t,[[0,[.24,G,-.08,-4,0]],[.24,[.24,G,-.08,-4,6]],[.33,[.16,.07,-.08,-6,8]],[.42,[.1,G,-.08,-8,0]],[.72,[.1,G,-.08,-8,4]],[.82,[.18,.07,-.08,-6,6]],[.9,[.24,G,-.08,-4,0]],[1,[.24,G,-.08,-4,0]]]),R:toe([b[0]+.005,T,b[1]],-26,4),la:[K(t,[[0,-4],[.5,8],[1,-4]]),74,24],ra:[-6,48,40],ball:[b[0],R,b[1]]}}};
+/* block tackle: ball first, body weight through it */
+MADE.tackle={name:"Block Tackle",cyc:2.6,view:"side",dummy:[-.06,1.5],caps:[[0,"Stay low, wait for the heavy touch"],[.28,"Step in beside the ball"],[.42,"Inside of the foot, ankle locked"],[.54,"Body weight through the ball"],[.7,"Win it and take it away"]],hits:[[.47,"R"]],
+  f:t=>{const b=K(t,[[0,[-.06,1.2]],[.1,[-.06,1.2]],[.34,[-.06,.86],1],[.47,[-.06,.84]],[.56,[-.08,.88]],[.8,[.34,1.02]],[1,[.42,1.04]]]);
+   return{p:[K(t,[[0,0],[.3,.05],[.48,.05],[.62,.04],[1,.1]]),K(t,[[0,.83],[.25,.84],[.48,.79],[.64,.82],[1,.86]]),K(t,[[0,-.05],[.2,.02],[.48,.52],[.6,.62],[.8,.64],[1,.64]])],lean:K(t,[[0,18],[.35,14],[.5,20],[.7,14],[1,10]]),twist:K(t,[[0,0],[.34,-16],[.5,10],[1,0]]),look:[K(t,[[0,0],[.6,0],[.85,24],[1,24]]),22],
+    L:A(t,[[0,[.15,.085,-.02,8,0,4]],[.2,[.15,.085,-.02,8,8,4]],[.28,[.16,.17,.32,6,12,4]],[.36,[.17,.085,.6,4,0,4]],[1,[.17,.085,.6,4,0,4]]]),
+    R:A(t,[[0,[-.15,.085,-.06,-10,0,6]],[.3,[-.15,.085,-.06,-14,10,8]],[.39,[-.14,.17,.3,-54,10,24]],[.47,[-.05,.105,.675,-82,0,40]],[.56,[-.06,.105,.71,-82,0,40]],[.66,[-.12,.13,.68,-40,4,14]],[.76,[-.13,.085,.6,-10,0,6]],[1,[-.13,.085,.6,-10,0,6]]]),
+    la:[K(t,[[0,10],[.36,34],[.5,-20],[1,8]]),K(t,[[0,44],[.5,50],[1,36]]),50],ra:[K(t,[[0,-10],[.36,-30],[.5,24],[1,-8]]),K(t,[[0,44],[.5,46],[1,36]]),50],ball:[b[0],R,b[1]],fade:t>.95?(1-t)/.05:t<.04?t/.04:1}}};
 MADE.rapid={...MADE.inside,name:"Rapid Cone Touches",cyc:.78,view:"front",gate:.135,caps:[[0,"Fast and light, never touch a cone"]]};
 MADE.taprot={...MADE.toetaps,name:"Toe Tap Rotations",cyc:4.6,view:"front",about:.25,caps:[[0,"Tap, tap and step round the ball"]],hits:[0,1,2,3].flatMap(i=>[[i/4,"R"],[i/4+.125,"L"]]),f:t=>({...MADE.toetaps.f((t*4)%1),rot:360*t})};
 /* turn any skill into frames: bones, ball position and true rolling */
@@ -134,7 +151,7 @@ export function bake(sk,fps=60){
 /* turn a whole frame by deg round point c, then put c at point to */
 function place(o,deg,c,to){const a=deg*rad,Q=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),a),m=v=>{v.x-=c[0];v.z-=c[1];v.applyQuaternion(Q);v.x+=to[0];v.z+=to[1]};m(o.pel);if(o.ball)m(o.ball);o.q=o.q.map(q=>Q.clone().multiply(q));return o}
 /* a turn repeated until the player is back where he started */
-function laps(sk,fps,n,one){const{deg,to,reps}=sk.next,all=[];let p=new THREE.Vector3();for(let r=0;r<reps;r++){for(let i=r?1:0;i<=n;i++){const f=one[i];all.push(place({pel:f.pel.clone(),q:f.q.map(q=>q.clone()),ball:f.ball.clone(),fade:1},deg*r,[0,0],[p.x,p.z]))}p.add(new THREE.Vector3(to[0],0,to[1]).applyAxisAngle(new THREE.Vector3(0,1,0),deg*r*rad))}
+function laps(sk,fps,n,one){const{deg,to,reps}=sk.next,all=[];let p=new THREE.Vector3();for(let r=0;r<reps;r++){for(let i=r?1:0;i<=n;i++){const f=one[i];all.push(place({pel:f.pel.clone(),q:f.q.map(q=>q.clone()),ball:f.ball&&f.ball.clone(),fade:1},deg*r,[0,0],[p.x,p.z]))}p.add(new THREE.Vector3(to[0],0,to[1]).applyAxisAngle(new THREE.Vector3(0,1,0),deg*r*rad))}
  const e=(l,k)=>Array.from({length:reps},(_,r)=>l.map(x=>[(x[0]+r)/reps,x[1]])).flat();return roll({...sk,cyc:sk.cyc*reps,caps:e(sk.caps),hits:e(sk.hits),fps,n:n*reps,frames:all})}
 function roll(sk){let q=new THREE.Quaternion();const a=new THREE.Vector3(),d=new THREE.Vector3();sk.frames.forEach((f,i)=>{if(i&&f.ball){d.copy(f.ball).sub(sk.frames[i-1].ball);const l=Math.hypot(d.x,d.z);if(l>1e-5)q=new THREE.Quaternion().setFromAxisAngle(a.set(d.z/l,0,-d.x/l),Math.min(l,.06)/R).multiply(q)}f.bq=q});return sk}
 /* the same recording can show more than one drill: [clip, changes] */
@@ -156,3 +173,4 @@ export function recorded(m,key){const n=m.f.length-1,frames=m.f.map((r,i)=>{cons
   return{pel:new THREE.Vector3(r[0],r[1],r[2]),q,ball,fade:m.b?Math.min(1,(m.f.length-1-i)/5,(i+1)/4):1}});
  if(m.carry)carry(m,frames);
  return roll({...m,f:undefined,b:undefined,n,cyc:n/m.fps,frames,hits:m.hits||(m.hit!=null?[[m.hit/n,"R"]]:[]),caps:m.hit!=null?SHOT(m.hit/n):CAPS[key]})}
+export { K, F, A, G, T, R, toe, roll, place, laps };
