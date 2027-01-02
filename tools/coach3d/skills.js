@@ -3,7 +3,9 @@
    - recorded: real players from the CMU motion library (moves.json), the ball is added by us */
 import * as THREE from "three";
 import { solve, fk, BI } from "./coach3d.js";
-import { FLOOR } from "./floor.js";
+import { FLOOR, ready as readyFloor } from "./floor.js";
+import "./rehab.js";
+readyFloor();
 const mix=(a,b,k)=>typeof a==="number"?a+(b-a)*k:a.map((v,i)=>v+(b[i]-v)*k), ease=k=>k*k*(3-2*k);
 /* key frames [[time, value, "l"?], …] from 0 to 1 ("l" = steady speed into this key) */
 const K=(t,ks)=>{if(t<=ks[0][0])return ks[0][1];for(let i=1;i<ks.length;i++)if(t<=ks[i][0]){const a=ks[i-1],b=ks[i],k=(t-a[0])/(b[0]-a[0]||1);return mix(a[1],b[1],b[2]?k:ease(k))}return ks[ks.length-1][1]};

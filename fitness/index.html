@@ -441,6 +441,7 @@ textarea{width:100%;min-height:70px;border:1px solid var(--line);border-radius:1
 </div></footer>
 <dialog id="exDlg"><div class="dlg" id="exDlgBody"></div></dialog>
 <div class="gate" id="gate" hidden></div>
+<script src="/assets/ik3d.js"></script>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const REG={knee:"Knee",ankle:"Ankle",foot:"Foot",shin:"Shin",thigh:"Thigh",hip:"Hip & groin",back:"Back & core",shoulder:"Shoulder",elbow:"Elbow & wrist",general:"Full body"};
@@ -728,9 +729,14 @@ const photo=(id,cls)=>`<div class="photo ${cls||""}" role="img" aria-label="Phot
 const thumb=(id,cls)=>PHOTOS.has(id)?photo(id,cls):demo(id,false,cls);
 /* exercises worked one side at a time: run left and right equally (or the injured side only) */
 const SIDED=new Set(["quad_set","slr","heel_slide","prone_hang","patellar_mob","tke","step_up","step_down","split_squat","bulgarian","decline_squat","sl_bridge","clamshell","hip_abd","sl_rdl","iso_ham","sl_calf_raise","eccentric_heel_drop","band_4way","ankle_abc","knee_to_wall","calf_stretch","sl_balance","star_reach","short_foot","towel_scrunch","plantar_stretch","ball_roll","rathleff","side_plank","open_book","pendulum","er_band","ir_band","wrist_iso","ecc_wrist","pron_sup","grip","forearm_stretch","hip_flexor_stretch","ham_stretch","copenhagen","side_lunge","reverse_lunge","sl_hop","lateral_hop","sl_squat","leg_ext","quad_stretch","knee_to_chest","side_er","side_add","glute_kickback","hip_circles","carry","nerve_glide","bird_dog","toe_yoga"]);
-let demoMode="photo";
-function demoBlock(id){if(!PHOTOS.has(id))return demo(id,true);
- return `<div class="seg" role="group" aria-label="Demo type"><button data-dm="photo" aria-pressed="${demoMode==="photo"}">Photo</button><button data-dm="anim" aria-pressed="${demoMode==="anim"}">Animation</button></div>`+(demoMode==="photo"?photo(id,"demo"):demo(id,true))}
+let demoMode="3d";
+const has3=id=>!!(window.IK3E&&IK3E.on(id));
+window.IK3_STEPS=id=>(FX[id]?FX[id][3]:EX[id][3]);
+const L3={uz:{"Side":"Yon","Front":"Old","Close-up":"Yaqin","Behind":"Orqa","Slow":"Sekin","Photo":"Rasm","Animation":"Animatsiya","Loading 3D…":"3D yuklanmoqda…"},ru:{"Side":"Сбоку","Front":"Спереди","Close-up":"Ближе","Behind":"Сзади","Slow":"Медленно","Photo":"Фото","Animation":"Анимация","Loading 3D…":"Загрузка 3D…"}};
+window.IK3_TR=s=>(L3[S.lang]||{})[s]||tr(s);
+document.addEventListener("ik3-off",()=>render());
+function demoBlock(id){if(FX[id]&&!has3(id))return iconTile(FX[id][6],"demo");const ph=PHOTOS.has(id),d3=has3(id),m=demoMode==="3d"&&!d3?"anim":demoMode==="photo"&&!ph?(d3?"3d":"anim"):demoMode,o=[d3&&["3d","3D"],ph&&["photo","Photo"],!FX[id]&&["anim","Animation"]].filter(Boolean);
+ return (o.length>1?`<div class="seg" role="group" aria-label="Demo type">${o.map(x=>`<button data-dm="${x[0]}" aria-pressed="${m===x[0]}">${IK3_TR(x[1])}</button>`).join("")}</div>`:"")+(m==="3d"?IK3E.html(id):m==="photo"?photo(id,"demo"):demo(id,true))}
 REG.neck="Neck";REG.shin="Shin & calf";
 Object.assign(EX,{
 sl_squat:["Single-leg squat to box","knee","Quads, glutes, knee control",["Stand on one leg in front of a box or chair.","Slowly sit back until you lightly touch the box.","Stand up on the same leg, knee in line with the 2nd toe."],"Use a higher box to make it easier.","Box or chair","Strength","sl_squat"],
@@ -840,8 +846,8 @@ function fx(id){const f=FX[id];if(f)return{id,name:f[0],area:f[1],target:f[2],st
  const e=EX[id];return{id,name:e[0],area:AREAOF[id]||"core",target:e[2],steps:e[3],tip:e[4],type:e[6],own:false}}
 const iconSVG=(n,sz)=>`<svg viewBox="0 0 48 48" width="${sz||28}" height="${sz||28}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${ICONS[n]||ICONS.core}</svg>`;
 const iconTile=(n,cls)=>`<div class="${cls||"mini"} itile" aria-hidden="true">${iconSVG(n,cls==="demo"?96:30)}</div>`;
-const visMini=id=>FX[id]?iconTile(FX[id][6],"mini"):thumb(id,"mini");
-const visBig=id=>FX[id]?iconTile(FX[id][6],"demo"):demoBlock(id);
+const visMini=id=>FX[id]?(has3(id)?`<div class="mini"><img class="ik3t" src="${IK3E.thumb(id)}" alt="" loading="lazy"></div>`:iconTile(FX[id][6],"mini")):thumb(id,"mini");
+const visBig=id=>demoBlock(id);
 const fmtT=s=>s>=60?(s%60?`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")} ${t("min")}`:`${s/60} ${t("min")}`):`${s} ${t("sec")}`;
 const ONE_SIDED=new Set(["reverse_lunge","sl_rdl","bulgarian","split_squat","step_up","side_lunge","sl_bridge","clamshell","hip_abd","fire_hydrant","glute_kickback","side_plank","bird_dog","hip_circles","hip_flexor_stretch","ham_stretch","quad_stretch","calf_stretch","knee_to_chest","open_book","sl_balance","carry"]);
 const doseTxt=x=>x.max?t("ch_max"):!x.t&&!x.r?"":(x.s>1?x.s+" × ":"")+(x.t?fmtT(x.t):x.r)+(ONE_SIDED.has(x.e)?" "+t("each"):"");

@@ -19,8 +19,8 @@ function fx(id){const f=FX[id];if(f)return{id,name:f[0],area:f[1],target:f[2],st
  const e=EX[id];return{id,name:e[0],area:AREAOF[id]||"core",target:e[2],steps:e[3],tip:e[4],type:e[6],own:false}}
 const iconSVG=(n,sz)=>`<svg viewBox="0 0 48 48" width="${sz||28}" height="${sz||28}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${ICONS[n]||ICONS.core}</svg>`;
 const iconTile=(n,cls)=>`<div class="${cls||"mini"} itile" aria-hidden="true">${iconSVG(n,cls==="demo"?96:30)}</div>`;
-const visMini=id=>FX[id]?iconTile(FX[id][6],"mini"):thumb(id,"mini");
-const visBig=id=>FX[id]?iconTile(FX[id][6],"demo"):demoBlock(id);
+const visMini=id=>FX[id]?(has3(id)?`<div class="mini"><img class="ik3t" src="${IK3E.thumb(id)}" alt="" loading="lazy"></div>`:iconTile(FX[id][6],"mini")):thumb(id,"mini");
+const visBig=id=>demoBlock(id);
 const fmtT=s=>s>=60?(s%60?`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")} ${t("min")}`:`${s/60} ${t("min")}`):`${s} ${t("sec")}`;
 const ONE_SIDED=new Set(["reverse_lunge","sl_rdl","bulgarian","split_squat","step_up","side_lunge","sl_bridge","clamshell","hip_abd","fire_hydrant","glute_kickback","side_plank","bird_dog","hip_circles","hip_flexor_stretch","ham_stretch","quad_stretch","calf_stretch","knee_to_chest","open_book","sl_balance","carry"]);
 const doseTxt=x=>x.max?t("ch_max"):!x.t&&!x.r?"":(x.s>1?x.s+" × ":"")+(x.t?fmtT(x.t):x.r)+(ONE_SIDED.has(x.e)?" "+t("each"):"");
