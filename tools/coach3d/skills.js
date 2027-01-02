@@ -11,7 +11,7 @@ const R=.11, rad=Math.PI/180;
 const toe=(p,yaw=0,pitch=0)=>{const c=Math.cos(pitch*rad),s=Math.sin(pitch*rad),y=-.059*c-.127*s,z=-.059*s+.127*c,cy=Math.cos(yaw*rad),sy=Math.sin(yaw*rad);return{a:[p[0]-z*sy,p[1]-y,p[2]-z*cy],yaw,pitch}};
 const F=(t,ks)=>{const v=K(t,ks);return toe(v.slice(0,3),v[3],v[4])};           /* [x,y,z,yaw,pitch] */
 const A=(t,ks)=>{const v=K(t,ks);return{a:v.slice(0,3),yaw:v[3],pitch:v[4],knee:v[5]||0}};
-const mir=(s,dz=0)=>{const f=x=>({a:[-x.a[0],x.a[1],x.a[2]+dz],yaw:-x.yaw,pitch:x.pitch,knee:x.knee});return{...s,p:[-s.p[0],s.p[1],s.p[2]+dz],yaw:-(s.yaw||0),tilt:-(s.tilt||0),twist:-(s.twist||0),side:-(s.side||0),look:s.look&&[-s.look[0],s.look[1]],L:f(s.R),R:f(s.L),la:s.ra,ra:s.la,ball:[-s.ball[0],s.ball[1],s.ball[2]+dz]}};
+const mir=(s,dz=0)=>{const f=x=>({a:[-x.a[0],x.a[1],x.a[2]+dz],yaw:-x.yaw,pitch:x.pitch,knee:x.knee});return{...s,p:[-s.p[0],s.p[1],s.p[2]+dz],yaw:-(s.yaw||0),tilt:-(s.tilt||0),twist:-(s.twist||0),side:-(s.side||0),look:s.look&&[-s.look[0],s.look[1]],L:f(s.R),R:f(s.L),la:s.ra,ra:s.la,ball:s.ball&&[-s.ball[0],s.ball[1],s.ball[2]+dz]}};
 const halves=(f,dz=0)=>t=>t<.5?f(t*2):mir(f(t*2-1),dz);
 const G=.026,T=.246;
 
@@ -37,6 +37,11 @@ export const MADE={
    const r=F(t,[[0,[-.34,G,-.03,-6,0]],[.05,[-.34,G,-.03,-6,4]],[.17,[-.06,.2,.5,-4,10]],[.27,[-.2,.27,.86,-8,4]],[.36,[-.46,.16,.8,-16,0]],[.44,[-.56,G,.68,-22,0]],[.64,[-.56,G,.68,-22,8]],[.76,[-.28,.13,.9,-10,30]],[.9,[.07,.08,1.26,0,4]],[.97,[.1,G,1.32,4,0]],[1,[.1,G,1.32,4,0]]]);
    const l=F(t,[[0,[-.1,G,.12,-4,0]],[.26,[-.1,G,.12,-4,0]],[.43,[-.1,G+.008,.13,-10,42]],[.5,[-.17,.11,.36,-20,30]],[.57,[-.22,.06,.62,-30,14]],[.68,[-.02,.1,.92,-16,8]],[.82,[.34,G,1.17,6,0]],[1,[.34,G,1.17,6,0]]]);
    return{p:[K(t,[[0,-.2],[.4,-.34],[.52,-.35],[.76,.02],[1,.2]]),K(t,[[0,.885],[.3,.88],[.47,.83],[.72,.88],[1,.885]]),K(t,[[0,.0],[.25,.24],[.47,.5],[.75,.9],[1,1.2]])],lean:K(t,[[0,13],[.45,17],[1,13]]),tilt:K(t,[[0,0],[.42,7],[.62,-5],[1,0]]),side:K(t,[[0,0],[.4,15],[.64,-10],[1,0]]),twist:K(t,[[0,0],[.3,-14],[.6,8],[1,0]]),look:[0,16],L:l,R:r,la:[K(t,[[0,10],[.3,34],[.6,-24],[1,-10]]),36,55],ra:[K(t,[[0,-10],[.3,-30],[.6,28],[1,10]]),36,55],ball:[b[0],R,b[1]]}},1.2)},
+ feint:{name:"Body Feint",cyc:3,view:"front",adv:2.4,caps:[[0,"Step wide, drop the shoulder"],[.26,"Push off and go the other way"],[.5,"Now fake the other side"],[.76,"Push off and go"]],hits:[[.285,"L"],[.785,"R"]],
+  f:halves(t=>{const b=K(t,[[0,[-.2,.42],1],[.57,[-.19,.8],1],[.72,[.0,1.2],1],[1,[.2,1.62],1]]);
+   const r=F(t,[[0,[-.34,G,-.03,-6,0]],[.05,[-.34,G,-.03,-6,4]],[.17,[-.42,.13,.2,-10,10]],[.28,[-.55,.1,.52,-18,2]],[.36,[-.58,G,.64,-22,0]],[.44,[-.58,G,.64,-22,0]],[.64,[-.56,G,.68,-22,8]],[.76,[-.28,.13,.9,-10,30]],[.9,[.07,.08,1.26,0,4]],[.97,[.1,G,1.32,4,0]],[1,[.1,G,1.32,4,0]]]);
+   const l=F(t,[[0,[-.1,G,.12,-4,0]],[.26,[-.1,G,.12,-4,0]],[.43,[-.1,G+.008,.13,-10,42]],[.5,[-.17,.11,.36,-20,30]],[.57,[-.22,.06,.62,-30,14]],[.68,[-.02,.1,.92,-16,8]],[.82,[.34,G,1.17,6,0]],[1,[.34,G,1.17,6,0]]]);
+   return{p:[K(t,[[0,-.2],[.4,-.34],[.52,-.35],[.76,.02],[1,.2]]),K(t,[[0,.885],[.3,.88],[.47,.83],[.72,.88],[1,.885]]),K(t,[[0,.0],[.25,.24],[.47,.5],[.75,.9],[1,1.2]])],lean:K(t,[[0,13],[.45,17],[1,13]]),tilt:K(t,[[0,0],[.42,7],[.62,-5],[1,0]]),side:K(t,[[0,0],[.4,20],[.64,-10],[1,0]]),twist:K(t,[[0,0],[.3,-14],[.6,8],[1,0]]),look:[0,16],L:l,R:r,la:[K(t,[[0,10],[.3,34],[.6,-24],[1,-10]]),36,55],ra:[K(t,[[0,-10],[.3,-30],[.6,28],[1,10]]),36,55],ball:[b[0],R,b[1]]}},1.2)},
  pass:{name:"Wall Pass (inside of the foot)",cyc:2.6,view:"side",wall:3.3,caps:[[0,"Cushion the ball"],[.16,"Standing foot next to the ball"],[.44,"Ankle locked, hit the middle"],[.58,"Follow through to the target"],[.8,"Get ready for the return"]],hits:[[0,"R"],[.5,"R"]],
   f:t=>{const bz=K(t,[[0,.32],[.07,.25],[.3,.4],[.5,.4],[.73,3.19,1],[1,.32,1]]);
    return{p:[K(t,[[0,.05],[.5,.06],[1,.05]]),K(t,[[0,.89],[.46,.875],[.56,.9],[1,.89]]),K(t,[[0,0],[.22,0],[.42,.19],[.56,.29],[.68,.24],[.86,0],[1,0]])],lean:K(t,[[0,8],[.4,10],[.56,6],[1,8]]),twist:K(t,[[0,0],[.38,-20],[.58,14],[.8,0],[1,0]]),look:[0,K(t,[[0,26],[.5,26],[.66,4],[.9,16],[1,26]])],
@@ -60,11 +65,77 @@ export const MADE={
     R:A(t,[[0,[-.11,.085,-.03,-8,0,4]],[.17,[-.11,.085,-.03,-8,4,4]],[.33,[-.1,.58,.27,-4,24,4]],[.4,[-.1,.52,.24,-4,24,4]],[.54,[-.11,.14,.08,-6,8,4]],[.64,[-.1,.34,.12,-4,0,4]],[.73,[-.09,.305,.305,-2,2,4]],[.88,[-.09,.305,.305,-2,2,4]],[1,[-.11,.085,-.03,-8,0,4]]]),
     la:[K(t,[[0,10],[.33,-16],[.6,6],[1,10]]),K(t,[[0,30],[.33,58],[.6,34],[1,30]]),30],ra:[K(t,[[0,10],[.33,-22],[.6,6],[1,10]]),K(t,[[0,30],[.33,54],[.6,34],[1,30]]),30],ball:[-.1,Math.max(R,y),z],fade:t>.94?(1-t)/.06:t<.05?t/.05:1}}}
 };
+/* ---------- second set: home ball mastery, turns, warm-up ---------- */
+const sway=(c,a=16)=>({la:[-a*c,32,55],ra:[a*c,32,55]});
+/* turns that send the ball behind the standing leg; the player ends 90° to the left, .5 m on */
+function behind(kind){const z=kind==="cruyff"?.1:-.12,D=[.5,z-.1],Lz=kind==="cruyff"?.46:.24,tc=kind==="drag"?.44:.48;
+ const ball=t=>kind==="lturn"?K(t,[[0,[-.1,.45]],[.16,[-.1,.45]],[.36,[-.13,z+.1]],[tc,[-.13,z+.07]],[.58,[.22,z],1],[.74,[.66,z],1],[1,[.95,z]]]):kind==="drag"?K(t,[[0,[-.1,.45]],[.16,[-.1,.45]],[.34,[-.13,.06]],[tc,[.0,z],1],[.58,[.3,z],1],[.74,[.68,z],1],[1,[.95,z]]]):K(t,[[0,[-.1,.45]],[.4,[-.1,.45]],[.5,[-.06,.22],1],[.6,[.2,z+.02],1],[.76,[.66,z],1],[1,[.95,z]]]);
+ return t=>{const b=ball(t);let r;const end=[[.62,[-.13,G,z+.02,48,0]],[.74,[-.13,G,z+.02,58,26]],[.84,[.16,.15,z+.03,74,24]],[.95,[.5,G,D[1]+.13,82,0]],[1,[.5,G,D[1]+.13,82,0]]];
+  const up=[[0,[-.13,G,0,-8,0]],[.05,[-.13,G,0,-8,6]],[.11,[-.12,.3,.24,-6,14]],[.16,[-.1,T,.47,-4,8]]];
+  if(kind==="lturn")r=t<.16?F(t,up):t<.36?toe([b[0],T,b[1]+K(t,[[.16,.02],[.36,-.03]])],-4,K(t,[[.16,8],[.36,0]])):F(t,[[.36,[-.13,T,z+.07,-4,0]],[.42,[-.3,.14,z+.06,-14,4]],[tc,[-.285,.05,z+.07,-8,0]],[.55,[-.12,.06,z+.03,6,0]],...end]);
+  else if(kind==="drag")r=t<.16?F(t,up):t<tc?toe([b[0]-.01,T,b[1]+K(t,[[.16,.02],[.34,-.01],[tc,0]])],K(t,[[.16,-4],[tc,14]]),K(t,[[.16,8],[.34,0]])):F(t,[[tc,[-.01,T,z,14,0]],[.53,[-.08,.22,z-.04,26,0]],...end]);
+  else r=F(t,[[0,[-.13,G,0,-8,0]],[.1,[-.13,G,0,-8,16]],[.22,[-.17,.34,-.34,-14,44]],[.31,[-.28,.22,.4,0,12]],[.36,[-.24,.17,.62,30,8]],[.4,[-.1,.09,.64,64,4]],[.5,[-.04,.07,.4,74,0]],[.57,[-.06,.08,.2,66,0]],...end]);
+  const L=F(t,[[0,[.13,G,0,8,0]],[.03,[.13,G,0,8,8]],[.08,[.14,.1,Lz*.6,8,12]],[.14,[.15,G,Lz,8,0]],[.56,[.15,G,Lz,10,0]],[.63,[.17,G+.01,Lz,40,22]],[.7,[.33,.13,(Lz+D[1]-.13)/2+.05,76,18]],[.79,[.5,G,D[1]-.13,98,0]],[1,[.5,G,D[1]-.13,98,0]]]);
+  return{p:[K(t,[[0,0],[.16,.07],[.45,.07],[.6,.04],[.74,.24],[.9,.46],[1,.5]]),K(t,[[0,.885],[.3,.87],[.55,.845],[.8,.865],[1,.885]]),K(t,[[0,0],[.16,Lz*.55],[.45,Lz*.5],[.6,(Lz+z)*.5],[.84,D[1]+.02],[1,D[1]]])],yaw:K(t,[[0,0],[.44,0],[.84,86],[1,90]]),lean:K(t,[[0,10],[.3,12],[.6,15],[1,10]]),twist:K(t,[[0,0],[.22,kind==="cruyff"?-20:-4],[.44,8],[.66,16],[1,0]]),look:[K(t,[[0,-6],[.5,8],[.64,20],[1,-6]]),22],L,R:r,
+   la:[K(t,[[0,0],[.25,kind==="cruyff"?34:14],[.5,-16],[.8,20],[1,0]]),K(t,[[0,30],[.25,46],[.7,34],[1,30]]),45],ra:[K(t,[[0,0],[.25,-24],[.5,20],[.8,-20],[1,0]]),34,45],ball:[b[0],R,b[1]]}}}
+const TURN={view:"front",next:{deg:90,to:[.5,0],reps:4}};
+Object.assign(MADE,{
+ lturn:{name:"L-Turn",cyc:2.5,...TURN,next:{deg:90,to:[.5,-.22],reps:4},caps:[[0,"Pull the ball back with the sole"],[.36,"Inside pushes it behind the standing leg"],[.6,"Turn and take it with the other foot"]],hits:[[.17,"R"],[.48,"R"]],f:behind("lturn")},
+ drag:{name:"Drag Behind",cyc:2.4,...TURN,next:{deg:90,to:[.5,-.22],reps:4},caps:[[0,"Sole on the outside half of the ball"],[.2,"Roll it behind the standing leg in one move"],[.56,"Turn and take it with the other foot"]],hits:[[.17,"R"]],f:behind("drag")},
+ cruyff:{name:"Cruyff Turn",cyc:2.4,...TURN,next:{deg:90,to:[.5,0],reps:4},caps:[[0,"Shape to kick: big backswing"],[.3,"Inside of the foot, round the front of the ball"],[.46,"Drag it behind the standing leg"],[.62,"Turn and go"]],hits:[[.41,"R"]],f:behind("cruyff")},
+ outside:{name:"Outside-Outside Touches",cyc:1.9,view:"feet",caps:[[0,"Toe down, push with the outside"],[.25,"Hop across to the other side"],[.5,"Push it back with the other outside"],[.75,"Hop across"]],hits:[[.02,"R"],[.52,"L"]],
+  f:halves(t=>{const bx=K(t,[[0,.17],[.1,.075,1],[.25,-.06,1],[.5,-.145,1],[1,-.17]]);
+   return{p:[K(t,[[0,.45],[.18,.36],[.6,-.4],[1,-.45]]),K(t,[[0,.87],[.25,.885],[.42,.91],[.62,.865],[1,.87]]),.02],lean:13,side:K(t,[[0,5],[.5,0],[1,-5]]),tilt:K(t,[[0,3],[.3,-4],[1,-3]]),look:[K(t,[[0,-22],[.5,0],[1,22]]),24],
+    R:F(t,[[0,[.33,.06,.27,16,16]],[.1,[.22,.06,.27,16,16]],[.2,[.06,.1,.16,6,8]],[.36,[-.3,.13,.04,-4,6]],[.52,[-.6,G,.03,-10,0]],[1,[-.6,G,.03,-10,0]]]),
+    L:F(t,[[0,[.6,G,.03,10,0]],[.2,[.6,G,.03,10,4]],[.3,[.56,G+.02,.03,8,28]],[.46,[.2,.14,-.06,4,14]],[.66,[-.25,.11,.0,0,8]],[.78,[-.36,.09,.04,-6,8]],[.9,[-.385,.08,.24,-14,14]],[1,[-.33,.06,.27,-16,16]]]),
+    la:[K(t,[[0,-10],[1,10]]),38,50],ra:[K(t,[[0,10],[1,-10]]),38,50],ball:[bx,R,.27]}})},
+ inout:{name:"Inside-Outside Touches",cyc:1.35,view:"feet",caps:[[0,"Inside pushes the ball across"],[.45,"Outside brings it back"]],hits:[[0,"R"],[.5,"R"]],
+  f:t=>{const c=Math.cos(t*2*Math.PI),bx=-.12-.1*c;return{p:[.07,.885+.008*Math.cos(t*4*Math.PI),-.01],lean:13,tilt:1.5*c,look:[-8,25],L:toe([.17,G,-.03],8),
+    R:F(t,[[0,[-.375,.05,.29,-10,0]],[.09,[-.33,.05,.3,-8,0]],[.2,[-.33,.13,.16,-8,8]],[.34,[-.05,.17,.1,6,12]],[.44,[.11,.1,.17,14,16]],[.5,[.125,.06,.28,16,16]],[.58,[.115,.06,.29,16,16]],[.7,[.04,.13,.16,8,12]],[.84,[-.26,.17,.1,-6,8]],[.93,[-.38,.09,.18,-10,2]],[1,[-.375,.05,.29,-10,0]]]),la:[14*c,40,55],ra:[-14*c,36,55],ball:[bx,R,.3]}}},
+ pullpush:{name:"Pull & Push",cyc:2.5,view:"side",caps:[[0,"Pull the ball back with the sole"],[.24,"Push it forward with the laces"],[.42,"Swap feet"],[.5,"Pull back with the other foot"],[.74,"Push it forward with the laces"],[.92,"Swap feet"]],hits:[[.02,"R"],[.27,"R"],[.52,"L"],[.77,"L"]],
+  f:halves(t=>{const b=K(t,[[0,[-.07,.44]],[.06,[-.07,.44]],[.36,[-.06,.22]],[.54,[-.05,.21]],[.84,[.07,.44]],[1,[.07,.44]]]);
+   const r=t<.36?toe([b[0],T,b[1]+K(t,[[0,.02],[.36,-.03]])],-4,K(t,[[0,8],[.36,0]])):F(t,[[.36,[-.06,T,.19,-4,0]],[.43,[-.1,.27,.07,-4,14]],[.5,[-.07,.1,-.02,-2,34]],[.55,[-.05,.075,.03,0,32]],[.7,[.02,.09,.18,2,26]],[.79,[-.08,.11,.1,-4,10]],[.87,[-.13,G,0,-8,0]],[1,[-.13,G,0,-8,0]]]);
+   return{p:[K(t,[[0,.04],[.3,.07],[.75,.05],[1,-.04]]),K(t,[[0,.885],[.45,.87],[1,.885]]),-.01],lean:12,twist:K(t,[[0,-4],[.45,-8],[.65,6],[1,4]]),look:[0,24],L:F(t,[[0,[.13,G,0,8,0]],[.86,[.13,G,0,8,0]],[.93,[.11,.25,.2,6,16]],[1,[.07,T,.46,4,8]]]),R:r,la:[K(t,[[0,20],[.5,-16],[.7,18],[1,-10]]),30,48],ra:[K(t,[[0,-10],[.5,18],[.7,-18],[1,20]]),30,48],ball:[b[0],R,b[1]]}})},
+ croqueta:{name:"La Croqueta",cyc:2.1,view:"front",adv:1.5,caps:[[0,"Inside of the right foot pushes it across"],[.12,"Left inside takes it away at once"],[.5,"Now the other way: left to right"],[.62,"Right inside takes it away"]],hits:[[.0,"R"],[.14,"L"],[.5,"L"],[.64,"R"]],
+  f:halves(t=>{const b=K(t,[[0,[-.2,.35]],[.28,[.15,.42],1],[.6,[.19,.85],1],[1,[.2,1.1]]]);
+   return{p:[K(t,[[0,-.07],[.24,.1],[.5,.1],[1,.07]]),K(t,[[0,.87],[.26,.85],[.6,.875],[1,.87]]),K(t,[[0,0],[.28,.16],[.6,.48],[1,.75]])],lean:14,side:K(t,[[0,4],[.22,-9],[.6,0],[1,-4]]),tilt:K(t,[[0,0],[.25,4],[1,0]]),look:[0,20],
+    R:F(t,[[0,[-.36,.05,.33,-10,0]],[.1,[-.25,.05,.36,-6,0]],[.18,[-.13,G,.36,-4,0]],[.5,[-.13,G,.36,-4,2]],[.6,[-.14,G+.02,.38,-4,30]],[.72,[-.18,.14,.6,-6,14]],[.84,[-.2,G,.85,-8,0]],[1,[-.2,G,.85,-8,0]]]),
+    L:F(t,[[0,[.2,G,.1,8,0]],[.06,[.2,G,.1,8,8]],[.16,[.32,.1,.2,10,8]],[.28,[.31,.05,.4,12,0]],[.4,[.33,.06,.56,8,0]],[.5,[.27,G,.68,8,0]],[.76,[.27,G,.68,8,4]],[.83,[.3,.05,.72,8,20]],[.92,[.38,.11,.98,10,6]],[1,[.36,.05,1.08,10,0]]]),
+    la:[K(t,[[0,16],[.28,-14],[.7,18],[1,-10]]),40,55],ra:[K(t,[[0,-10],[.28,18],[.7,-18],[1,16]]),40,55],ball:[b[0],R,b[1]]}},.75)},
+ rollcut:{name:"Roll & Cut",cyc:2.2,view:"feet",caps:[[0,"Roll the ball across with the sole"],[.4,"Plant beside it"],[.54,"Inside of the other foot cuts it back"]],hits:[[.02,"R"],[.58,"L"]],
+  f:t=>{const bx=K(t,[[0,-.17],[.04,-.17],[.4,.15],[.58,.17],[.9,-.17],[1,-.17]]),on=K(t,[[.04,-.04],[.4,.03]]);
+   const r=t>=.03&&t<.38?toe([bx+on,T-Math.max(0,Math.abs(on)-.03)*.4,.235],-4,3):F(t,t<.03?[[0,[-.21,T,.235,-4,3]],[.03,[-.21,T,.235,-4,3]]]:[[.38,[.17,T,.235,-4,3]],[.44,[.06,.24,.16,-6,10]],[.54,[-.24,G,.0,-10,0]],[.84,[-.24,G,.0,-10,2]],[.92,[-.25,.24,.14,-8,10]],[1,[-.21,T,.235,-4,3]]]);
+   return{p:[K(t,[[0,.1],[.35,.15],[.56,-.03],[.8,-.02],[1,.1]]),K(t,[[0,.885],[.5,.865],[1,.885]]),-.01],lean:13,twist:K(t,[[0,0],[.5,8],[.68,-10],[1,0]]),look:[bx*50,25],R:r,
+    L:F(t,[[0,[.32,G,.05,12,0]],[.44,[.32,G,.05,12,0]],[.52,[.38,.11,.16,14,6]],[.58,[.335,.05,.24,12,0]],[.68,[.245,.06,.24,8,0]],[.78,[.28,.09,.1,10,6]],[.86,[.32,G,.05,12,0]],[1,[.32,G,.05,12,0]]]),la:[K(t,[[0,16],[.5,24],[.68,-18],[1,16]]),36,50],ra:[K(t,[[0,-16],[.5,-20],[.68,20],[1,-16]]),36,50],ball:[bx,R,.235]}}},
+ thighjug:{name:"Thigh Juggling",cyc:1.08,view:"front",caps:[[0,"Thigh flat, ball just above the waist"],[.5,"Left, right. Soft and even"]],hits:[[0,"R"],[.5,"L"]],
+  f:t=>{const u=(t%.5)*2,s=t<.5?-1:1,T2=.54,foot=(w,sg)=>{w=(w+1)%1;return A(w,[[0,[sg*.1,.56,.26,sg*4,24,sg*4]],[.1,[sg*.1,.52,.24,sg*4,24,sg*4]],[.34,[sg*.12,.1,-.02,sg*8,4,sg*4]],[.4,[sg*.12,.085,-.02,sg*8,0,sg*4]],[.68,[sg*.12,.085,-.02,sg*8,0,sg*4]],[.76,[sg*.12,.13,-.02,sg*8,14,sg*4]],[1,[sg*.1,.56,.26,sg*4,24,sg*4]]])};
+   return{p:[.05*Math.cos(t*2*Math.PI),.9+.008*Math.cos(t*4*Math.PI),0],lean:-2,tilt:-2*Math.cos(t*2*Math.PI),look:[0,14],L:foot(t-.5,1),R:foot(t,-1),la:[-8,46,40],ra:[-8,46,40],ball:[s*.1*(1-2*u),1.03+4.905*T2*T2*u*(1-u),.32]}}},
+ knees:{name:"High Knees",cyc:.64,view:"side",caps:[[0,"Knees to hip height, quick feet, tall chest"]],hits:[],
+  f:t=>{const foot=(w,sg)=>{w=(w+1)%1;return A(w,[[0,[sg*.1,.5,.26,0,8,0]],[.14,[sg*.1,.42,.24,0,8,0]],[.36,[sg*.11,.12,.02,sg*4,16,0]],[.42,[sg*.11,.1,.0,sg*4,8,0]],[.58,[sg*.11,.1,-.02,sg*4,10,0]],[.68,[sg*.11,.16,-.06,sg*4,40,0]],[.84,[sg*.1,.36,.04,0,36,0]],[1,[sg*.1,.5,.26,0,8,0]]])},c=Math.cos(t*2*Math.PI);
+   return{p:[0,.915+.02*Math.cos(t*4*Math.PI+.4),0],lean:4,twist:5*c,look:[0,2],L:foot(t-.5,1),R:foot(t,-1),la:[44*c,10,88],ra:[-44*c,10,88],ball:null}}},
+ gate:{name:"Open & Close the Gate",cyc:4.4,view:"front",caps:[[0,"Knee up to hip height"],[.13,"Open: turn the hip out"],[.27,"Close: bring it back across"],[.5,"Other leg: knee up"],[.63,"Open: turn the hip out"],[.77,"Close: bring it back across"]],hits:[],
+  f:halves(t=>({p:[K(t,[[0,0],[.14,.08],[.84,.08],[1,0]]),.9,0],lean:2,tilt:K(t,[[0,0],[.2,2],[.8,2],[1,0]]),look:[0,4],L:toe([.11,G,.07],8),
+    R:A(t,[[0,[-.11,.085,-.05,-8,0,0]],[.06,[-.11,.1,-.06,-8,14,0]],[.24,[-.1,.52,.33,-4,14,0]],[.3,[-.1,.52,.33,-4,14,0]],[.5,[-.5,.52,.02,-80,14,-38]],[.58,[-.5,.52,.02,-80,14,-38]],[.76,[-.06,.52,.33,4,14,0]],[.95,[-.11,.1,-.04,-8,6,0]],[1,[-.11,.085,-.05,-8,0,0]]]),la:[0,58,20],ra:[0,58,20],ball:null}))},
+ receive:{name:"Receive Across the Body",cyc:2.9,view:"front",caps:[[0,"Look over your shoulder first"],[.2,"Body open, let it run across you"],[.4,"Back foot takes it forward"],[.62,"Head up, ready to play"]],hits:[[.42,"R"]],
+  f:t=>{const b=t<.42?K(t,[[0,[2.6,.42]],[.42,[-.1,.3],1]]):K(t,[[.42,[-.1,.3]],[.72,[-.02,1.05],1],[1,[.0,1.5],1]]);
+   return{p:[K(t,[[0,0],[.3,.09],[.5,.08],[.7,0],[1,0]]),K(t,[[0,.89],[.3,.87],[.42,.86],[.7,.885],[1,.89]]),K(t,[[0,0],[.42,.03],[.6,.1],[.84,0],[1,0]])],yaw:K(t,[[0,28],[.36,28],[.56,0],[.86,0],[1,28]]),lean:9,twist:K(t,[[0,0],[.1,-14],[.24,6],[.42,-6],[.55,6],[1,0]]),look:[K(t,[[0,30],[.07,-52],[.14,-52],[.25,34],[.42,-22],[.56,0],[.85,0],[1,30]]),K(t,[[0,10],[.14,2],[.3,18],[.42,26],[.7,10],[1,10]])],
+    L:F(t,[[0,[.17,G,.1,40,0]],[.46,[.17,G,.1,40,0]],[.54,[.16,G+.02,.1,16,12]],[.6,[.15,G,.1,6,0]],[.86,[.15,G,.1,6,0]],[.92,[.16,.07,.1,20,6]],[1,[.17,G,.1,40,0]]]),
+    R:F(t,[[0,[-.16,G,.04,-6,0]],[.22,[-.16,G,.04,-6,4]],[.34,[-.27,.11,.26,-8,0]],[.42,[-.255,.055,.3,-10,0]],[.52,[-.2,.07,.46,-10,0]],[.62,[-.17,.1,.28,-8,6]],[.72,[-.16,G,.04,-6,0]],[1,[-.16,G,.04,-6,0]]]),
+    la:[K(t,[[0,0],[.42,-10],[.55,16],[1,0]]),40,40],ra:[K(t,[[0,0],[.42,14],[.55,-14],[1,0]]),42,40],ball:[b[0],R,b[1]],fade:t>.94?(1-t)/.06:t<.05?t/.05:1}}},
+});
+MADE.rapid={...MADE.inside,name:"Rapid Cone Touches",cyc:.78,view:"front",gate:.135,caps:[[0,"Fast and light, never touch a cone"]]};
+MADE.taprot={...MADE.toetaps,name:"Toe Tap Rotations",cyc:4.6,view:"front",about:.25,caps:[[0,"Tap, tap and step round the ball"]],hits:[0,1,2,3].flatMap(i=>[[i/4,"R"],[i/4+.125,"L"]]),f:t=>({...MADE.toetaps.f((t*4)%1),rot:360*t})};
 /* turn any skill into frames: bones, ball position and true rolling */
 export function bake(sk,fps=60){
  if(sk.frames)return sk;const n=Math.round(sk.cyc*fps),out=[];
- for(let i=0;i<=n;i++){const s=sk.f(i/n===1&&!sk.adv?0:Math.min(i/n,.99999));const r=solve(s);out.push({pel:r.pel,q:r.q,ball:new THREE.Vector3(...s.ball),fade:s.fade??1})}
+ for(let i=0;i<=n;i++){const s=sk.f(i/n===1&&!sk.adv&&!sk.next?0:Math.min(i/n,.99999));const r=solve(s),o={pel:r.pel,q:r.q,ball:s.ball?new THREE.Vector3(...s.ball):null,fade:s.fade??1};if(s.rot)place(o,s.rot,[0,sk.about],[0,sk.about]);out.push(o)}
+ if(sk.next)return laps(sk,fps,n,out);
  return roll({...sk,fps,n,frames:out})}
+/* turn a whole frame by deg round point c, then put c at point to */
+function place(o,deg,c,to){const a=deg*rad,Q=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),a),m=v=>{v.x-=c[0];v.z-=c[1];v.applyQuaternion(Q);v.x+=to[0];v.z+=to[1]};m(o.pel);if(o.ball)m(o.ball);o.q=o.q.map(q=>Q.clone().multiply(q));return o}
+/* a turn repeated until the player is back where he started */
+function laps(sk,fps,n,one){const{deg,to,reps}=sk.next,all=[];let p=new THREE.Vector3();for(let r=0;r<reps;r++){for(let i=r?1:0;i<=n;i++){const f=one[i];all.push(place({pel:f.pel.clone(),q:f.q.map(q=>q.clone()),ball:f.ball.clone(),fade:1},deg*r,[0,0],[p.x,p.z]))}p.add(new THREE.Vector3(to[0],0,to[1]).applyAxisAngle(new THREE.Vector3(0,1,0),deg*r*rad))}
+ const e=(l,k)=>Array.from({length:reps},(_,r)=>l.map(x=>[(x[0]+r)/reps,x[1]])).flat();return roll({...sk,cyc:sk.cyc*reps,caps:e(sk.caps),hits:e(sk.hits),fps,n:n*reps,frames:all})}
 function roll(sk){let q=new THREE.Quaternion();const a=new THREE.Vector3(),d=new THREE.Vector3();sk.frames.forEach((f,i)=>{if(i&&f.ball){d.copy(f.ball).sub(sk.frames[i-1].ball);const l=Math.hypot(d.x,d.z);if(l>1e-5)q=new THREE.Quaternion().setFromAxisAngle(a.set(d.z/l,0,-d.x/l),Math.min(l,.06)/R).multiply(q)}f.bq=q});return sk}
 /* the same recording can show more than one drill: [clip, changes] */
 export const VARIANT={long:["shot_a",{goal:0,gate:0,dir:[.5,3.1,15]}],first:["shot_c",{feed:[3.4,0,-1.2]}],dribble:["jog",{carry:.2}],carry:["sprint",{carry:.55}]};
