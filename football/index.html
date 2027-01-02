@@ -369,6 +369,16 @@ nav.tabs button.active{ color:var(--teal); }
 .exphoto .credit{ position:absolute; right:8px; bottom:6px; font-size:.58rem; color:rgba(255,255,255,0.7); }
 .phtoggle{ position:absolute; right:8px; top:8px; z-index:3; border:none; background:rgba(255,255,255,0.92); color:#12324D; font-weight:bold; font-size:.7rem; padding:5px 10px; border-radius:999px; box-shadow:0 2px 6px rgba(0,0,0,.2); }
 .pstage .pbadge{ z-index:3; }
+/* 3D player */
+.is3d{ aspect-ratio:4/3; }
+.s3{ position:absolute; inset:0; z-index:2; animation:s3in .35s ease; } @keyframes s3in{ from{ opacity:0; } }
+.s3c{ position:absolute; inset:0; width:100% !important; height:100% !important; cursor:grab; }
+.s3cap{ position:absolute; left:8px; right:8px; bottom:46px; text-align:center; pointer-events:none; } .s3cap span{ display:inline-block; background:rgba(12,30,46,.82); color:#fff; font-size:.78rem; line-height:1.3; font-weight:bold; padding:5px 11px; border-radius:12px; } .s3cap span:empty{ display:none; }
+.s3v{ position:absolute; left:8px; right:8px; bottom:8px; display:flex; gap:6px; justify-content:center; }
+.s3v button{ flex:1; max-width:96px; min-height:32px; border:none; border-radius:999px; background:rgba(255,255,255,.9); color:#12324D; font-weight:bold; font-size:.72rem; padding:0 4px; } .s3v button.on{ background:#12324D; color:#fff; }
+.s3wait{ position:absolute; left:50%; top:10px; transform:translateX(-50%); z-index:3; background:rgba(12,30,46,.82); color:#fff; font-size:.7rem; font-weight:bold; padding:5px 11px; border-radius:999px; white-space:nowrap; }
+.pstage.is3d .pbadge{ bottom:auto; top:10px; } .pstage.is3d .s3wait{ top:auto; bottom:10px; }
+.cel3{ position:relative; width:100%; max-width:340px; aspect-ratio:4/3; margin:0 auto 12px; border-radius:16px; overflow:hidden; }
 </style>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="/rehab/icons/favicon-48.png" sizes="48x48" type="image/png">
@@ -1691,6 +1701,107 @@ const T = [
 T.forEach(([en, uz, ru])=>{ I18N.uz[en] = uz; I18N.ru[en] = ru; });
 })();
 (function(){ [["Athlete Body · Beginner","Atlet tanasi · Boshlang'ich","Тело атлета · Начальный"],["Athlete Body · Intermediate","Atlet tanasi · O'rta","Тело атлета · Средний"],["Athlete Body · Advanced","Atlet tanasi · Yuqori","Тело атлета · Продвинутый"]].forEach(([e,u,r])=>{ I18N.uz[e]=u; I18N.ru[e]=r; }); })();
+(function(){ const T = [["Loading 3D…", "3D yuklanmoqda…", "Загрузка 3D…"],
+["Side", "Yon", "Сбоку"],
+["Front", "Old", "Спереди"],
+["Close-up", "Yaqin", "Ближе"],
+["Watch the ball all the way into your hands.", "To'pni qo'lingizga tushguncha kuzating.", "Следите за мячом до самых рук."],
+["Keep both feet on the ground until the ball has left your hands.", "To'p qo'lingizdan chiqquncha ikkala oyoq yerda tursin.", "Держите обе ноги на земле, пока мяч не покинет руки."],
+["Behind", "Orqa", "Сзади"],
+["3D moves", "3D harakatlar", "3D-движения"],
+["{0} moves · turn the camera", "{0} ta harakat · kamerani aylantiring", "Движений: {0} · вращайте камеру"],
+["Watch from any side. Slow it down. Copy it.", "Istalgan tomondan ko'ring. Sekinlashtiring. Takrorlang.", "Смотрите с любой стороны. Замедляйте. Повторяйте."],
+["Some of the running and shooting movement comes from mocap.cs.cmu.edu (created with funding from NSF EIA-0196217).", "Yugurish va zarba harakatlarining bir qismi mocap.cs.cmu.edu dan olingan (NSF EIA-0196217 mablag'i bilan yaratilgan).", "Часть движений бега и удара взята с mocap.cs.cmu.edu (создано при финансировании NSF EIA-0196217)."],
+["⚽ 3D player — turn the camera and see every move from the side, front, feet or behind (Skills → 3D moves).", "⚽ 3D futbolchi — kamerani aylantiring va har bir harakatni yondan, olddan, oyoqdan yoki orqadan ko'ring (Ko'nikmalar → 3D harakatlar).", "⚽ 3D-игрок — вращайте камеру и смотрите движение сбоку, спереди, у ног или сзади (Навыки → 3D-движения)."],
+["Penalty Kick", "Penalti", "Пенальти"],
+["Same run-up, same spot, every time.", "Har safar bir xil yugurish, bir xil nuqta.", "Каждый раз один и тот же разбег и одна точка."],
+["5 kicks per set, pick your corner first", "Har setda 5 zarba, avval burchakni tanlang", "5 ударов за подход, сначала выберите угол"],
+["Choose your corner before you walk back", "Orqaga yurishdan oldin burchakni tanlang", "Выберите угол до того, как отойдёте для разбега"],
+["Same calm run-up every time", "Har safar bir xil xotirjam yugurish", "Каждый раз одинаковый спокойный разбег"],
+["Plant beside the ball, strike through the middle", "Tayanch oyoqni to'p yoniga qo'ying, o'rtasiga zarba bering", "Опорная нога рядом с мячом, удар в середину"],
+["Throw-In", "Yon chiziqdan to'p tashlash", "Вбрасывание"],
+["A legal throw that reaches your teammate.", "Qoidaga mos, sherigingizga yetib boradigan tashlash.", "Бросок по правилам, который дойдёт до партнёра."],
+["8 throws per set, both feet on the ground", "Har setda 8 marta, ikkala oyoq yerda", "8 бросков за подход, обе ноги на земле"],
+["Both hands behind the ball", "Ikkala qo'l to'p orqasida", "Обе руки за мячом"],
+["Bring the ball back behind your head", "To'pni bosh orqasiga olib boring", "Заведите мяч за голову"],
+["Throw over your head, both feet on the ground", "Bosh ustidan tashlang, ikkala oyoq yerda", "Бросайте из-за головы, обе ноги на земле"],
+["Goalkeeper: High Save", "Darvozabon: baland to'p", "Вратарь: верхний мяч"],
+["Reach the high ball and tip it over.", "Baland to'pga yeting va uni darvoza ustidan oshirib yuboring.", "Дотянитесь до верхнего мяча и переведите его через ворота."],
+["6 saves per set, soft throws from a partner", "Har setda 6 ta, sherigingiz yengil tashlaydi", "6 сейвов за подход, партнёр мягко бросает"],
+["Set position: knees soft, hands ready", "Tayyor holat: tizza yumshoq, qo'llar tayyor", "Стойка: колени мягкие, руки готовы"],
+["Push off the foot nearest the ball", "To'pga yaqin oyoq bilan itariling", "Оттолкнитесь ближней к мячу ногой"],
+["Strong hands, tip it over the bar", "Qo'llar kuchli, to'pni to'sin ustidan oshiring", "Крепкие руки, переведите мяч над перекладиной"],
+["Goalkeeper: Low Save", "Darvozabon: past to'p", "Вратарь: нижний мяч"],
+["Get your body behind the low ball.", "Past to'p orqasiga tanangizni qo'ying.", "Поставьте корпус за нижним мячом."],
+["Small steps, stay low", "Mayda qadamlar, past turing", "Мелкие шаги, оставайтесь низко"],
+["Body behind the ball", "Tana to'p orqasida", "Корпус за мячом"],
+["Hold it tight to your chest", "Ko'kragingizga mahkam bosing", "Крепко прижмите к груди"],
+["Small steps while the ball comes", "To'p kelguncha mayda qadamlar", "Мелкие шаги, пока мяч катится"],
+["One touch: inside of the foot, ankle locked", "Bitta tegish: oyoq ichi, to'piq qattiq", "Одно касание: внутренняя сторона, голеностоп жёсткий"],
+["Back on your toes straight away", "Darhol yana oyoq uchiga turing", "Сразу снова на носки"],
+["Move early, eyes on the ball", "Erta harakatlaning, ko'z to'pda", "Двигайтесь заранее, глаза на мяче"],
+["Lift the foot to meet it", "Oyoqni to'pga qarab ko'taring", "Поднимите ногу навстречу мячу"],
+["Give way with the foot: take the speed off", "Oyoqni orqaga oling: tezligini so'ndiring", "Уступите стопой: погасите скорость"],
+["Ball down and ready to play", "To'p yerda, o'yinga tayyor", "Мяч на земле, готов к игре"],
+["Run up at an angle", "Burchak ostida yugurib keling", "Разбег под углом"],
+["Plant the foot beside the ball", "Tayanch oyoqni to'p yoniga qo'ying", "Опорная нога рядом с мячом"],
+["Laces through the middle", "Oyoq usti bilan o'rtasiga uring", "Подъёмом в середину мяча"],
+["Follow through, land balanced", "Harakatni davom ettiring, muvozanatda tushing", "Доведите удар, приземлитесь в балансе"],
+["Laces, body over the ball", "Oyoq usti, tana to'p ustida", "Подъём, корпус над мячом"],
+["Low follow through to the target", "Oyoqni nishonga qarab past davom ettiring", "Низкое доведение ноги к цели"],
+["A small touch every stride. Ball close", "Har qadamda yengil tegish. To'p yaqin", "Лёгкое касание на каждом шаге. Мяч близко"],
+["Push it ahead with the laces, then run", "Oyoq usti bilan oldinga suring, keyin yuguring", "Протолкните вперёд подъёмом и бегите"],
+["Drive the knees, swing the arms from the shoulder", "Tizzani kuchli ko'taring, qo'lni yelkadan harakatlantiring", "Выносите колени, работайте руками от плеча"],
+["Relaxed shoulders, light steps", "Yelkalar bo'sh, qadamlar yengil", "Плечи расслаблены, шаги лёгкие"],
+["Run in", "Yugurib keling", "Набегайте"],
+["Short steps, hips low", "Qisqa qadamlar, tos past", "Короткие шаги, таз низко"],
+["Stop balanced, ready to go again", "Muvozanatda to'xtang, yana yugurishga tayyor", "Остановитесь в балансе, готовы бежать снова"],
+["Step beside the ball", "To'p yoniga qadam qo'ying", "Шаг рядом с мячом"],
+["Inside of the foot, ankle locked", "Oyoq ichi, to'piq qattiq", "Внутренняя сторона, голеностоп жёсткий"],
+["Follow through to the target", "Harakatni nishonga davom ettiring", "Доведите ногу к цели"],
+["Ankle locked, toes slightly up", "To'piq qattiq, oyoq uchi sal yuqori", "Голеностоп жёсткий, носок чуть вверх"],
+["Change feet, same soft touch", "Oyoqni almashtiring, o'sha yumshoq tegish", "Смените ногу, то же мягкое касание"],
+["Change feet", "Oyoqni almashtiring", "Смените ногу"],
+["Small push to start", "Boshlash uchun yengil surish", "Лёгкий толчок для начала"],
+["Circle with the right foot", "O'ng oyoq bilan aylantiring", "Круг правой ногой"],
+["Circle with the left foot", "Chap oyoq bilan aylantiring", "Круг левой ногой"],
+["Go! Outside of the right foot", "Ketdik! O'ng oyoqning tashqi tomoni", "Вперёд! Внешней стороной правой"],
+["Ball goes back behind the head", "To'p bosh orqasiga o'tadi", "Мяч уходит за голову"],
+["Throw over the head, both feet down", "Bosh ustidan tashlang, ikkala oyoq yerda", "Бросок из-за головы, обе ноги на земле"],
+["Set position: hands ready", "Tayyor holat: qo'llar tayyor", "Стойка: руки готовы"],
+["Push off the near foot", "Yaqin oyoq bilan itariling", "Толчок ближней ногой"],
+["Strong hands, tip it over", "Qo'llar kuchli, ustidan oshiring", "Крепкие руки, переведите мяч"],
+["Body behind the ball, hold it tight", "Tana to'p orqasida, mahkam ushlang", "Корпус за мячом, держите крепко"],
+["Low, side-on, on your toes", "Past, yonbosh, oyoq uchida", "Низко, боком, на носках"],
+["Ball in reach: step in", "To'p yetarli masofada: qadam bosing", "Мяч в зоне досягаемости: вступайте"],
+["Match every move", "Har bir harakatga moslashing", "Повторяйте каждое движение"],
+["Knee slide", "Tizzada sirpanish", "Скольжение на коленях"],
+["Arms to the crowd", "Qo'llar tomoshabinlarga", "Руки к трибунам"],
+["Jump and punch the air", "Sakrang va musht ko'taring", "Прыжок и кулак вверх"],
+["Lower the hips, push off the outside foot", "Tosni tushiring, tashqi oyoq bilan itariling", "Опустите таз, толчок внешней ногой"],
+["Drive out of the turn", "Burilishdan kuchli chiqing", "Мощно выходите из поворота"],
+["Soft touch with the sole, then swap", "Tag bilan yengil tegish, keyin almashtiring", "Мягкое касание подошвой, затем смена"],
+["Small touches, inside to inside. Knees soft", "Mayda tegishlar, ichdan ichga. Tizza yumshoq", "Короткие касания внутренними сторонами. Колени мягкие"],
+["Roll the ball across with the sole", "To'pni tag bilan yonga dumalating", "Прокатите мяч в сторону подошвой"],
+["Stop it with the inside", "Oyoq ichi bilan to'xtating", "Остановите внутренней стороной"],
+["Roll it back with the other foot", "Boshqa oyoq bilan qaytaring", "Прокатите назад другой ногой"],
+["Pull the ball back with the sole", "To'pni tag bilan orqaga torting", "Оттяните мяч подошвой"],
+["Push it out with the inside", "Oyoq ichi bilan chiqaring", "Вытолкните внутренней стороной"],
+["Pull back with the other foot", "Boshqa oyoq bilan torting", "Оттяните другой ногой"],
+["Push it out", "Chiqaring", "Вытолкните"],
+["Circle the ball, drop the shoulder", "To'pni aylaning, yelkani tushiring", "Обведите мяч ногой, опустите плечо"],
+["Push off and go the other way", "Itariling va boshqa tomonga keting", "Оттолкнитесь и уходите в другую сторону"],
+["Circle with the other foot", "Boshqa oyoq bilan aylantiring", "Круг другой ногой"],
+["Push off and go", "Itariling va keting", "Оттолкнитесь и уходите"],
+["Cushion the ball", "To'pni yumshoq qabul qiling", "Мягко примите мяч"],
+["Standing foot next to the ball", "Tayanch oyoq to'p yonida", "Опорная нога рядом с мячом"],
+["Ankle locked, hit the middle", "To'piq qattiq, o'rtasiga uring", "Голеностоп жёсткий, бейте в середину"],
+["Get ready for the return", "Qaytishiga tayyorlaning", "Готовьтесь к отскоку"],
+["Watch the ball drop", "To'p tushishini kuzating", "Следите, как падает мяч"],
+["Lift the thigh, then give way", "Sonni ko'taring, keyin yumshating", "Поднимите бедро, затем уступите"],
+["Let it fall in front of you", "Oldingizga tushsin", "Дайте ему упасть перед собой"],
+["Sole on the ball: ready to play", "Tag to'p ustida: o'yinga tayyor", "Подошва на мяче: готовы играть"]];
+T.forEach(([en, uz, ru])=>{ I18N.uz[en] = I18N.uz[en] || uz; I18N.ru[en] = I18N.ru[en] || ru; }); })();
 (function(){ I18N.uz["h"] = "soat"; I18N.ru["h"] = "ч"; })();
 (function(){ [["Animation","Animatsiya","Анимация"],["Photo","Rasm","Фото"],["Start","Boshlanish","Начало"],["Finish","Yakun","Конец"]].forEach(([e,u,r])=>{ I18N.uz[e]=u; I18N.ru[e]=r; }); })();
 
@@ -2040,7 +2151,7 @@ const CATEGORY_CUES = {
 };
 
 function allExercises(){ return CATEGORIES.flatMap(c=>EXERCISES[c.id]); }
-function exByName(n){ return allExercises().concat(WARMUP, COOLDOWN, typeof HOME_NEW !== "undefined" ? HOME_NEW.concat(HOME_WARM_NEW) : [], typeof FIT !== "undefined" ? FIT.concat(FIT_WARM_NEW) : [], typeof PREV_EX !== "undefined" && PREV_EX ? PREV_EX : []).find(x=>x.n===n); }
+function exByName(n){ return allExercises().concat(WARMUP, COOLDOWN, typeof HOME_NEW !== "undefined" ? HOME_NEW.concat(HOME_WARM_NEW) : [], typeof FIT !== "undefined" ? FIT.concat(FIT_WARM_NEW) : [], typeof PREV_EX !== "undefined" && PREV_EX ? PREV_EX : [], typeof EX3_NEW !== "undefined" ? EX3_NEW : []).find(x=>x.n===n); }
 function exTime(sets, work, rest){ return sets*work + Math.max(0, sets-1)*rest; }
 
 /* ============================================================
@@ -3016,7 +3127,7 @@ class Animator {
     if(this.cv.width !== w || this.cv.height !== h){ this.cv.width = w; this.cv.height = h; }
   }
   render(){
-    if(!this.scene) return;
+    if(!this.scene || this.s3) return;
     this.fit();
     const c = this.ctx, s = this.cv.width/AW;
     c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, this.cv.width, this.cv.height);
@@ -5396,6 +5507,7 @@ function drawThumbs(root){
     const ex = exByName(cv.dataset.thumb); if(!ex) return;
     const ctx = cv.getContext("2d"); const s = cv.width/AW; ctx.setTransform(s,0,0,s,0,0);
     try{ sceneFor(ex).draw(ctx, 0.42, 0); }catch(e){}
+    if(use3d(ex)){ const k = EX3[ex.n], im = new Image(); im.onload = ()=>{ ctx.setTransform(k[1] ? -1 : 1, 0, 0, 1, k[1] ? cv.width : 0, 0); ctx.drawImage(im, 0, 0, cv.width, cv.height); }; im.src = "coach3d/t/" + k[0] + ".jpg"; return; }
     const ph = photoMode() && EXPHOTO[ex.n]; if(ph){ const im = new Image(); im.onload = ()=>{ const s2 = Math.max(cv.width/im.width, cv.height/im.height), w = im.width*s2, h = im.height*s2;
       ctx.setTransform(1,0,0,1,0,0); ctx.fillStyle = "#1A2630"; ctx.fillRect(0,0,cv.width,cv.height); ctx.drawImage(im, (cv.width-w)/2, (cv.height-h)/2, w, h); }; im.src = ph[ph.length-1]; }
   });
@@ -5451,7 +5563,7 @@ function openDemo(ex, item){
   $("dRx").innerHTML = (item && item.kind === "test") ? `<span class="tag o">${esc(L(benchOf(item.test).how))}</span>`
     : `<span class="tag">${L("{0} sets", sets.sets)} × ${fmtWork(sets.work)}</span>${sets.rest ? `<span class="tag o">${L("{0}s rest", sets.rest)}</span>` : ""}${ex.eq.filter(e=>e!=="none").map(e=>`<span class="tag p">${equipLabel(e)}</span>`).join("")}`
     + (ex.mus ? `<div class="muschips">🔥 ${ex.mus.map(m=>`<span>${L(MUSCLE_NAMES[m] || m)}</span>`).join("")}</div>` : "");
-  $("dSteps").innerHTML = ex.steps.map((s,i)=>`<li data-i="${i}"><i>${i+1}</i><span>${esc(L(s))}</span></li>`).join("") + `<li style="background:#FFF6EC;border-color:#F6D9B8"><i style="background:#F6D9B8">💡</i><span>${esc(L(CATEGORY_CUES[ex.catId] || ""))}</span></li>`;
+  $("dSteps").innerHTML = ex.steps.map((s,i)=>`<li data-i="${i}"><i>${i+1}</i><span>${esc(L(s))}</span></li>`).join("") + `<li style="background:#FFF6EC;border-color:#F6D9B8"><i style="background:#F6D9B8">💡</i><span>${esc(L(ex.cue || CATEGORY_CUES[ex.catId] || ""))}</span></li>`;
   $("dTry").style.display = item && item.kind === "test" ? "none" : "";
   $("demoBg").classList.add("open");
   if(!demoAnim) demoAnim = new Animator($("dCanvas"));
@@ -5519,12 +5631,24 @@ $("buildBtn").onclick = ()=>{
 };
 
 /* ---------------- skills ---------------- */
+function open3dLib(){
+  currentSkill = "__3d"; state.settings.demo3d = true; saveState();
+  const items = EX3_NEW.concat(Object.keys(EX3).filter(n=> !EX3_NEW.some(x=>x.n===n)).map(exByName).filter(Boolean)).map(ex=> mainItem(ex, dose(ex, {}))); thumbJobs = [];
+  $("view-skill").innerHTML = `<div class="pagehead art"><img src="coach3d/t/shot_b.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div class="ov"><button class="back" id="skBack">${L("← Skills")}</button><div><h2>⚽ ${L("3D moves")}</h2><p>${esc(L("Watch from any side. Slow it down. Copy it."))}</p></div></div></div>
+    <div class="label">${L("Exercises · tap to watch the 1-minute demo")}</div><div class="exlist" id="skList">${items.map((it,i)=>exRow(it, i, {eq:true})).join("")}</div>
+    <p class="hint mt12">${esc(L("Some of the running and shooting movement comes from mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)."))}</p>`;
+  $("skBack").onclick = ()=> switchTab("skills");
+  drawThumbs($("view-skill"));
+  $("skList").querySelectorAll(".ex").forEach(b=> b.onclick = ()=> openDemo(items[+b.dataset.idx].ex, items[+b.dataset.idx]));
+  showView("skill");
+}
 function renderSkills(){
   const { count } = categoryMinutes(30);
   $("skillGrid").innerHTML = CATEGORIES.map(c=>`<button class="scard" data-c="${c.id}"><div class="art">${pic(c.id)}</div><div class="sc"><b>${c.icon} ${L(c.name)}</b><span>${count[c.id] ? L("{0} done this month", count[c.id]) : L("{0} exercises", EXERCISES[c.id].length)}</span></div></button>`).join("");
   $("skillGrid").innerHTML += `<button class="scard fit" data-fit="1"><div class="art">${pic("fit-int")}</div><div class="sc"><b>💪 ${L("Athlete Body")}</b><span>${L("{0} exercises · strength to mobility", FIT.length)}</span></div></button>`;
+  if(has3d()) $("skillGrid").innerHTML += `<button class="scard" data-three="1"><div class="art"><img src="coach3d/t/shot_b.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div><div class="sc"><b>⚽ ${L("3D moves")}</b><span>${L("{0} moves · turn the camera", Object.keys(EX3).length)}</span></div></button>`;
   $("skillGrid").innerHTML += `<button class="scard home" data-home="1"><div class="art">${pic("home-mastery")}</div><div class="sc"><b>🏠 ${L("At home")}</b><span>${L("{0} drills · ball only", homeDrills().length)}</span></div></button>`;
-  $("skillGrid").querySelectorAll(".scard").forEach(b=> b.onclick = ()=>{ if(b.dataset.home){ returnTab = "skills"; openHomeLib(); } else if(b.dataset.fit){ returnTab = "skills"; openFitLib(); } else openSkill(b.dataset.c); });
+  $("skillGrid").querySelectorAll(".scard").forEach(b=> b.onclick = ()=>{ if(b.dataset.three){ open3dLib(); } else if(b.dataset.home){ returnTab = "skills"; openHomeLib(); } else if(b.dataset.fit){ returnTab = "skills"; openFitLib(); } else openSkill(b.dataset.c); });
 }
 let currentSkill = null;
 function openSkill(cid){
@@ -5866,9 +5990,53 @@ async function shareWorkout(r, sess){
    so play / pause / slow-mo keep working. Toggle: 📷 ↔ ✏️
    ============================================================ */
 function photoMode(){ return state.settings.demoMode !== "anim"; }
+/* ============================================================
+   3D PLAYER — original IKJON player, real recorded movement and hand-made drills.
+   Source: tools/coach3d. Loaded only when a 3D demo is opened; photo and animation stay as a switch and as a fallback.
+   [clip, mirrored (left foot)]
+   ============================================================ */
+const EX3 = { "Wall Passes":["pass"], "One-Touch Wall Passing":["onetouch"], "Weak-Foot Passing":["pass",1], "Pass Through Gates":["pass_r"], "Long Driven Passing":["long"],
+  "Close Control Dribbling":["dribble"], "Weak-Foot Dribbling":["dribble",1], "Ball-Carrying Speed Run":["carry"],
+  "Instep Power Shots":["shot_b"], "First-Time Finishing":["first"], "Weak-Foot Shooting":["shot_d"],
+  "First Touch Out of the Air":["air"], "Thigh & Chest Control":["thigh"], "Sole Rolls Control":["sole"],
+  "180° / 360° Turns":["turn"], "Deceleration Drill":["stop"], "10m Sprints":["sprint"], "Flying 20m Sprint":["sprint"],
+  "Fast Toe Taps":["toetaps"], "Light Ball Touches":["toetaps"], "Inside-Inside Touches":["inside"], "V-Cuts":["vcut"], "Scissors & Stepovers":["step_r"],
+  "Defensive Stance & Jockeying":["def_b"], "1v1 Containing":["def_a"], "Jog & Skips":["jog"], "Juggling — Feet":["jug_a"],
+  "Penalty Kick":["pen_a"], "Throw-In":["throw"], "Goalkeeper: High Save":["gk_high"], "Goalkeeper: Low Save":["gk_low"] };
+/* extra moves that are only in the 3D library (they do not change the 30-day programs) */
+const EX3_NEW = [["Penalty Kick","shooting","Same run-up, same spot, every time.","5 kicks per set, pick your corner first",["Choose your corner before you walk back","Same calm run-up every time","Plant beside the ball, strike through the middle"]],
+  ["Throw-In","passing","A legal throw that reaches your teammate.","8 throws per set, both feet on the ground",["Both hands behind the ball","Bring the ball back behind your head","Throw over your head, both feet on the ground"]],
+  ["Goalkeeper: High Save","defending","Reach the high ball and tip it over.","6 saves per set, soft throws from a partner",["Set position: knees soft, hands ready","Push off the foot nearest the ball","Strong hands, tip it over the bar"]],
+  ["Goalkeeper: Low Save","defending","Get your body behind the low ball.","6 saves per set, soft throws from a partner",["Small steps, stay low","Body behind the ball","Hold it tight to your chest"]]]
+  .map(([n, cat, d, target, steps])=> Object.assign(E(n, d, ["ball"], "3x40/40", target, steps, { s:"side", t:"jog" }), { catId:cat }, /^Goal/.test(n) ? { cue:"Watch the ball all the way into your hands." } : n === "Throw-In" ? { cue:"Keep both feet on the ground until the ball has left your hands." } : {}));
+let no3d = false;
+const has3d = (()=>{ let r; return ()=>{ if(r === undefined){ try{ const c = document.createElement("canvas"), g = c.getContext("webgl2"); r = !!g && !!window.Worker; if(g){ const x = g.getExtension("WEBGL_lose_context"); if(x) x.loseContext(); } }catch(e){ r = false; } } return r && !no3d; }; })();
+function use3d(ex){ return !!EX3[ex.n] && state.settings.demo3d !== false && has3d(); }
+function load3d(){ if(!load3d.p) load3d.p = new Promise((ok, no)=>{ const s = document.createElement("script"); s.src = "coach3d/coach3d.js"; s.onload = ()=> IK3D.start(t=>{ const c = document.querySelector(".s3cap span"); if(c) c.textContent = t ? L(t) : ""; }, fail3d).then(ok, no); s.onerror = no; document.head.appendChild(s); }); return load3d.p; }
+let redraw3d = null;
+function fail3d(){ no3d = true; if(redraw3d) redraw3d(); }
+function attach3d(anim, stage, ex, redraw){
+  const k = EX3[ex.n], wait = document.createElement("div"), my = anim.want3 = {};
+  stage.classList.add("is3d"); wait.className = "s3wait"; wait.textContent = L("Loading 3D…"); stage.appendChild(wait); redraw3d = redraw;
+  load3d().then(async st=>{
+    await st.set(k[0]); if(anim.want3 !== my || !stage.isConnected) return;
+    wait.remove(); const box = document.createElement("div"); box.className = "s3";
+    box.innerHTML = `<div class="s3cap"><span></span></div><div class="s3v">${[["side","Side"],["front","Front"],["feet","Close-up"],["back","Behind"]].filter(v=> v[0] !== "feet" || !/^(gk|throw)/.test(k[0])).map(v=>`<button type="button" data-v="${v[0]}">${L(v[1])}</button>`).join("")}</div>`;
+    box.prepend(st.el); stage.appendChild(box); st.flip = !!k[1]; st.link = anim; st.cap = null; st.size(); anim.s3 = true;
+    const on = ()=> box.querySelectorAll("button").forEach(b=> b.classList.toggle("on", b.dataset.v === st.view)); on();
+    box.querySelectorAll("button").forEach(b=> b.onclick = e=>{ e.stopPropagation(); st.camTo(b.dataset.v); on(); });
+  }).catch(()=>{ if(anim.want3 === my) fail3d(); else no3d = true; });
+}
 function attachExPhoto(anim, stage, ex, redraw){
-  stage.querySelectorAll(".exphoto, .phtoggle").forEach(e=> e.remove());
-  anim.ph = null;
+  stage.querySelectorAll(".exphoto, .phtoggle, .s3, .s3wait").forEach(e=> e.remove());
+  anim.ph = null; anim.s3 = false; anim.want3 = null; stage.classList.remove("is3d"); redraw3d = null;
+  if(EX3[ex.n] && has3d()){
+    const is = use3d(ex), b = document.createElement("button"); b.className = "phtoggle"; b.type = "button";
+    b.textContent = is ? (EXPHOTO[ex.n] && photoMode() ? "📷 " + L("Photo") : "✏️ " + L("Animation")) : "⚽ 3D";
+    b.onclick = e=>{ e.stopPropagation(); state.settings.demo3d = !is; saveState(); redraw(); };
+    if(!is && EXPHOTO[ex.n]) b.style.top = "42px";
+    stage.appendChild(b); if(is){ attach3d(anim, stage, ex, redraw); return; }
+  }
   const ph = EXPHOTO[ex.n];
   if(!ph) return;
   const btn = document.createElement("button");
@@ -6172,6 +6340,9 @@ function finishPlayer(){
     <button class="donebtn mt12" id="pSave">${L("Save workout")}</button>
     ${r.done ? "" : `<button class="btn light block mt8" id="pDiscard">${L("Discard")}</button>`}</div>`;
   if($("pShare")) $("pShare").onclick = ()=> shareWorkout(r, pl.sess);
+  if(r.done && window.IK3D && load3d.p && !no3d && state.settings.demo3d !== false && !matchMedia("(prefers-reduced-motion: reduce)").matches) load3d().then(async st=>{
+    const big = document.querySelector("#pBody .summary .big"); if(!big) return; await st.set(["cel_a","cel_b","cel_c"][new Date().getDate() % 3]); if(!big.isConnected) return;
+    st.link = null; st.flip = false; if(st.mir) st.mirror(false); st.playing = true; st.speed = 1; const d = document.createElement("div"); d.className = "cel3"; d.appendChild(st.el); big.replaceWith(d); st.size(); }).catch(()=>{});
   document.querySelectorAll("#pRpe button").forEach(b=> b.onclick = ()=>{ pl.rpe = +b.dataset.r; document.querySelectorAll("#pRpe button").forEach(x=>x.classList.toggle("on", x===b)); });
   $("pSave").onclick = saveAndClose;
   bindPrevCheck();
@@ -6336,13 +6507,14 @@ function renderPrevCard(id){
 function refreshPrevCards(){ renderPrevCard("homePrev"); renderPrevCard("trainPrev"); }
 
 /* ---------- What's new (shown once per version to existing users) ---------- */
-const FB_NEWS_V = 1;
+const FB_NEWS_V = 2;
 function renderNews(){
   const el = $("homeNews"); if(!el) return;
   if(!state.onboarded && !state.log.length){ state.newsSeen = FB_NEWS_V; }
   if((state.newsSeen || 0) >= FB_NEWS_V){ el.style.display = "none"; el.innerHTML = ""; return; }
   el.style.display = "";
   el.innerHTML = `<h3>✨ ${L("What's new")}</h3><ul class="newslist">
+    ${has3d() ? `<li>${L("⚽ 3D player — turn the camera and see every move from the side, front, feet or behind (Skills → 3D moves).")}</li>` : ""}
     <li>${L("🛡️ Injury-prevention warm-up — 20 minutes, 3 levels, based on FIFA 11+ (Train tab).")}</li>
     <li>${L("⏰ Training reminders — add your training days to your phone's calendar (Progress → Settings).")}</li></ul>
     <div class="grid2 mt8"><button class="btn accent" id="newsTry">${L("Try the warm-up")}</button><button class="btn ghost" id="newsOk">${L("Got it")}</button></div>`;
