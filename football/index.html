@@ -5720,13 +5720,13 @@ $("buildBtn").onclick = ()=>{
 /* ---------------- skills ---------------- */
 function open3dLib(){
   currentSkill = "__3d"; state.settings.demo3d = true; saveState();
-  const items = EX3_NEW.concat(Object.keys(EX3).filter(n=> !EX3_NEW.some(x=>x.n===n)).map(exByName).filter(Boolean)).map(ex=> mainItem(ex, dose(ex, {}))); thumbJobs = [];
+  const isF = n=> /^f_/.test(EX3[n][0]) || n === "High Knees", items = EX3_NEW.concat(Object.keys(EX3).sort((a,b)=> isF(a) - isF(b)).filter(n=> !EX3_NEW.some(x=>x.n===n)).map(exByName).filter(Boolean)).map(ex=> mainItem(ex, dose(ex, {}))); thumbJobs = [];
   $("view-skill").innerHTML = `<div class="pagehead art"><img src="coach3d/t/shot_a.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div class="ov"><button class="back" id="skBack">${L("← Skills")}</button><div><h2>⚽ ${L("3D moves")}</h2><p>${esc(L("Watch from any side. Slow it down. Copy it."))}</p></div></div></div>
-    <div class="label">${L("Exercises · tap to watch the 1-minute demo")}</div><div class="exlist" id="skList">${items.map((it,i)=>exRow(it, i, {eq:true})).join("")}</div>
+    <div class="label">${L("Exercises · tap to watch the 1-minute demo")}</div><div class="exlist" id="skList">${items.map((it,i)=>(i && isF(it.ex.n) && !isF(items[i-1].ex.n) ? `</div><div class="label mt12">💪 ${L("Athlete Body")}</div><div class="exlist">` : "") + exRow(it, i, {eq:true})).join("")}</div>
     <p class="hint mt12">${esc(L("Some of the running and shooting movement comes from mocap.cs.cmu.edu (created with funding from NSF EIA-0196217)."))}</p>`;
   $("skBack").onclick = ()=> switchTab("skills");
   drawThumbs($("view-skill"));
-  $("skList").querySelectorAll(".ex").forEach(b=> b.onclick = ()=> openDemo(items[+b.dataset.idx].ex, items[+b.dataset.idx]));
+  $("view-skill").querySelectorAll(".ex[data-idx]").forEach(b=> b.onclick = ()=> openDemo(items[+b.dataset.idx].ex, items[+b.dataset.idx]));
   showView("skill");
 }
 function renderSkills(){
@@ -6093,6 +6093,7 @@ const EX3 = { "Wall Passes":["pass"], "One-Touch Wall Passing":["onetouch"], "We
   "Receive → Scan → Pass":["scanpass"], "Change of Direction / Stop-and-Go":["stopgo"], "360° Turns":["spin"], "Finesse Shots":["finesse"], "Shooting After a Turn":["turnshot"], "Near-Post / Far-Post Finishing":["posts"],
   "Control Under Pressure":["shield"], "Control → Turn → Pass Combo":["turnpass"], "180° / 360° Turns":["half"], "First-Step Acceleration":["first"], "Sprint → Stop → Sprint":["sss"], "Sprint → Receive → Finish":["runshot"], "Tackling Technique":["tackle"],
   "Inside-Outside Touches":["inout"], "Pull & Push":["pullpush"], "Toe Tap Rotations":["taprot"], "L-Turn (Pull & Behind)":["lturn"], "Drag Behind":["drag"], "La Croqueta":["croqueta"], "Roll & Cut":["rollcut"], "Cruyff Turn":["cruyff"], "Thigh Juggling":["thighjug"],
+  "Wall Sit":["f_wallsit"], "Nordic Hamstring Curls":["f_nordic"], "Knee Push-Ups":["f_kneepush"], "Straight-Leg Bounds":["f_bounds"], "Burpees":["f_burpee"], "Plank Jump-Ins":["f_jumpin"], "Jumping Jacks":["f_jacks"], "Jumping Ts":["f_jumpt"], "Toe-Tap Hops":["f_toetap"], "Speed Punches":["f_punch"], "Body Saw":["f_saw"], "Plank Shoulder Taps":["f_taps"], "Plank Leg Raises":["f_plankleg"], "Leg Raise Hold":["f_hollow"], "Sprinter Sit-Ups":["f_sprinter"], "Copenhagen Plank":["f_copen"], "Bird Dog":["f_birddog"], "Prone Swimmers":["f_swim"], "Balance Stand":["f_tstand"], "Knee Raise Balance":["f_kneebal"], "Lunge Balance Flow":["f_lungeflow"], "Hip Airplanes":["f_airplane"], "Single-Leg Squat Hold":["f_slsquat"], "Single-Leg Balance":["f_slbal"], "Single-Leg Calf Raises":["f_slcalf"], "Hops on the Spot":["f_hops"], "Tibialis Raises":["f_tib"], "Squat Toe Rolls":["f_toeroll"], "Towel Scrunches":["f_towel"], "Toe Raises":["f_toeraise"], "Quad Sets":["f_quadset"], "Straight Leg Raises":["f_slr"], "Heel Slides":["f_heelslide"], "Side-Lying Leg Raises":["f_sideleg"], "Slow Turning Kicks":["f_turnkick"], "Clamshells":["f_clam"], "Standing Hamstring Curls":["f_hamcurl"], "Sit-to-Stand":["f_sitstand"], "Wall Half Squats":["f_wallhalf"], "W-Extensions":["f_wext"], "Wall Angels":["f_angels"], "Chin Tucks":["f_chin"], "Cobra Stretch":["f_cobra"], "Downward Dog":["f_downdog"], "Standing Back Extension":["f_backext"], "Prone Reverse Fly":["f_fly"], "90/90 Hip Switches":["f_ninety"], "Frog Stretch":["f_frog"], "Adductor Rock Backs":["f_adrock"], "Deep Squat Hold":["f_deepsquat"], "Butterfly Stretch":["f_butterfly"], "Trap-Bar Jumps":["f_trapjump"], "Band Hip Adduction":["f_band"],
   "Jog on the Spot & High Knees":["knees"], "High Knees":["knees"], "Open & Close the Gate":["gate"],
   "Cut & Turn":["turn"], "Penalty Kick":["pen_b"], "Throw-In":["throw"], "Goalkeeper: High Save":["gk_high"], "Goalkeeper: Low Save":["gk_low"] };
 /* extra moves that are only in the 3D library (they do not change the 30-day programs) */
@@ -6112,9 +6113,9 @@ function attach3d(anim, stage, ex, redraw){
   const k = EX3[ex.n], wait = document.createElement("div"), my = anim.want3 = {};
   stage.classList.add("is3d"); wait.className = "s3wait"; wait.textContent = L("Loading 3D…"); stage.appendChild(wait); redraw3d = redraw;
   load3d().then(async st=>{
-    await st.set(k[0]); if(anim.want3 !== my || !stage.isConnected) return;
+    st.steps = ex.steps; await st.set(k[0]); if(anim.want3 !== my || !stage.isConnected) return;
     wait.remove(); const box = document.createElement("div"); box.className = "s3";
-    box.innerHTML = `<div class="s3cap"><span></span></div><div class="s3v">${[["side","Side"],["front","Front"],["feet","Close-up"],["back","Behind"]].filter(v=> v[0] !== "feet" || !/^(gk|throw|thighjug|knees|gate)/.test(k[0])).map(v=>`<button type="button" data-v="${v[0]}">${L(v[1])}</button>`).join("")}</div>`;
+    box.innerHTML = `<div class="s3cap"><span></span></div><div class="s3v">${[["side","Side"],["front","Front"],["feet","Close-up"],["back","Behind"]].filter(v=> v[0] === "feet" ? !/^(gk|throw|thighjug|knees|gate)/.test(k[0]) && (!/^f_/.test(k[0]) || /^f_(slcalf|hops|tib|toeroll|toeraise|towel)$/.test(k[0])) : v[0] === "back" ? !/^f_(wallsit|tib|wallhalf|angels)$/.test(k[0]) : v[0] === "front" ? !/^f_(slcalf|hamcurl)$/.test(k[0]) : true).map(v=>`<button type="button" data-v="${v[0]}">${L(v[1])}</button>`).join("")}</div>`;
     box.prepend(st.el); stage.appendChild(box); st.flip = !!k[1]; st.link = anim; st.cap = null; st.size(); anim.s3 = true;
     const on = ()=> box.querySelectorAll("button").forEach(b=> b.classList.toggle("on", b.dataset.v === st.view)); on();
     box.querySelectorAll("button").forEach(b=> b.onclick = e=>{ e.stopPropagation(); st.camTo(b.dataset.v); on(); });

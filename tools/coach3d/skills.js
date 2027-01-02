@@ -3,6 +3,7 @@
    - recorded: real players from the CMU motion library (moves.json), the ball is added by us */
 import * as THREE from "three";
 import { solve, fk, BI } from "./coach3d.js";
+import { FLOOR } from "./floor.js";
 const mix=(a,b,k)=>typeof a==="number"?a+(b-a)*k:a.map((v,i)=>v+(b[i]-v)*k), ease=k=>k*k*(3-2*k);
 /* key frames [[time, value, "l"?], …] from 0 to 1 ("l" = steady speed into this key) */
 const K=(t,ks)=>{if(t<=ks[0][0])return ks[0][1];for(let i=1;i<ks.length;i++)if(t<=ks[i][0]){const a=ks[i-1],b=ks[i],k=(t-a[0])/(b[0]-a[0]||1);return mix(a[1],b[1],b[2]?k:ease(k))}return ks[ks.length-1][1]};
@@ -145,7 +146,7 @@ MADE.taprot={...MADE.toetaps,name:"Toe Tap Rotations",cyc:4.6,view:"front",about
 /* turn any skill into frames: bones, ball position and true rolling */
 export function bake(sk,fps=60){
  if(sk.frames)return sk;const n=Math.round(sk.cyc*fps),out=[];
- for(let i=0;i<=n;i++){const s=sk.f(i/n===1&&!sk.adv&&!sk.next?0:Math.min(i/n,.99999));const r=solve(s),o={pel:r.pel,q:r.q,ball:s.ball?new THREE.Vector3(...s.ball):null,fade:s.fade??1};if(s.rot)place(o,s.rot,[0,sk.about],[0,sk.about]);out.push(o)}
+ for(let i=0;i<=n;i++){const s=sk.f(i/n===1&&!sk.adv&&!sk.next?0:Math.min(i/n,.99999));const r=(sk.solver||solve)(s),o={pel:r.pel,q:r.q,ball:s.ball?new THREE.Vector3(...s.ball):null,fade:s.fade??1};if(s.rot)place(o,s.rot,[0,sk.about],[0,sk.about]);out.push(o)}
  if(sk.next)return laps(sk,fps,n,out);
  return roll({...sk,fps,n,frames:out})}
 /* turn a whole frame by deg round point c, then put c at point to */
@@ -174,3 +175,4 @@ export function recorded(m,key){const n=m.f.length-1,frames=m.f.map((r,i)=>{cons
  if(m.carry)carry(m,frames);
  return roll({...m,f:undefined,b:undefined,n,cyc:n/m.fps,frames,hits:m.hits||(m.hit!=null?[[m.hit/n,"R"]]:[]),caps:m.hit!=null?SHOT(m.hit/n):CAPS[key]})}
 export { K, F, A, G, T, R, toe, roll, place, laps };
+Object.assign(MADE, FLOOR);

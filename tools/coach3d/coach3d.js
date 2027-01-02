@@ -159,10 +159,10 @@ export class Player {
 /* ---------- posing by feet and hands (for skills we choreograph ourselves) ---------- */
 const X = V(1,0,0), Y = V(0,1,0), Z = V(0,0,1), M = new THREE.Matrix4();
 /* rotation that sends rest axes (down, forward) to (dir, as close as possible to fwd) */
-function legQ(dir, fwd) { const y = dir.clone().negate().normalize(), x = V().crossVectors(y, fwd).normalize(), z = V().crossVectors(x, y); return new THREE.Quaternion().setFromRotationMatrix(M.makeBasis(x, y, z)); }
+export function legQ(dir, fwd) { const y = dir.clone().negate().normalize(), x = V().crossVectors(y, fwd).normalize(), z = V().crossVectors(x, y); return new THREE.Quaternion().setFromRotationMatrix(M.makeBasis(x, y, z)); }
 /* the resting leg bones lean a little: take that out so the foot lands exactly on its target */
-const FIX = { thigh: new THREE.Quaternion().setFromUnitVectors(P0.Lkne.clone().sub(P0.Lhip).normalize(), V(0,-1,0)), shin: new THREE.Quaternion().setFromUnitVectors(P0.Lank.clone().sub(P0.Lkne).normalize(), V(0,-1,0)) };
-const eul = (yaw, pitch, roll) => new THREE.Quaternion().setFromEuler(new THREE.Euler((pitch||0)*Math.PI/180, (yaw||0)*Math.PI/180, (roll||0)*Math.PI/180, "YXZ"));
+export const FIX = { thigh: new THREE.Quaternion().setFromUnitVectors(P0.Lkne.clone().sub(P0.Lhip).normalize(), V(0,-1,0)), shin: new THREE.Quaternion().setFromUnitVectors(P0.Lank.clone().sub(P0.Lkne).normalize(), V(0,-1,0)) };
+export const eul = (yaw, pitch, roll) => new THREE.Quaternion().setFromEuler(new THREE.Euler((pitch||0)*Math.PI/180, (yaw||0)*Math.PI/180, (roll||0)*Math.PI/180, "YXZ"));
 /* s: {p:[x,y,z], yaw, lean, tilt, twist, look:[yaw,pitch], L:{a:[x,y,z],yaw,pitch,knee}, R:…, la:[swing,out,bend], ra:…}  degrees */
 export function solve(s) {
   const q = [], pel = V(...s.p), qp = eul(s.yaw, (s.lean||0)*.35, s.tilt); q[BI.pelvis] = qp;
