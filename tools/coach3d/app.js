@@ -29,6 +29,6 @@ if (typeof document === "undefined") {
   let one;
   window.IK3D = {
     /* one player for the whole app; its element moves to where it is needed */
-    start: (onCaption, onLost) => one ||= (async () => { await body(); const el = document.createElement("div"); el.className = "s3c"; el.style.cssText = "width:320px;height:240px"; const st = new Stage(el, { onCaption, load, dpr: 1.75 }); st.r.domElement.addEventListener("webglcontextlost", () => onLost && onLost()); return st; })()
+    start: (onCaption, onLost, look) => one ||= (async () => { await body(); const el = document.createElement("div"); el.className = "s3c"; el.style.cssText = "width:320px;height:240px"; const st = new Stage(el, { onCaption, load, dpr: 1.75 }); if (look) st.look(look); st.r.domElement.addEventListener("webglcontextlost", () => onLost && onLost()); return st; })()
   };
 }

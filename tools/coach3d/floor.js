@@ -9,7 +9,7 @@ const e3=(a=[0,0,0])=>eul(a[0],a[1],a[2]), m3=(a,b,k)=>a.map((x,i)=>x+(b[i]-x)*k
 /* one pose → numbers that can be mixed */
 function norm(s){const n={p:s.p,B:s.b.u?basis(s.b.u,s.b.f):e3(s.b),c:s.c||[0,0,0],h:[...(s.h||[0,0]),0,0,0].slice(0,4)};
  for(const S of["L","R"]){const f=s[S],Q=f.rl?n.B.clone().multiply(e3(f.rl)):e3(f.r);n[S]={t:!!f.t,pos:v(f.t||f.a),Q,k:v(f.k||[S==="L"?.12:-.12,0,1]).normalize(),tb:f.tb||0}}
- n.trunk=trunk(n);for(const S of["L","R"]){const a=s[S==="L"?"la":"ra"]||[4,9,12];n[S+"a"]=Array.isArray(a)?{la:a}:{w:v(a.w),e:v(a.e||[S==="L"?.4:-.4,-.3,-1]).normalize(),Q:a.f?hand(S,a.f,a.u):null}}
+ n.trunk=trunk(n);for(const S of["L","R"]){const a=s[S==="L"?"la":"ra"]||[4,9,12];const qc=n.trunk.q[BI.chest],ch=n.trunk.sho.L.clone().add(n.trunk.sho.R).multiplyScalar(.5);n[S+"a"]=Array.isArray(a)?{la:a}:a.c?{w:v(a.c).applyQuaternion(qc).add(ch),e:v(a.e).applyQuaternion(qc).normalize(),Q:null}:{w:v(a.w),e:v(a.e||[S==="L"?.4:-.4,-.3,-1]).normalize(),Q:a.f?hand(S,a.f,a.u):null}}
  return n}
 const hand=(S,f,u=[0,1,0])=>{const x=v(f).normalize();if(S==="R")x.negate();const y=v(u);y.addScaledVector(x,-y.dot(x)).normalize();return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(x,y,V().crossVectors(x,y)))};
 function trunk(n){const q=[];q[BI.pelvis]=n.B;q[BI.spine]=n.B.clone().multiply(e3(m3([0,0,0],n.c,.5)));q[BI.chest]=n.B.clone().multiply(e3(n.c));const[y,p,r,np]=n.h;q[BI.neck]=q[BI.chest].clone().multiply(eul(y*.5,p*.5+np,r*.5));q[BI.head]=q[BI.chest].clone().multiply(eul(y,p,r));
@@ -31,7 +31,7 @@ export function solveP(n){const{q,pel,sho,hip}=n.trunk,miss={};
  return{pel,q,miss}}
 /* ---------- helpers ---------- */
 const flip=a=>[-a[0],...a.slice(1)], mLeg=f=>{const o={...f};for(const k of["a","t","k"])if(f[k])o[k]=flip(f[k]);for(const k of["r","rl"])if(f[k])o[k]=[-(f[k][0]||0),f[k][1]||0,-(f[k][2]||0)];return o},
- mArm=a=>a&&(Array.isArray(a)?a:{...a,w:flip(a.w),e:a.e&&flip(a.e),f:a.f&&flip(a.f),u:a.u&&flip(a.u)});
+ mArm=a=>a&&(Array.isArray(a)?a:a.c?{c:flip(a.c),e:flip(a.e)}:{...a,w:flip(a.w),e:a.e&&flip(a.e),f:a.f&&flip(a.f),u:a.u&&flip(a.u)});
 const mir=s=>({...s,p:flip(s.p),b:s.b.u?{u:flip(s.b.u),f:flip(s.b.f)}:[-s.b[0],s.b[1],-(s.b[2]||0)],c:s.c&&[-s.c[0],s.c[1],-s.c[2]],h:s.h&&[-s.h[0],s.h[1],-(s.h[2]||0),s.h[3]||0],L:mLeg(s.R),R:mLeg(s.L),la:mArm(s.ra),ra:mArm(s.la)});
 const both=(s,leg,arm)=>({...s,...(leg?{L:leg,R:mLeg(leg)}:{}),...(arm?{la:arm,ra:mArm(arm)}:{})}), W=(s,o)=>({...s,...o});
 const run=ks=>{const K=ks.map(k=>[k[0],norm(k[1]),k[2]||{}]);return t=>{for(let i=1;i<K.length;i++)if(t<=K[i][0]){const a=K[i-1],b=K[i],k=(t-a[0])/(b[0]-a[0]);return mixP(a[1],b[1],b[2].lin?k:k*k*(3-2*k),b[2].hop||0)}return K[K.length-1][1]}};
@@ -56,6 +56,7 @@ const cross=both(stand,null,{w:[.06,1.02,.16],e:[1,-.3,-.3]}), MAT=["mat",0];
 const fl={view:"side",look:[0,.32,-.1],d:3.9,e:.2}, flS={view:"side",look:[0,.3,0],d:3.9,e:.3};
 const hold=(s,o={},d=.012)=>[[0,s],[.5,{...s,p:[s.p[0],s.p[1]+(o.y??d*.3),s.p[2]],c:[(s.c||[0,0,0])[0],(s.c||[0,0,0])[1]-1.6,(s.c||[0,0,0])[2]],...o}],[1,s]];
 const X={};
+export { X, both, W, mir, sides, stand, plank, supine, prone, four, SIDE, lying, sit, wallBack, handsWall, one, MAT, flS, legTo, floorHand, HP, ZB, elbows, norm, trunk, SQ, P38 };
 /* ---------- legs, wall and chair ---------- */
 {const s=both(wallBack,{a:[.12,.085,.43],r:[6,0,0]},[26,6,40]);s.p=[0,.535,0];X.wallsit={cyc:8,keys:[[0,W(wallBack,{L:s.L,R:s.R,p:[0,.8,0]})],[.22,s],[.55,{...s,c:[0,-1.5,0]}],[.85,s],[1,W(wallBack,{L:s.L,R:s.R,p:[0,.8,0]})]],props:[["back",-.135]],caps:[[0,0],[.08,1],[.24,2]],view:"side"}}
 {const k=f=>both({p:[0,.055+.455*cos(f),.455*sin(f)],b:[0,f,0]},{a:[.1,.075,-.41],r:[0,158,0]}),a=W(k(3),{la:[40,10,95],ra:[40,10,95]}),b=W(k(56),{la:[72,12,70],ra:[72,12,70]}),c=both(k(74),null,{w:[.2,.05,1.0],e:[.7,.6,-.6],f:[0,-.1,1]}),d=both(k(62),null,{w:[.2,.05,1.0],e:[.7,.4,-.6],f:[0,-.1,1]});
@@ -123,4 +124,4 @@ const one={p:[.04,.935,0],b:[0,0,0],R:{a:[-.05,.085,0],r:[-4,0,0]}};
  const b=(a,r)=>({...one,L:{a,r},la:{w:[.17,1.0,.03],e:[1,-.1,-.5]},ra:{w:[-.1,1.0,.03],e:[-1,-.1,-.5]}});X.band={cyc:3.4,keys:[[0,b([.45,.15,.04],[8,0,8])],[.08,b([.45,.15,.04],[8,0,8])],[.45,b([-.16,.14,.17],[4,0,-8])],[.58,b([-.16,.14,.17],[4,0,-8])],[1,b([.45,.15,.04],[8,0,8])]],props:[["band",1.15]],caps:[[0,0],[.08,1],[.58,2]],view:"front"}}
 /* made ready for the stage */
 export const FLOOR={};
-for(const k in X){const x=X[k],n=x.keys?run(x.keys):x.pose;FLOOR["f_"+k]={view:"side",hits:[],...x,keys:undefined,f:t=>n(t),solver:solveP}}
+export const ready=()=>{for(const k in X){const x=X[k],n=x.keys?run(x.keys):x.pose;FLOOR["f_"+k]={view:"side",hits:[],...x,keys:undefined,f:t=>n(t),solver:solveP}}};

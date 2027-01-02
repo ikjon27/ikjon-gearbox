@@ -4,6 +4,7 @@ import { Player } from "./coach3d.js";
 import { MADE, VARIANT, bake, recorded } from "./skills.js";
 import { JOIN, joined } from "./joined.js";
 const LOOKS = {
+  room:{sky:"#eef4f6",ground:["#dbe6ea","#d5e2e7"],hemi:[1.9,"#ffffff","#b9cbd2"],sun:[2,"#fff8ec"],fog:[9,26],line:"#0097b2"},
   day:{sky:"#bfe3ef",ground:["#5faa6b","#549c60"],hemi:[1.75,"#ffffff","#7fa98a"],sun:[2.3,"#fff4dd"],fog:[14,42],line:"#ffffff"},
   night:{sky:"#0a1b2c",ground:["#2f7a4c","#296d43"],hemi:[1.5,"#a9cfe8","#16324a"],sun:[3,"#eaf6ff"],fog:[9,30],line:"#dff1ff"},
   studio:{sky:"#f9fbb4",ground:["#f9fbb4","#f4f6a6"],hemi:[2,"#ffffff","#e8eba0"],sun:[1.9,"#ffffff"],fog:[10,30],line:"#0097b2"}
@@ -33,6 +34,21 @@ export function makeProps(list){const g=new THREE.Group(),M=(c,r=.8,o)=>new THRE
     if(k==="chair"||k==="chairside"){const w=M("#c98d55",.75),c=new THREE.Group();add(B(.44,.045,.44),w,0,.438,0,c);for(const x of[-.19,.19])for(const z of[-.19,.19])add(B(.04,.42,.04),w,x,.21,z,c);for(const x of[-.19,.19])add(B(.04,.46,.04),w,x,.69,-.2,c);add(B(.42,.2,.03),w,0,.8,-.2,c);if(k==="chair")c.position.z=a;else{c.position.set(0,0,a-.06);c.rotation.y=0}g.add(c)}
     if(k==="roll")add(new THREE.CylinderGeometry(.05,.05,.3,20),M("#f3efe6",1),b,.055,a).rotation.z=Math.PI/2;
     if(k==="towel")add(B(.2,.01,.44),M("#f3efe6",1),b,.006,a);
+    /* boxes, steps, tables */
+    if(k==="box"){add(B(b[0],b[1],b[2]),M(b[3]||"#c98d55",.8),0,b[1]/2,a)}
+    if(k==="slope"){const e=add(B(.34,.03,.42),M("#c98d55",.8),-.05,.075,a);e.rotation.x=25*Math.PI/180}
+    if(k==="table"){add(B(.9,.04,.6),M("#c98d55",.8),0,b,a);for(const x of[-.4,.4])for(const z of[-.25,.25])add(B(.05,b,.05),M("#a8713f",.8),x,b/2,a+z)}
+    if(k==="post")add(B(.1,2.2,.16),M("#e9e4da",.95),a,1.1,b);
+    if(k==="highbar"){const m=M("#2b3a48",.5);add(new THREE.CylinderGeometry(.02,.02,1.3,14),m,0,a,0).rotation.z=Math.PI/2;for(const x of[-.65,.65])add(new THREE.CylinderGeometry(.03,.03,a,14),m,x,a/2,0)}
+    if(k==="ball")add(new THREE.SphereGeometry(b,28,20),M("#e8622a",.6),...a);
+    /* ball under the foot */
+    if(k==="football"){const e=add(new THREE.SphereGeometry(.045,24,18),M("#e8622a",.6),0,.045,0);ticks.push(P=>{const f=P.bones[17].position,t=P.bones[18].position;e.position.set((f.x+t.x)/2,.045,(f.z*.5+t.z*.5))})}
+    /* weights in the hands */
+    if(k==="db")for(const S of a){const h=S==="L"?7:14,G2=new THREE.Group(),d=M("#20303d",.6);const q=add(new THREE.CylinderGeometry(.014,.014,.15,12),M("#aab4bd",.35),0,0,0,G2);q.rotation.x=Math.PI/2;for(const z of[-.08,.08]){const e=add(new THREE.CylinderGeometry(.045,.045,.05,24),d,0,0,z,G2);e.rotation.x=Math.PI/2}g.add(G2);ticks.push(P=>{const H=P.bones[h];G2.position.set((S==="L"?1:-1)*.085,-.03,0).applyQuaternion(H.quaternion).add(H.position);G2.quaternion.copy(H.quaternion)})}
+    if(k==="kb"){const t=new THREE.Group(),d=M("#20303d",.55);add(new THREE.SphereGeometry(.1,26,20),d,0,-.15,0,t);const e=add(new THREE.TorusGeometry(.055,.014,12,26),d,0,-.05,0,t);e.rotation.y=Math.PI/2;g.add(t);ticks.push(P=>{const H=P.bones[a==="R"?14:7],o=a==="B"?P.bones[14]:H,u=new THREE.Vector3(.08,0,0).applyQuaternion(P.bones[7].quaternion),w=new THREE.Vector3(-.08,0,0).applyQuaternion(P.bones[14].quaternion);if(a==="R")t.position.copy(H.position).add(w);else t.position.copy(H.position).add(u).add(o.position).add(w).multiplyScalar(.5);t.position.y=Math.max(.25,t.position.y)})}
+    /* band, towel or stick between two points: a bone number, [bone,x,y,z] in the bone, or "x,y,z" in the room */
+    if(k==="line"){const[f,t,c="#e8622a",r=.011,ext=0]=a,e=add(new THREE.CylinderGeometry(1,1,1,12),M(c,.65),0,0,0),Y=new THREE.Vector3(0,1,0),pt=(P,q)=>typeof q==="number"?P.bones[q].position.clone():Array.isArray(q)?new THREE.Vector3(q[1],q[2],q[3]).applyQuaternion(P.bones[q[0]].quaternion).add(P.bones[q[0]].position):new THREE.Vector3(...q.split(",").map(Number));ticks.push(P=>{const A=pt(P,f),Z=pt(P,t),d=Z.clone().sub(A),l=d.length()||.001;d.multiplyScalar(1/l);e.position.copy(A).addScaledVector(d,l/2);e.quaternion.setFromUnitVectors(Y,d);e.scale.set(r,l+ext*2,r)})}
+    if(k==="anchor"){const m=M("#2b3a48",.6);add(new THREE.CylinderGeometry(.025,.025,a[1]+.15,16),m,a[0],(a[1]+.15)/2,a[2]);add(new THREE.CylinderGeometry(.14,.16,.04,24),m,a[0],.02,a[2])}
     if(k==="trap"){const t=new THREE.Group(),m=M("#aab4bd",.35,{metalness:.6}),d=M("#20303d",.7),bar=(x,z,l,ry)=>{const e=add(new THREE.CylinderGeometry(.016,.016,l,12),m,x,0,z,t);e.rotation.set(Math.PI/2,0,ry||0)};for(const x of[-.34,.34]){const e=add(new THREE.CylinderGeometry(.018,.018,.62,12),m,x,0,0,t);e.rotation.x=Math.PI/2;const h=add(new THREE.CylinderGeometry(.02,.02,.16,12),d,x,0,0,t);h.rotation.x=Math.PI/2}
       for(const z of[-.31,.31]){const e=add(new THREE.CylinderGeometry(.018,.018,.68,12),m,0,0,z,t);e.rotation.z=Math.PI/2}for(const x of[-1,1]){const e=add(new THREE.CylinderGeometry(.018,.018,.3,12),m,x*.49,0,0,t);e.rotation.z=Math.PI/2;const q=add(new THREE.CylinderGeometry(.15,.15,.05,32),d,x*.52,0,0,t);q.rotation.z=Math.PI/2}
       g.add(t);ticks.push(P=>{const a=P.bones[7].position,c=P.bones[14].position;t.position.set((a.x+c.x)/2,(a.y+c.y)/2-.06,(a.z+c.z)/2)})}
@@ -56,7 +72,7 @@ export class Stage {
     const tick=t=>{requestAnimationFrame(tick);if(document.hidden||this.off||!this.el.isConnected){this.last=t;return}const dt=Math.min(.05,(t-this.last)/1000);this.last=t;const ln=this.link;if(ln){this.playing=!!ln.running;this.speed=ln.speed||1;const mi=!!ln.mirror!==!!this.flip;if(mi!==!!this.mir)this.mirror(mi)}if(this.playing)this.time+=dt*this.speed;this.draw(dt)};requestAnimationFrame(tick);
   }
   size(){const w=this.el.clientWidth,h=this.el.clientHeight;if(!w||!h)return;this.r.setSize(w,h);this.cam.aspect=w/h;this.cam.updateProjectionMatrix()}
-  look(n){const L=LOOKS[n],s=this.s;this.lookName=n;s.background=new THREE.Color(L.sky);s.fog=new THREE.Fog(L.sky,...L.fog);this.hemi.intensity=L.hemi[0];this.hemi.color.set(L.hemi[1]);this.hemi.groundColor.set(L.hemi[2]);this.sun.intensity=L.sun[0];this.sun.color.set(L.sun[1]);this.ground.material.map?.dispose();this.ground.material.map=grass(...L.ground,n==="studio");this.ground.material.needsUpdate=true}
+  look(n){const L=LOOKS[n],s=this.s;this.lookName=n;s.background=new THREE.Color(L.sky);s.fog=new THREE.Fog(L.sky,...L.fog);this.hemi.intensity=L.hemi[0];this.hemi.color.set(L.hemi[1]);this.hemi.groundColor.set(L.hemi[2]);this.sun.intensity=L.sun[0];this.sun.color.set(L.sun[1]);this.ground.material.map?.dispose();this.ground.material.map=grass(...L.ground,n==="studio"||n==="room");this.ground.material.needsUpdate=true}
   makeGoal(){const g=new THREE.Group(),m=new THREE.MeshStandardMaterial({color:"#fff",roughness:.5}),c=(a,b,r=.05)=>{const A=new THREE.Vector3(...a),B=new THREE.Vector3(...b),q=new THREE.Mesh(new THREE.CylinderGeometry(r,r,A.distanceTo(B),12),m);q.position.copy(A).add(B).multiplyScalar(.5);q.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),B.clone().sub(A).normalize());g.add(q)};
     c([-2.5,0,0],[-2.5,2,0]);c([2.5,0,0],[2.5,2,0]);c([-2.5,2,0],[2.5,2,0]);c([-2.5,0,1.2],[2.5,0,1.2],.03);const p=[];for(let i=0;i<=25;i++){const x=-2.5+i*.2;p.push(x,2,0,x,0,1.2)}for(let j=0;j<=11;j++){const k=j/11;p.push(-2.5,2-2*k,1.2*k,2.5,2-2*k,1.2*k)}for(const x of[-2.5,2.5])for(let j=1;j<=9;j++){const k=j/10;p.push(x,2-2*k,0,x,2-2*k,1.2*k)}
     const l=new THREE.LineSegments(new THREE.BufferGeometry().setAttribute("position",new THREE.Float32BufferAttribute(p,3)),new THREE.LineBasicMaterial({color:"#fff",transparent:true,opacity:.6}));g.add(l);return g}
